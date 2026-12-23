@@ -240,3 +240,9 @@
 {"direction":"karaoke_to_lao","style":"chat","input":"kit hot der","target":"ຄິດຮອດເດີ້"}
 {"direction":"karaoke_to_lao","style":"chat","input":"khrop jai lai2","target":"ຂອບໃຈຫຼາຍໆ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"khrop jai","target":"ຂອບໃຈ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"hyu","target":"ເຮັດຫຍັງຢູ່"}
+{"direction":"karaoke_to_lao","style":"slang","input":"h y u","target":"ເຮັດຫຍັງຢູ່"}
+{"direction":"karaoke_to_lao","style":"chat","input":"khoi br hu va h neo dh","target":"ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"hu","target":"ຮູ້"}
+{"direction":"karaoke_to_lao","style":"slang","input":"br pen yh","target":"ບໍ່ເປັນຫຍັງ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"b pen yh","target":"ບໍ່ເປັນຫຍັງ"}

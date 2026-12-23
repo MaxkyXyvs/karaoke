@@ -64,4 +64,11 @@
 {"direction":"karaoke_to_lao","input":"khit hrt der","expected":"ຄິດຮອດເດີ້"}
 {"direction":"karaoke_to_lao","input":"kit hot der","expected":"ຄິດຮອດເດີ້"}
 {"direction":"karaoke_to_lao","input":"khrop jai lai2","expected":"ຂອບໃຈຫຼາຍໆ"}
+{"direction":"karaoke_to_lao","input":"khrop jai laiy2","expected":"ຂອບໃຈຫຼາຍໆ"}
 {"direction":"karaoke_to_lao","input":"khrop jai","expected":"ຂອບໃຈ"}
+{"direction":"karaoke_to_lao","input":"hyu","expected":"ເຮັດຫຍັງຢູ່"}
+{"direction":"karaoke_to_lao","input":"h y u","expected":"ເຮັດຫຍັງຢູ່"}
+{"direction":"karaoke_to_lao","input":"khoi br hu va h neo dh","expected":"ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ"}
+{"direction":"karaoke_to_lao","input":"hu","expected":"ຮູ້"}
+{"direction":"karaoke_to_lao","input":"br pen yh","expected":"ບໍ່ເປັນຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"b pen yh","expected":"ບໍ່ເປັນຫຍັງ"}

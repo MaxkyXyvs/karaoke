@@ -1,11 +1,11 @@
-import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=23';
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=27';
 import {
   COMMON_PHRASES,
   STYLE_EXAMPLES,
   CONSONANTS_TABLE,
   VOWELS_TABLE,
   GAME_PROMPTS,
-} from './data.js?v=23';
+} from './data.js?v=27';
 
 let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
 let currentStyle = 'chat';
