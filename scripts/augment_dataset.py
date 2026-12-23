@@ -56,10 +56,10 @@ SWAP_RULES = [
 # Exact acronyms / chat shortcuts that Lao speakers commonly use
 KNOWN_SHORTCUTS = {
     "ສະບາຍດີ": ["sbd", "sah baiy dee", "sabaidy"],
-    "ຂອບໃຈ": ["khj", "kbj", "khob jai", "khopchai"],
+    "ຂອບໃຈ": ["khrop jai", "khob jai", "khop jai", "khopchai"],
     "ບໍ່ເປັນຫຍັງ": ["bpen yang", "bor pen yung", "bo pen nyang"],
     "ເຈົ້າເຮັດຫຍັງຢູ່": ["jhy", "j h y", "jao h y u", "jao hed yung you"],
-    "ຂອບໃຈຫຼາຍໆ": ["khj lai lai", "khob jai laiy2", "khopjai lai2"],
+    "ຂອບໃຈຫຼາຍໆ": ["khrop jai laiy2", "khob jai laiy2", "khop jai lai2"],
 }
 
 

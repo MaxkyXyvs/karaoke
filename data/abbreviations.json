@@ -5,8 +5,7 @@
   },
   "abbreviations": [
     { "abbr": "sbd", "lao": "ສະບາຍດີ", "variants": ["sa bai dee", "sabaidee", "sabaidi", "sah baiy dee"], "meaning": "ຄຳທັກທາຍ" },
-    { "abbr": "khj", "lao": "ຂອບໃຈ", "variants": ["khop jai", "khob chai", "khrop jai"], "meaning": "ສະແດງຄວາມຂອບໃຈ" },
-    { "abbr": "kbj", "lao": "ຂອບໃຈ", "variants": ["khop jai", "khob jai"], "meaning": "ສະແດງຄວາມຂອບໃຈ" },
+    { "abbr": "khrop jai", "lao": "ຂອບໃຈ", "variants": ["khop jai", "khob jai", "khob chai"], "meaning": "ສະແດງຄວາມຂອບໃຈ" },
     { "abbr": "jhy", "lao": "ເຈົ້າເຮັດຫຍັງຢູ່", "variants": ["j h y", "jao h y u", "het nyang yu"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງຢູ່" },
     { "abbr": "hyu", "lao": "ເຮັດຫຍັງຢູ່", "variants": ["h y u", "h yh u", "hed yung you"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງຢູ່" },
     { "abbr": "b", "lao": "ບໍ່", "variants": ["bo", "bor", "baw", "bhor"], "meaning": "ຄຳປະຕິເສດ ຫຼື ຄຳຖາມ" },

@@ -27,7 +27,6 @@ test('karaokeToLao converts Karaoke back to Lao', () => {
 
 test('karaokeToLao handles chat abbreviations and slang', () => {
   assert.equal(karaokeToLao('sbd').text, 'ສະບາຍດີ');
-  assert.equal(karaokeToLao('khj').text, 'ຂອບໃຈ');
   assert.equal(karaokeToLao('jhy').text, 'ເຈົ້າເຮັດຫຍັງຢູ່');
   assert.equal(karaokeToLao('sbd b?').text, 'ສະບາຍດີ ບໍ່?');
   assert.equal(karaokeToLao('baw pen nyang').text, 'ບໍ່ເປັນຫຍັງ');

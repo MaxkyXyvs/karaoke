@@ -561,8 +561,6 @@ Object.assign(REVERSE_DICT, {
   // Chat abbreviations & slang from public sources (data/abbreviations.json)
   'sbd': 'ສະບາຍດີ',
   'sabaidy': 'ສະບາຍດີ',
-  'khj': 'ຂອບໃຈ',
-  'kbj': 'ຂອບໃຈ',
   'bpen yang': 'ບໍ່ເປັນຫຍັງ',
   'baw pen nyang': 'ບໍ່ເປັນຫຍັງ',
   'jhy': 'ເຈົ້າເຮັດຫຍັງຢູ່',
@@ -1062,7 +1060,7 @@ const VERB_STARTS = new Set([
 ]);
 const QUESTION_OR_PARTICLE = new Set(['y', 'yh', 'nyang', 'yung', 'sh', 'sai', 'dh', 'dai', '?']);
 const PEOPLE_WORDS = new Set(['ph', 'jao', 'j', 'khoy', 'khoi', 'k', 'mu', 'pheuan', 'phuean', 'khon', 'khn']);
-const EMOTION_PREFIXES = new Set(['d', 'dee', 'di', 'sia', 'khao', 'khop', 'khob', 'khj', 'sai', 'yin', 'yindee']);
+const EMOTION_PREFIXES = new Set(['d', 'dee', 'di', 'sia', 'khao', 'khop', 'khob', 'khrop', 'sai', 'yin', 'yindee']);
 const PREPOSITIONS_WITH_WHO = new Set(['kup', 'kap', 'nam', 'h', 'ha', 'khong', 'thang']);
 const STATEMENT_AFTER_PH = new Set(['lw', 'laew', 'leo', 'bork', 'brk', 'bok', 'va', 'dai', 'b', 'br', 'bor']);
 const PLACE_WORDS = new Set(['sh', 'sai', 'ni', 'nee', 'nan', 'ban', 'huean', 'hong', 'viek', 'viak', 'tah', 'harn']);

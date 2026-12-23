@@ -2,9 +2,7 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"sbd","target":"ສະບາຍດີ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"sabaidee","target":"ສະບາຍດີ"}
 {"direction":"karaoke_to_lao","style":"moh","input":"sabaidy","target":"ສະບາຍດີ"}
-{"direction":"lao_to_karaoke","style":"chat","input":"ຂອບໃຈ","target":"khopjai"}
-{"direction":"karaoke_to_lao","style":"slang","input":"khj","target":"ຂອບໃຈ"}
-{"direction":"karaoke_to_lao","style":"slang","input":"kbj","target":"ຂອບໃຈ"}
+{"direction":"lao_to_karaoke","style":"chat","input":"ຂອບໃຈ","target":"khop jai"}
 {"direction":"karaoke_to_lao","style":"moh","input":"khobchai","target":"ຂອບໃຈ"}
 {"direction":"lao_to_karaoke","style":"chat","input":"ບໍ່ເປັນຫຍັງ","target":"bor pen nyang"}
 {"direction":"karaoke_to_lao","style":"chat","input":"baw pen nyang","target":"ບໍ່ເປັນຫຍັງ"}
@@ -21,8 +19,8 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"sbd b?","target":"ສະບາຍດີບໍ່?"}
 {"direction":"lao_to_karaoke","style":"chat","input":"ກິນເຂົ້າແລ້ວບໍ່?","target":"kin khao laew bor?"}
 {"direction":"karaoke_to_lao","style":"slang","input":"kin khao leo b?","target":"ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction":"lao_to_karaoke","style":"chat","input":"ຂອບໃຈຫຼາຍໆ","target":"khopjai lai lai"}
-{"direction":"karaoke_to_lao","style":"slang","input":"khj lai lai","target":"ຂອບໃຈຫຼາຍໆ"}
+{"direction":"lao_to_karaoke","style":"chat","input":"ຂອບໃຈຫຼາຍໆ","target":"khop jai lai lai"}
+{"direction":"karaoke_to_lao","style":"chat","input":"khrop jai laiy2","target":"ຂອບໃຈຫຼາຍໆ"}
 {"direction":"lao_to_karaoke","style":"chat","input":"ຂ້ອຍຮັກເຈົ້າ","target":"khoy hak jao"}
 {"direction":"karaoke_to_lao","style":"chat","input":"khoi huk jao","target":"ຂ້ອຍຮັກເຈົ້າ"}
 {"direction":"lao_to_karaoke","style":"chat","input":"ຂໍໂທດ","target":"khothot"}

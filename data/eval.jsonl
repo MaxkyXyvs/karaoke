@@ -1,5 +1,4 @@
 {"direction":"karaoke_to_lao","input":"sbd","expected":"ສະບາຍດີ"}
-{"direction":"karaoke_to_lao","input":"khj","expected":"ຂອບໃຈ"}
 {"direction":"karaoke_to_lao","input":"h yh u","expected":"ເຮັດຫຍັງຢູ່"}
 {"direction":"karaoke_to_lao","input":"drk fah","expected":"ດອກຟ້າ"}
 {"direction":"karaoke_to_lao","input":"sofa","expected":"ໂຊຟາ"}
