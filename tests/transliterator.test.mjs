@@ -154,5 +154,16 @@ test('restores tones for minimal pairs using sentence context', () => {
   assert.equal(karaokeToLao('omw').text, 'ກຳລັງໄປ');
   assert.equal(karaokeToLao('lol').text, 'ຮາໆໆ');
   assert.equal(karaokeToLao('idk va h neo dh').text, 'ຂ້ອຍບໍ່ຮູ້ ວ່າ ເຮັດ ແນວໃດ');
+  assert.equal(karaokeToLao('khwam').text, 'ຄວາມ');
+  assert.equal(karaokeToLao('khuam').text, 'ຄວາມ');
+  assert.equal(karaokeToLao('khvam').text, 'ຄວາມ');
+  assert.equal(karaokeToLao('khwm').text, 'ຄວາມ');
+  assert.equal(karaokeToLao('laiy2').text, 'ຫຼາຍໆ');
+  assert.equal(karaokeToLao('lai2').text, 'ຫຼາຍໆ');
+  assert.equal(karaokeToLao('dee2').text, 'ດີໆ');
+  assert.equal(karaokeToLao('saep2').text, 'ແຊບໆ');
+  assert.equal(karaokeToLao('ngam2').text, 'ງາມໆ');
+  assert.equal(karaokeToLao('man la2').text, 'ແມ່ນ ລະໆ');
+  assert.ok(laoToKaraokeAlternatives('ຄວາມ', 'chat').some((a) => a.text === 'khuam'));
   assert.ok(karaokeToLaoAlternatives('me').some((a) => a.text === 'ແມ່'));
 });

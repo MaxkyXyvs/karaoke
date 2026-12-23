@@ -585,6 +585,11 @@ Object.assign(REVERSE_DICT, {
   'khob jai': 'ຂອບໃຈ',
   'khob jai laiy2': 'ຂອບໃຈຫຼາຍໆ',
   'laiy2': 'ຫຼາຍໆ',
+  'laiy': 'ຫຼາຍ',
+  'lai': 'ຫຼາຍ',
+  'man': 'ແມ່ນ',
+  'maen': 'ແມ່ນ',
+  'men': 'ແມ່ນ',
   'u sai': 'ຢູ່ໃສ',
   'you sai': 'ຢູ່ໃສ',
   'kum lung': 'ກຳລັງ',
@@ -799,6 +804,15 @@ Object.assign(REVERSE_DICT, {
   'naeo': 'ແນວ',
   'naew': 'ແນວ',
   'neo dh': 'ແນວໃດ',
+  // Common variants of ຄວາມ
+  'khwam': 'ຄວາມ',
+  'khvam': 'ຄວາມ',
+  'khuam': 'ຄວາມ',
+  'kwam': 'ຄວາມ',
+  'kvam': 'ຄວາມ',
+  'kuam': 'ຄວາມ',
+  'khwm': 'ຄວາມ',
+  'khvm': 'ຄວາມ',
   'sh': 'ໃສ',
   'dh': 'ໃດ',
   'ph': 'ເພິ່ນ',
@@ -1191,6 +1205,11 @@ export function karaokeToLao(input, customDict = {}) {
         }
       }
       tokens.push({ raw, roman: lao, isLao: true });
+      // Treat trailing '2' attached directly to a Lao karaoke word as repetition mark ໆ (e.g. laiy2 -> ຫຼາຍໆ, dee2 -> ດີໆ)
+      if (input[j] === '2' && (!input[j + 1] || !/[a-zA-Z0-9]/.test(input[j + 1]))) {
+        tokens.push({ raw: '2', roman: 'ໆ', isLao: true });
+        j++;
+      }
       i = j;
       continue;
     }
@@ -1228,6 +1247,7 @@ const ALT_SPELLING_RULES = [
   ['pen', ['pn']],
   ['yu', ['you', 'u']],
   ['sabaidee', ['sah baiy dee', 'sabaidi', 'sbd']],
+  ['khwam', ['khuam', 'khvam', 'kwam', 'khwm']],
 ];
 
 /**

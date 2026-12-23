@@ -1,130 +1,143 @@
 <!DOCTYPE html>
-<html lang="lo">
+<html lang="lo" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Kalaoke | ປ່ຽນລາວເປັນຄາລາໂອເກະ ຟຣີ (ບໍ່ຈຳກັດ)</title>
+  <title>OkeLao | ປ່ຽນພາສາລາວ ⇄ ຄາລາໂອເກະ ຟຣີ ບໍ່ຈຳກັດ</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=9" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Lao:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500&family=Noto+Sans+Lao:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=11" />
 </head>
 <body>
-  <div class="bg-grid"></div>
+  <div class="ambient-bg" aria-hidden="true"></div>
 
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#converter" class="brand">
-        <span class="brand-logo" aria-hidden="true">ລ</span>
-        <span class="brand-name">Kalaoke</span>
-        <span class="badge-unlimited">ບໍ່ຈຳກັດ</span>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#converter" class="brand" aria-label="OkeLao Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="8" fill="#0F172A"/>
+            <circle cx="14.5" cy="20" r="6" stroke="#FFFFFF" stroke-width="2.6"/>
+            <path d="M23.5 13V27H30.5" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="29.5" cy="14" r="2.2" fill="#10B981"/>
+          </svg>
+        </span>
+        <span class="brand-text">Oke<span class="brand-accent">Lao</span></span>
       </a>
 
-      <nav class="nav-actions">
+      <nav class="seg-nav" aria-label="Primary">
         <button class="nav-btn active" data-tab="converter">ແປພາສາ</button>
         <button class="nav-btn" data-tab="learn">ຮຽນ</button>
         <button class="nav-btn" data-tab="game">ເກມ</button>
       </nav>
+
+      <button class="theme-toggle" id="theme-toggle" title="ປ່ຽນໂໝດສີ (Light / Dark)" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
     </div>
   </header>
 
   <main class="container main-content">
     <!-- Converter View -->
     <section id="tab-converter" class="tab-panel active">
-      <div class="style-bar">
-        <span class="style-label">ຮູບແບບການຖອດສຽງ:</span>
+      <div class="hero">
+        <div class="hero-pill">✨ 100% ຟຣີ · Offline · ບໍ່ຈຳກັດ</div>
+        <h1>ປ່ຽນພາສາລາວ ⇄ <span class="text-gradient">Karaoke</span></h1>
+        <p class="hero-sub">
+          ຖອດສຽງ ແລະ ແປກັບໄປ-ກັບມາໄດ້ທັງພາສາລາວ, ພິມລົມ (ແຊັດ), ຕົວຫຍໍ້, MoH 2020 ແລະ BGN/PCGN
+        </p>
+      </div>
+
+      <div class="controls-row">
         <div class="style-pills" id="style-pills">
           <button class="style-pill active" data-style="chat">ພິມລົມ (Chat)</button>
           <button class="style-pill" data-style="moh">MoH 2020</button>
           <button class="style-pill" data-style="bgn">BGN/PCGN</button>
         </div>
-      </div>
-
-      <div class="converter-card">
-        <div class="converter-header">
-          <span class="lang-label" id="left-lang">ລາວ</span>
-          <button class="swap-btn" id="swap-btn" title="ສະຫຼັບທິດທາງ (ລາວ ⇄ Karaoke)">
-            ⇄
-          </button>
-          <span class="lang-label" id="right-lang">Karaoke</span>
-        </div>
-
-        <div class="converter-panes">
-          <div class="pane pane-left">
-            <textarea
-              id="input-text"
-              placeholder="ພິມ ຫຼື ວາງຂໍ້ຄວາມພາສາລາວທີ່ນີ້..."
-              spellcheck="false"
-            ></textarea>
-            <div class="pane-footer">
-              <div class="pane-actions">
-                <button class="action-btn" id="paste-btn">📋 ວາງ</button>
-                <button class="action-btn" id="clear-btn">✕ ລ້າງ</button>
-              </div>
-              <span class="char-count" id="char-count">0 ຕົວອັກສອນ</span>
-            </div>
-          </div>
-
-          <div class="pane pane-right">
-            <div id="output-text" class="output-display empty">ຂໍ້ຄວາມຄາລາໂອເກະຈະປາກົດຢູ່ນີ້</div>
-            <div class="pane-footer">
-              <div class="pane-actions">
-                <button class="action-btn" id="copy-btn">📄 ສຳເນົາ</button>
-              </div>
-              <span class="status-note" id="copy-status"></span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="quota-bar">
-        <span class="quota-unlimited">✓ ໃຊ້ງານຟຣີ ບໍ່ຈຳກັດຈຳນວນຄັ້ງ (Offline / Local)</span>
         <span class="style-desc" id="style-desc"></span>
       </div>
 
-      <div id="breakdown-card" class="breakdown-card hidden">
-        <div class="breakdown-title">ແຍກຕາມຄຳ / ພະຍາງ</div>
+      <div class="studio-grid">
+        <!-- Input Card -->
+        <div class="io-card">
+          <div class="io-head">
+            <span class="lang-badge" id="left-lang">ລາວ</span>
+            <span class="char-count" id="char-count">0 ຕົວອັກສອນ</span>
+          </div>
+          <textarea
+            id="input-text"
+            placeholder="ພິມ ຫຼື ວາງຂໍ້ຄວາມພາສາລາວທີ່ນີ້..."
+            spellcheck="false"
+          ></textarea>
+          <div class="io-foot">
+            <div class="pane-actions">
+              <button class="btn-soft" id="paste-btn">📋 ວາງ</button>
+              <button class="btn-soft" id="clear-btn">✕ ລ້າງ</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Swap Button -->
+        <div class="swap-wrap">
+          <button class="swap-fab" id="swap-btn" title="ສະຫຼັບທິດທາງ (ລາວ ⇄ Karaoke)">
+            ⇄
+          </button>
+        </div>
+
+        <!-- Output Card -->
+        <div class="io-card io-card-out">
+          <div class="io-head">
+            <span class="lang-badge lang-badge-accent" id="right-lang">Karaoke</span>
+            <span class="status-note" id="copy-status"></span>
+          </div>
+          <div id="output-text" class="output-display empty">ຂໍ້ຄວາມຄາລາໂອເກະຈະປາກົດຢູ່ນີ້</div>
+          <div class="io-foot">
+            <div class="pane-actions">
+              <button class="btn-primary" id="copy-btn">📄 ສຳເນົາຜົນຮັບ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="breakdown-card" class="surface-card hidden">
+        <div class="card-kicker">ແຍກຕາມຄຳ / ພະຍາງ</div>
         <div id="breakdown-chips" class="breakdown-chips"></div>
       </div>
 
-      <div id="alternatives-card" class="breakdown-card hidden">
-        <div class="breakdown-title">ສະແດງຕົວເລືອກອື່ນ (ກົດເພື່ອສຳເນົາ)</div>
+      <div id="alternatives-card" class="surface-card hidden">
+        <div class="card-kicker">ຕົວເລືອກອື່ນ (ກົດເພື່ອສຳເນົາ)</div>
         <div id="alternatives-list" class="alt-list"></div>
       </div>
 
       <!-- Teach / Feedback Loop Card -->
-      <div class="teach-card">
+      <div class="surface-card teach-card">
         <div class="teach-header">
           <div>
-            <strong>ສອນຄຳໃໝ່ / ແກ້ໄຂຄຳແປ (Custom Dictionary)</strong>
-            <div class="teach-sub">ບັນທຶກໄວ້ໃນເຄື່ອງ ເພື່ອໃຫ້ລະບົບຈື່ສະໄຕລ໌ໂອເກະລາວຂອງທ່ານ ແລະ Export ເປັນ <code>train.jsonl</code> ໄປເທຣນໄດ້</div>
+            <div class="card-title">ສອນຄຳໃໝ່ / ແກ້ໄຂຄຳແປ</div>
+            <div class="teach-sub">ບັນທຶກໄວ້ໃນເຄື່ອງ ເພື່ອໃຫ້ລະບົບຈື່ສະໄຕລ໌ຂອງທ່ານ ແລະ ສົ່ງອອກເປັນໄຟລ໌ <code>JSONL</code> ໄປເທຣນໄດ້</div>
           </div>
-          <button class="action-btn accent-btn" id="export-jsonl-btn">⬇ Export JSONL (<span id="custom-count">0</span>)</button>
+          <button class="btn-soft accent-soft" id="export-jsonl-btn">⬇ ສົ່ງອອກ JSONL (<span id="custom-count">0</span>)</button>
         </div>
         <div class="teach-form">
-          <input type="text" id="teach-lao" class="teach-input" placeholder="ພາສາລາວ (ເຊັ່ນ: ຮັກຫຼາຍ)" />
-          <input type="text" id="teach-kar" class="teach-input" placeholder="ຄາລາໂອເກະ / ໂຕຫຍໍ້ (ເຊັ່ນ: huk lai)" />
-          <button class="action-btn accent-btn" id="teach-save-btn">+ ບັນທຶກ</button>
+          <input type="text" id="teach-lao" class="field-input" placeholder="ພາສາລາວ (ເຊັ່ນ: ຮັກຫຼາຍ)" />
+          <input type="text" id="teach-kar" class="field-input" placeholder="ຄາລາໂອເກະ / ໂຕຫຍໍ້ (ເຊັ່ນ: huk lai)" />
+          <button class="btn-primary" id="teach-save-btn">+ ບັນທຶກ</button>
         </div>
         <div id="teach-status" class="status-note"></div>
         <div id="custom-list" class="custom-list"></div>
       </div>
 
-      <!-- Info & Reference Sections -->
+      <!-- Phrases -->
       <section class="info-section">
-        <h2>ພາສາຄາລາໂອເກະ (Lao Karaoke) ແມ່ນຫຍັງ?</h2>
-        <p>
-          ຄາລາໂອເກະ ແມ່ນການພິມພາສາລາວໂດຍໃຊ້ຕົວອັກສອນພາສາອັງກິດ (ອັກສອນລາຕິນ) ທີ່ໄວລຸ້ນ ແລະ ຄົນລາວທົ່ວໄປນິຍົມໃຊ້ພິມລົມກັນໃນ
-          Facebook, Messenger, WhatsApp ຫຼື ແອັບແຊັດຕ່າງໆ ເພື່ອຄວາມສະດວກ ແລະ ວ່ອງໄວ.
-          ເວັບນີ້ເຮັດວຽກໃນເຄື່ອງຂອງທ່ານໂດຍກົງ ຈຶ່ງສາມາດແປໄດ້ <strong>ບໍ່ຈຳກັດຈຳນວນຄັ້ງ</strong>.
-        </p>
-      </section>
-
-      <section class="info-section">
-        <h2>ປະໂຫຍກທີ່ໃຊ້ເລື້ອຍ (ກົດເພື່ອລອງແປ)</h2>
+        <h2>ປະໂຫຍກທີ່ໃຊ້ເລື້ອຍ <span class="muted-tag">ກົດເພື່ອລອງແປ</span></h2>
         <div id="phrases-grid" class="phrases-grid"></div>
       </section>
 
+      <!-- 3-style comparison -->
       <section class="info-section">
         <h2>ຄຳດຽວກັນ ຂຽນໄດ້ສາມແບບ</h2>
         <div class="table-wrap">
@@ -145,7 +158,7 @@
 
     <!-- Learn View -->
     <section id="tab-learn" class="tab-panel">
-      <div class="info-section">
+      <div class="info-section first-section">
         <h2>ຕາຕະລາງພະຍັນຊະນະລາວ ທຽບໂຕອັກສອນລາຕິນ</h2>
         <div class="table-wrap">
           <table class="ref-table">
@@ -180,9 +193,9 @@
         </div>
       </div>
 
-      <div class="info-section">
+      <div class="surface-card info-section">
         <h2>ຮູບວັນນະຍຸດ (Tone Marks)</h2>
-        <p>
+        <p class="prose">
           ໃນການພິມຄາລາໂອເກະ (Lao Karaoke) ຈະບໍ່ມີການໃສ່ເຄື່ອງໝາຍວັນນະຍຸດ (່, ້, ໊, ໋) ເພາະຕ້ອງອາໄສບໍລິບົດຂອງປະໂຫຍກໃນການອ່ານອອກສຽງ
           ເຊັ່ນ: <strong>ໄກ່ / ໄກ້ / ໄກ໋</strong> ອາດຂຽນວ່າ <code>kai</code> ຄືກັນ.
         </p>
@@ -208,12 +221,12 @@
 
     <!-- Game View -->
     <section id="tab-game" class="tab-panel">
-      <div class="game-card">
+      <div class="surface-card game-card">
         <div class="game-header">
           <h2>⚡ ເກມຝຶກພິມຄາລາໂອເກະ</h2>
           <div class="game-stats">
-            <span>ຄະແນນ: <strong id="game-score">0</strong></span>
-            <span>ຕິດຕໍ່ກັນ: <strong id="game-streak">0</strong> 🔥</span>
+            <span class="stat-pill">ຄະແນນ: <strong id="game-score">0</strong></span>
+            <span class="stat-pill">ຕິດຕໍ່ກັນ: <strong id="game-streak">0</strong> 🔥</span>
           </div>
         </div>
 
@@ -226,11 +239,11 @@
           <input
             type="text"
             id="game-input"
-            class="game-input"
+            class="field-input"
             placeholder="ພິມຄຳຕອບເປັນພາສາອັງກິດ (ເຊັ່ນ: sabaidee)..."
             autocomplete="off"
           />
-          <button id="game-skip" class="action-btn">ຂ້າມ ↻</button>
+          <button id="game-skip" class="btn-soft">ຂ້າມ ↻</button>
         </div>
 
         <div id="game-feedback" class="game-feedback"></div>
@@ -240,11 +253,11 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>Kalaoke Local • ປ່ຽນລາວ ⇄ Karaoke ຟຣີ ບໍ່ຈຳກັດ</span>
-      <span>100% Client-side • ບໍ່ເກັບຂໍ້ມູນສ່ວນຕົວ</span>
+      <span><strong>OkeLao</strong> · ປ່ຽນລາວ ⇄ Karaoke ຟຣີ ບໍ່ຈຳກັດ</span>
+      <span>100% Client-side · ເຮັດວຽກໃນເຄື່ອງຂອງທ່ານ</span>
     </div>
   </footer>
 
-  <script type="module" src="./src/app.js?v=3"></script>
+  <script type="module" src="./src/app.js?v=11"></script>
 </body>
 </html>

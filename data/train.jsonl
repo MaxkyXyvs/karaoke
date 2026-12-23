@@ -216,3 +216,15 @@
 {"direction":"karaoke_to_lao","style":"en-mix","input":"lol","target":"ຮາໆໆ"}
 {"direction":"karaoke_to_lao","style":"context","input":"idk va h neo dh","target":"ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"neo","target":"ແນວ"}
+{"direction":"lao_to_karaoke","style":"chat","input":"ຄວາມ","target":"khwam"}
+{"direction":"karaoke_to_lao","style":"chat","input":"khwam","target":"ຄວາມ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"khuam","target":"ຄວາມ"}
+{"direction":"karaoke_to_lao","style":"moh","input":"khvam","target":"ຄວາມ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"khwm","target":"ຄວາມ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"kwam","target":"ຄວາມ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"lai2","target":"ຫຼາຍໆ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"dee2","target":"ດີໆ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"saep2","target":"ແຊບໆ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"ngam2","target":"ງາມໆ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"man","target":"ແມ່ນ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"man la2","target":"ແມ່ນລະໆ"}

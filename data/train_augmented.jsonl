@@ -1,66 +1,66 @@
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ສະບາຍດີ", "target": "sabaidee"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbd", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidi", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zabaidee", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbd", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidii", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidaye", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xabaidee", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidi", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidy", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "sah baiy dee", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zbd", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xbd", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xabaidy", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbdy", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zabaidy", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbdy", "target": "ສະບາຍດີ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຂອບໃຈ", "target": "khopjai"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khawpjai", "target": "ຂອບໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopjai", "target": "ຂອບໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khobjai", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopchai", "target": "ຂອບໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khobjai", "target": "ຂອບໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khawpjai", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khpj", "target": "ຂອບໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopjai", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "khj", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "kbj", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "khob jai", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "moh", "input": "khobchai", "target": "ຂອບໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khobchy", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khbch", "target": "ຂອບໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khobchy", "target": "ຂອບໃຈ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ບໍ່ເປັນຫຍັງ", "target": "bor pen nyang"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br pen nyang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pen yang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br pn nyng", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b p n", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pen nyang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br pn nyng", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bo pen nyang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw pen nyang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpn", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br pen nyang", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pen gnang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pn nyang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpn", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pen yang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b p n", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "borpennyang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pn nyang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw pen nyang", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pen yung", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "bpen yang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bawpennyang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw pen yang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bw pn nyng", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw pen yung", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw pen gnang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw pen yang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bawpennyang", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw pn nyang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bw pn nyng", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpn yang", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpn yng", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b y", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "by", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpenyang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpn yng", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpn yang", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b y", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ເຈົ້າເຮັດຫຍັງຢູ່?", "target": "jao het nyang yu?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j h n y", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j ht nyng yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao het nyang yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaohetnyangyu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao het yang yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao het yung yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jhny", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao het gnang yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaohetnyangyu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao het nyang yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao hed nyang yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao het yang yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao het nyang yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j ht nyng yu?", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jhny", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j h n y", "target": "ເຈົ້າເຮັດຫຍັງຢູ່?"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "jhy", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "j h y", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "b", "target": "ບໍ່"}
@@ -70,174 +70,174 @@
 {"direction": "karaoke_to_lao", "style": "chat", "input": "dii", "target": "ດີ"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "555", "target": "ຮາໆໆ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ສະບາຍດີບໍ່?", "target": "sabaidee bor?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidy bor?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee baw?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee bor?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidaye bor?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbd bor?", "target": "ສະບາຍດີບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaideebor?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee bo?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s b", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidi bor?", "target": "ສະບາຍດີບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidii bor?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sb", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xabaidee bor?", "target": "ສະບາຍດີບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee br?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidaye bor?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee baw?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidy bor?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xabaidee bor?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sb", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee bo?", "target": "ສະບາຍດີບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zabaidee bor?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidee bor?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sabaidi bor?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbd bor?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s b", "target": "ສະບາຍດີບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "sbd b?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbdb?", "target": "ສະບາຍດີບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xbd b?", "target": "ສະບາຍດີບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zbd b?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xbd b?", "target": "ສະບາຍດີບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbdb?", "target": "ສະບາຍດີບໍ່?"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ກິນເຂົ້າແລ້ວບໍ່?", "target": "kin khao laew bor?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k l b", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao lw bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laew baw?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laeo bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laew br?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laew bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laew bo?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhaolaewbor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laeo bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn kh lw bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kklb", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laew br?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k l b", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao lw bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn kh lw bor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhaolaewbor?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao laew baw?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "kin khao leo b?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn kh l b?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhaoleob?", "target": "ກິນເຂົ້າແລ້ວບໍ່?"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຂອບໃຈຫຼາຍໆ", "target": "khopjai lai lai"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kll", "target": "ຂອບໃຈຫຼາຍໆ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopjai lai lai", "target": "ຂອບໃຈຫຼາຍໆ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khpj l l", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khobjai lai lai", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopchai lai lai", "target": "ຂອບໃຈຫຼາຍໆ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khawpjai lai lai", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k l l", "target": "ຂອບໃຈຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kll", "target": "ຂອບໃຈຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khpj l l", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopjailailai", "target": "ຂອບໃຈຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khawpjai lai lai", "target": "ຂອບໃຈຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopjai lai lai", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "khj lai lai", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "khob jai laiy2", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "khopjai lai2", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khjlailai", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khj l l", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຂ້ອຍຮັກເຈົ້າ", "target": "khoy hak jao"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoy hak chao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k h j", "target": "ຂ້ອຍຮັກເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khj", "target": "ຂ້ອຍຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khy hk j", "target": "ຂ້ອຍຮັກເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoy huk jao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoyhakjao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoy hak jao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k h j", "target": "ຂ້ອຍຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoy huk jao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khj", "target": "ຂ້ອຍຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoy hak chao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoyhakjao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "khoi huk jao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi huk chao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoihukjao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kh hk j", "target": "ຂ້ອຍຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoihukjao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi huk chao", "target": "ຂ້ອຍຮັກເຈົ້າ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຂໍໂທດ", "target": "khothot"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khtht", "target": "ຂໍໂທດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khrthrt", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khothot", "target": "ຂໍໂທດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khrthrt", "target": "ຂໍໂທດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khtht", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "khaw thot", "target": "ຂໍໂທດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kt", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khaw thrt", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khawthot", "target": "ຂໍໂທດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kt", "target": "ຂໍໂທດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khw tht", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k t", "target": "ຂໍໂທດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khw tht", "target": "ຂໍໂທດ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ລາຄາເທົ່າໃດ?", "target": "lakha thaodai?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "l t", "target": "ລາຄາເທົ່າໃດ?"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lt", "target": "ລາຄາເທົ່າໃດ?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lakha thaodai?", "target": "ລາຄາເທົ່າໃດ?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lakhathaodai?", "target": "ລາຄາເທົ່າໃດ?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lt", "target": "ລາຄາເທົ່າໃດ?"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "l t", "target": "ລາຄາເທົ່າໃດ?"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lkh thaodai?", "target": "ລາຄາເທົ່າໃດ?"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "ຫ້ອງນ້ຳຢູ່ໃສ?", "target": "hongnam yusai?"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ແຊບຫຼາຍ!", "target": "saep lai!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zaep lai!", "target": "ແຊບຫຼາຍ!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sp lai!", "target": "ແຊບຫຼາຍ!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaep lai!", "target": "ແຊບຫຼາຍ!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s l", "target": "ແຊບຫຼາຍ!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "saeplai!", "target": "ແຊບຫຼາຍ!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sl", "target": "ແຊບຫຼາຍ!"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "saep lai!", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaep lai!", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "saeplai!", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sp lai!", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zaep lai!", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sl", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s l", "target": "ແຊບຫຼາຍ!"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "sep lai!", "target": "ແຊບຫຼາຍ!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "seplai!", "target": "ແຊບຫຼາຍ!"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zep lai!", "target": "ແຊບຫຼາຍ!"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xep lai!", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zep lai!", "target": "ແຊບຫຼາຍ!"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "seplai!", "target": "ແຊບຫຼາຍ!"}
 {"direction": "lao_to_karaoke", "style": "moh", "input": "ກະຊວງສາທາລະນະສຸກ", "target": "kasouang sathanasouk"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kasuang sathanasuk", "target": "ກະຊວງສາທາລະນະສຸກ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ks", "target": "ກະຊວງສາທາລະນະສຸກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k s", "target": "ກະຊວງສາທາລະນະສຸກ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kasouang sathanasouk", "target": "ກະຊວງສາທາລະນະສຸກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kaxouang xathanaxouk", "target": "ກະຊວງສາທາລະນະສຸກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kazouang zathanazouk", "target": "ກະຊວງສາທາລະນະສຸກ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ks", "target": "ກະຊວງສາທາລະນະສຸກ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kasuang sathanasuk", "target": "ກະຊວງສາທາລະນະສຸກ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kasouangsathanasouk", "target": "ກະຊວງສາທາລະນະສຸກ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kasouang sathanasouk", "target": "ກະຊວງສາທາລະນະສຸກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ksng sthnsk", "target": "ກະຊວງສາທາລະນະສຸກ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kasouangsathanasouk", "target": "ກະຊວງສາທາລະນະສຸກ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ສະບາຍດີ", "target": "sah baiy dee"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xah baiy dee", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sahbaiydee", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s b d", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sh by d", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy daye", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sa baiy dee", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zah baiy dee", "target": "ສະບາຍດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy di", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dy", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy di", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy daye", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xah baiy dee", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s b d", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sahbaiydee", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zah baiy dee", "target": "ສະບາຍດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dii", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sa baiy dee", "target": "ສະບາຍດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sh by d", "target": "ສະບາຍດີ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ເຈົ້າເຮັດຫຍັງຢູ່", "target": "jao h y u"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jhyu", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j h y u", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao h y u", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao h y u", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaohyu", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao h y u", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "slang-aug", "input": "jao hed yung you", "target": "ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຂ້ອຍຮັກເຈົ້າ", "target": "khoi huk jao"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ", "target": "sah baiy dee jao sah baiy dee bor"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy daye jao sah baiy daye bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zah baiy dee jao zah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee chao sah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sa baiy dee jao sa baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xah baiy dee jao xah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dy jao sah baiy dy bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy di jao sah baiy di bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee jao sah baiy dee bo", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee jao sah baiy dee br", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dy jao sah baiy dy bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xah baiy dee jao xah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy daye jao sah baiy daye bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee jao sah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee chao sah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy di jao sah baiy di bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbdjsbdb", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dii jao sah baiy dii bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zah baiy dee jao zah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee jao sah baiy dee baw", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s b d j s b d b", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sahbaiydeejaosahbaiydeebor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee jao sah baiy dee baw", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee jao sah baiy dee br", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dii jao sah baiy dii bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sbdjsbdb", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sah baiy dee jao sah baiy dee bor", "target": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ເຈົ້າຢູ່ໃສ", "target": "jao u sai"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jus", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao u sai", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao u zai", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao u sai", "target": "ເຈົ້າຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j u s", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao u sai", "target": "ເຈົ້າຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao u xai", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao u sai", "target": "ເຈົ້າຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaousai", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao u zai", "target": "ເຈົ້າຢູ່ໃສ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຂ້ອຍກຳລັງໄປ", "target": "khoi kum lung pai"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoikumlungpai", "target": "ຂ້ອຍກຳລັງໄປ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k l p", "target": "ຂ້ອຍກຳລັງໄປ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kklp", "target": "ຂ້ອຍກຳລັງໄປ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi kum lung pai", "target": "ຂ້ອຍກຳລັງໄປ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kh km lng p", "target": "ຂ້ອຍກຳລັງໄປ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k l p", "target": "ຂ້ອຍກຳລັງໄປ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi kum lung pai", "target": "ຂ້ອຍກຳລັງໄປ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kklp", "target": "ຂ້ອຍກຳລັງໄປ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ອັນນີ້ເທົ່າໃດ", "target": "un ni thao dai"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "untd", "target": "ອັນນີ້ເທົ່າໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "un ni thao dai", "target": "ອັນນີ້ເທົ່າໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "un ni th d", "target": "ອັນນີ້ເທົ່າໃດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "unnithaodai", "target": "ອັນນີ້ເທົ່າໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "u n t d", "target": "ອັນນີ້ເທົ່າໃດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "untd", "target": "ອັນນີ້ເທົ່າໃດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "unnithaodai", "target": "ອັນນີ້ເທົ່າໃດ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຂອບໃຈຫຼາຍໆ", "target": "khob jai laiy2"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k j l", "target": "ຂອບໃຈຫຼາຍໆ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khb j laiy2", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khob chai laiy2", "target": "ຂອບໃຈຫຼາຍໆ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khobjailaiy2", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kjl", "target": "ຂອບໃຈຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khb j laiy2", "target": "ຂອບໃຈຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k j l", "target": "ຂອບໃຈຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khobjailaiy2", "target": "ຂອບໃຈຫຼາຍໆ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ພົບກັນມື້ອື່ນ", "target": "phob kun mue uen"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phb kn m un", "target": "ພົບກັນມື້ອື່ນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p k m u", "target": "ພົບກັນມື້ອື່ນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phobkunmueuen", "target": "ພົບກັນມື້ອື່ນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pkmu", "target": "ພົບກັນມື້ອື່ນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phob kun mue uen", "target": "ພົບກັນມື້ອື່ນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p k m u", "target": "ພົບກັນມື້ອື່ນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phb kn m un", "target": "ພົບກັນມື້ອື່ນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pkmu", "target": "ພົບກັນມື້ອື່ນ"}
 {"direction": "lao_to_karaoke", "style": "moh", "input": "ຂອບໃຈ", "target": "khopchai"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopchy", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khawpchai", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khpch", "target": "ຂອບໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khopchy", "target": "ຂອບໃຈ"}
 {"direction": "lao_to_karaoke", "style": "bgn", "input": "ຫຍັງ", "target": "gnang"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "gnng", "target": "ຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "gnang", "target": "ຫຍັງ"}
@@ -250,111 +250,111 @@
 {"direction": "karaoke_to_lao", "style": "slang", "input": "pn", "target": "ເປັນ"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "dr", "target": "ເດີ"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "hed y", "target": "ເຮັດຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hy", "target": "ເຮັດຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h y", "target": "ເຮັດຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hd y", "target": "ເຮັດຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hedy", "target": "ເຮັດຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h y", "target": "ເຮັດຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hy", "target": "ເຮັດຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "hed yung you", "target": "ເຮັດຫຍັງຢູ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h y y", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hed yung yu", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hed yung u", "target": "ເຮັດຫຍັງຢູ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hd yng y", "target": "ເຮັດຫຍັງຢູ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h y y", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hedyungyou", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hyy", "target": "ເຮັດຫຍັງຢູ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hd yng y", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "kin khao leo bor", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo bo", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo baw", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k l b", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo br", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhaoleobor", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn kh l br", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kklb", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhaoleobor", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k l b", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo bo", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo br", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kin khao leo baw", "target": "ກິນເຂົ້າແລ້ວບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "khoi bor dai pai", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoibordaipai", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi bo dai pai", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi baw dai pai", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k b d p", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kbdp", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi br dai pai", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kh br d p", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kbdp", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoi baw dai pai", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k b d p", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khoibordaipai", "target": "ຂ້ອຍບໍ່ໄດ້ໄປ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "jao you sai", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jys", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j y s", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao you sai", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao you xai", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao you zai", "target": "ເຈົ້າຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao yu sai", "target": "ເຈົ້າຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaoyousai", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao you sai", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j y s", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jys", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao you zai", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao you xai", "target": "ເຈົ້າຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jao yu sai", "target": "ເຈົ້າຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "khit hot", "target": "ຄິດຮອດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kh", "target": "ຄິດຮອດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kit hot", "target": "ຄິດຮອດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kht ht", "target": "ຄິດຮອດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khit hrt", "target": "ຄິດຮອດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k h", "target": "ຄິດຮອດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khithot", "target": "ຄິດຮອດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kit hot", "target": "ຄິດຮອດ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "dee jai", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dj", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dii jai", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dy jai", "target": "ດີໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dee chai", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "deejai", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "daye jai", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "d j", "target": "ດີໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "di jai", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dy jai", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dj", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "deejai", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "d j", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "daye jai", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dii jai", "target": "ດີໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "sia jai", "target": "ເສຍໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sj", "target": "ເສຍໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "siajai", "target": "ເສຍໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sj", "target": "ເສຍໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xia jai", "target": "ເສຍໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zia jai", "target": "ເສຍໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s j", "target": "ເສຍໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sia chai", "target": "ເສຍໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zia jai", "target": "ເສຍໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "khao jai", "target": "ເຂົ້າໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kh j", "target": "ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khaojai", "target": "ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kj", "target": "ເຂົ້າໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khao chai", "target": "ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k j", "target": "ເຂົ້າໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kh j", "target": "ເຂົ້າໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khao chai", "target": "ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "bor khao jai", "target": "ບໍ່ເຂົ້າໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bo khao jai", "target": "ບໍ່ເຂົ້າໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b k j", "target": "ບໍ່ເຂົ້າໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw khao jai", "target": "ບໍ່ເຂົ້າໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br kh j", "target": "ບໍ່ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor khao chai", "target": "ບໍ່ເຂົ້າໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br khao jai", "target": "ບໍ່ເຂົ້າໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bo khao jai", "target": "ບໍ່ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "borkhaojai", "target": "ບໍ່ເຂົ້າໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br khao jai", "target": "ບໍ່ເຂົ້າໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br kh j", "target": "ບໍ່ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bkj", "target": "ບໍ່ເຂົ້າໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "baw khao jai", "target": "ບໍ່ເຂົ້າໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b k j", "target": "ບໍ່ເຂົ້າໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "zok dee", "target": "ໂຊກດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok daye", "target": "ໂຊກດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok dii", "target": "ໂຊກດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zk d", "target": "ໂຊກດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zd", "target": "ໂຊກດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok dy", "target": "ໂຊກດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok di", "target": "ໂຊກດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok dii", "target": "ໂຊກດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok daye", "target": "ໂຊກດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "z d", "target": "ໂຊກດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zokdee", "target": "ໂຊກດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zk d", "target": "ໂຊກດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok di", "target": "ໂຊກດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zok dy", "target": "ໂຊກດີ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "yin dee", "target": "ຍິນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yd", "target": "ຍິນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yin dii", "target": "ຍິນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yin dy", "target": "ຍິນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yin daye", "target": "ຍິນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y d", "target": "ຍິນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yindee", "target": "ຍິນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yn d", "target": "ຍິນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yin di", "target": "ຍິນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yin dii", "target": "ຍິນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yin daye", "target": "ຍິນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yn d", "target": "ຍິນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "phob kun", "target": "ພົບກັນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phobkun", "target": "ພົບກັນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phb kn", "target": "ພົບກັນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p k", "target": "ພົບກັນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phobkun", "target": "ພົບກັນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pk", "target": "ພົບກັນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p k", "target": "ພົບກັນ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "khor thod", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khorthod", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khr thd", "target": "ຂໍໂທດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br pen yung", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br pn yng", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b p y", "target": "ບໍ່ເປັນຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "br pen yung", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bpy", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bo pen yung", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bor pn yung", "target": "ບໍ່ເປັນຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b p y", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "borpenyung", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "huk", "target": "ຮັກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hk", "target": "ຮັກ"}
@@ -375,14 +375,14 @@
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phn", "target": "ເພື່ອນ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "tah lard", "target": "ຕະຫຼາດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "t l", "target": "ຕະຫຼາດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tl", "target": "ຕະຫຼາດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ta lard", "target": "ຕະຫຼາດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "th lrd", "target": "ຕະຫຼາດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tl", "target": "ຕະຫຼາດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tahlard", "target": "ຕະຫຼາດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ta lard", "target": "ຕະຫຼາດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tah lad", "target": "ຕະຫຼາດ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "harn", "target": "ຮ້ານ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hrn", "target": "ຮ້ານ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "han", "target": "ຮ້ານ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hrn", "target": "ຮ້ານ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "ngern", "target": "ເງິນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ngrn", "target": "ເງິນ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "mue nee", "target": "ມື້ນີ້"}
@@ -390,76 +390,76 @@
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "m n", "target": "ມື້ນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mn", "target": "ມື້ນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "mue uen", "target": "ມື້ອື່ນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mueuen", "target": "ມື້ອື່ນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "m un", "target": "ມື້ອື່ນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mu", "target": "ມື້ອື່ນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "m u", "target": "ມື້ອື່ນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mueuen", "target": "ມື້ອື່ນ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "torn zao", "target": "ຕອນເຊົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tz", "target": "ຕອນເຊົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "t z", "target": "ຕອນເຊົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tornzao", "target": "ຕອນເຊົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "t z", "target": "ຕອນເຊົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "trn z", "target": "ຕອນເຊົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "torn laeng", "target": "ຕອນແລງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "t l", "target": "ຕອນແລງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tl", "target": "ຕອນແລງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "trn lng", "target": "ຕອນແລງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tl", "target": "ຕອນແລງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tornlaeng", "target": "ຕອນແລງ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "khuen nee", "target": "ຄືນນີ້"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn", "target": "ຄືນນີ້"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khn n", "target": "ຄືນນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khuennee", "target": "ຄືນນີ້"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn", "target": "ຄືນນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k n", "target": "ຄືນນີ້"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khn n", "target": "ຄືນນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "vay la", "target": "ເວລາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vl", "target": "ເວລາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vy la", "target": "ເວລາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "v l", "target": "ເວລາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vayla", "target": "ເວລາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "v l", "target": "ເວລາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vy la", "target": "ເວລາ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "pai sai", "target": "ໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ps", "target": "ໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai xai", "target": "ໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "paisai", "target": "ໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p s", "target": "ໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai xai", "target": "ໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai zai", "target": "ໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p s", "target": "ໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ps", "target": "ໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "zuay dae", "target": "ຊ່ວຍແດ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zy d", "target": "ຊ່ວຍແດ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zuaydae", "target": "ຊ່ວຍແດ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zd", "target": "ຊ່ວຍແດ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "z d", "target": "ຊ່ວຍແດ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zuaydae", "target": "ຊ່ວຍແດ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zy d", "target": "ຊ່ວຍແດ່"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "hed viek", "target": "ເຮັດວຽກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hv", "target": "ເຮັດວຽກ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hd vk", "target": "ເຮັດວຽກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h v", "target": "ເຮັດວຽກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hedviek", "target": "ເຮັດວຽກ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hd vk", "target": "ເຮັດວຽກ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "ngarm", "target": "ງາມ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ngam", "target": "ງາມ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ngrm", "target": "ງາມ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ngam", "target": "ງາມ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "arn", "target": "ອ່ານ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "an", "target": "ອ່ານ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "phor", "target": "ພໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phr", "target": "ພໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "vun nee", "target": "ວັນນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "v n", "target": "ວັນນີ້"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vunnee", "target": "ວັນນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vn", "target": "ວັນນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vn n", "target": "ວັນນີ້"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vunnee", "target": "ວັນນີ້"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "la kha thao dai", "target": "ລາຄາເທົ່າໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "l k t d", "target": "ລາຄາເທົ່າໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "la kh th d", "target": "ລາຄາເທົ່າໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lakhathaodai", "target": "ລາຄາເທົ່າໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lktd", "target": "ລາຄາເທົ່າໃດ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ຄິດຮອດເດ", "target": "khit hot day"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kht ht dy", "target": "ຄິດຮອດເດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khithotday", "target": "ຄິດຮອດເດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k h d", "target": "ຄິດຮອດເດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khit hrt day", "target": "ຄິດຮອດເດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khd", "target": "ຄິດຮອດເດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khit hot day", "target": "ຄິດຮອດເດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kit hot day", "target": "ຄິດຮອດເດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khithotday", "target": "ຄິດຮອດເດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kht ht dy", "target": "ຄິດຮອດເດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khithrtday", "target": "ຄິດຮອດເດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khit hrt day", "target": "ຄິດຮອດເດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khd", "target": "ຄິດຮອດເດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kit hrt day", "target": "ຄິດຮອດເດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kht hrt dy", "target": "ຄິດຮອດເດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kt hrt dy", "target": "ຄິດຮອດເດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khithrtday", "target": "ຄິດຮອດເດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kithrtday", "target": "ຄິດຮອດເດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kt hrt dy", "target": "ຄິດຮອດເດ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "day", "target": "ເດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dy", "target": "ເດ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ເດ", "target": "day"}
@@ -487,95 +487,95 @@
 {"direction": "karaoke_to_lao", "style": "slang", "input": "ph", "target": "ໃຜ"}
 {"direction": "lao_to_karaoke", "style": "slang", "input": "ໃຜ", "target": "ph"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "ph pai laew", "target": "ເພິ່ນໄປແລ້ວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ph pai leo", "target": "ເພິ່ນໄປແລ້ວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p p l", "target": "ເພິ່ນໄປແລ້ວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ppl", "target": "ເພິ່ນໄປແລ້ວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ph pai laeo", "target": "ເພິ່ນໄປແລ້ວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phpailaew", "target": "ເພິ່ນໄປແລ້ວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ph pai lw", "target": "ເພິ່ນໄປແລ້ວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ph p lw", "target": "ເພິ່ນໄປແລ້ວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ppl", "target": "ເພິ່ນໄປແລ້ວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p p l", "target": "ເພິ່ນໄປແລ້ວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phpailaew", "target": "ເພິ່ນໄປແລ້ວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ph pai leo", "target": "ເພິ່ນໄປແລ້ວ"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "ph ma", "target": "ໃຜມາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pm", "target": "ໃຜມາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phma", "target": "ໃຜມາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p m", "target": "ໃຜມາ"}
 {"direction": "karaoke_to_lao", "style": "name", "input": "drk fah", "target": "ດອກຟ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "drkfah", "target": "ດອກຟ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "drk fh", "target": "ດອກຟ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "d f", "target": "ດອກຟ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "drk fa", "target": "ດອກຟ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "df", "target": "ດອກຟ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "drkfah", "target": "ດອກຟ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "d f", "target": "ດອກຟ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "drk fh", "target": "ດອກຟ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "drk fa", "target": "ດອກຟ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "drkfa", "target": "ດອກຟ້າ"}
 {"direction": "karaoke_to_lao", "style": "name", "input": "dok fa", "target": "ດອກຟ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dk fa", "target": "ດອກຟ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dokfa", "target": "ດອກຟ້າ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ດອກຟ້າ", "target": "drk fah"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "so fa", "target": "ໂຊຟາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xo fa", "target": "ໂຊຟາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sofa", "target": "ໂຊຟາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s f", "target": "ໂຊຟາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sf", "target": "ໂຊຟາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s f", "target": "ໂຊຟາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zo fa", "target": "ໂຊຟາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xofa", "target": "ໂຊຟາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xo fa", "target": "ໂຊຟາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zofa", "target": "ໂຊຟາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xofa", "target": "ໂຊຟາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xf", "target": "ໂຊຟາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "x f", "target": "ໂຊຟາ"}
 {"direction": "lao_to_karaoke", "style": "chat", "input": "ໂຊຟາ", "target": "so fa"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "h yh u", "target": "ເຮັດຫຍັງຢູ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h y u", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hyhu", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hyu", "target": "ເຮັດຫຍັງຢູ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h y u", "target": "ເຮັດຫຍັງຢູ່"}
 {"direction": "karaoke_to_lao", "style": "slang", "input": "yh", "target": "ຫຍັງ"}
 {"direction": "lao_to_karaoke", "style": "slang", "input": "ຫຍັງ", "target": "yh"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "pai h jao", "target": "ໄປຫາເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phj", "target": "ໄປຫາເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai h chao", "target": "ໄປຫາເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p h j", "target": "ໄປຫາເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "paihjao", "target": "ໄປຫາເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p h j", "target": "ໄປຫາເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai h chao", "target": "ໄປຫາເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phj", "target": "ໄປຫາເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "dee j", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dy j", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "di j", "target": "ດີໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dii j", "target": "ດີໃຈ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "deej", "target": "ດີໃຈ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "daye j", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dy j", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "deej", "target": "ດີໃຈ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "di j", "target": "ດີໃຈ"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "j pai sh", "target": "ເຈົ້າໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j p s", "target": "ເຈົ້າໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jpaish", "target": "ເຈົ້າໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j pai xh", "target": "ເຈົ້າໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jps", "target": "ເຈົ້າໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j pai zh", "target": "ເຈົ້າໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j p s", "target": "ເຈົ້າໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j p sh", "target": "ເຈົ້າໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j pai zh", "target": "ເຈົ້າໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jpaish", "target": "ເຈົ້າໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jps", "target": "ເຈົ້າໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "y sh", "target": "ຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y xh", "target": "ຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y s", "target": "ຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ys", "target": "ຢູ່ໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ysh", "target": "ຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y zh", "target": "ຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y xh", "target": "ຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ysh", "target": "ຢູ່ໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ys", "target": "ຢູ່ໃສ"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "jao ma kup ph", "target": "ເຈົ້າມາກັບໃຜ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaomakupph", "target": "ເຈົ້າມາກັບໃຜ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j ma kp ph", "target": "ເຈົ້າມາກັບໃຜ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jmkp", "target": "ເຈົ້າມາກັບໃຜ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j m k p", "target": "ເຈົ້າມາກັບໃຜ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao ma kup ph", "target": "ເຈົ້າມາກັບໃຜ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jmkp", "target": "ເຈົ້າມາກັບໃຜ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaomakupph", "target": "ເຈົ້າມາກັບໃຜ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j m k p", "target": "ເຈົ້າມາກັບໃຜ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j ma kp ph", "target": "ເຈົ້າມາກັບໃຜ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "vientiane", "target": "ວຽງຈັນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "vntn", "target": "ວຽງຈັນ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "luang prabang", "target": "ຫຼວງພະບາງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "l p", "target": "ຫຼວງພະບາງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lng prbng", "target": "ຫຼວງພະບາງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "luangprabang", "target": "ຫຼວງພະບາງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "l p", "target": "ຫຼວງພະບາງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lp", "target": "ຫຼວງພະບາງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lng prbng", "target": "ຫຼວງພະບາງ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "pakse", "target": "ປາກເຊ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pakze", "target": "ປາກເຊ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pakxe", "target": "ປາກເຊ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pakze", "target": "ປາກເຊ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pks", "target": "ປາກເຊ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "savannakhet", "target": "ສະຫວັນນະເຂດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "savannakhed", "target": "ສະຫວັນນະເຂດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zavannakhet", "target": "ສະຫວັນນະເຂດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xavannakhet", "target": "ສະຫວັນນະເຂດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zavannakhet", "target": "ສະຫວັນນະເຂດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "savannakhed", "target": "ສະຫວັນນະເຂດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "svnnkht", "target": "ສະຫວັນນະເຂດ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "champasak", "target": "ຈຳປາສັກ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chmpsk", "target": "ຈຳປາສັກ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "champaxak", "target": "ຈຳປາສັກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "champazak", "target": "ຈຳປາສັກ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "champaxak", "target": "ຈຳປາສັກ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chmpsk", "target": "ຈຳປາສັກ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "attapeu", "target": "ອັດຕະປື"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "attp", "target": "ອັດຕະປື"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "bokeo", "target": "ບໍ່ແກ້ວ"}
@@ -583,40 +583,40 @@
 {"direction": "karaoke_to_lao", "style": "place", "input": "bolikhamxai", "target": "ບໍລິຄຳໄຊ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "blkhmx", "target": "ບໍລິຄຳໄຊ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "houaphanh", "target": "ຫົວພັນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "huaphanh", "target": "ຫົວພັນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hphnh", "target": "ຫົວພັນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "huaphanh", "target": "ຫົວພັນ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "khammouane", "target": "ຄຳມ່ວນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khmmn", "target": "ຄຳມ່ວນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khammuane", "target": "ຄຳມ່ວນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khmmn", "target": "ຄຳມ່ວນ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "luang namtha", "target": "ຫຼວງນ້ຳທາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "luangnamtha", "target": "ຫຼວງນ້ຳທາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lng nmth", "target": "ຫຼວງນ້ຳທາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ln", "target": "ຫຼວງນ້ຳທາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "l n", "target": "ຫຼວງນ້ຳທາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lng nmth", "target": "ຫຼວງນ້ຳທາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "luangnamtha", "target": "ຫຼວງນ້ຳທາ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "oudomxay", "target": "ອຸດົມໄຊ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "udomxay", "target": "ອຸດົມໄຊ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "odmxy", "target": "ອຸດົມໄຊ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "udomxay", "target": "ອຸດົມໄຊ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "phongsaly", "target": "ຜົ້ງສາລີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phngsly", "target": "ຜົ້ງສາລີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phongzaly", "target": "ຜົ້ງສາລີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phngsly", "target": "ຜົ້ງສາລີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "phongxaly", "target": "ຜົ້ງສາລີ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "salavan", "target": "ສາລະວັນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xalavan", "target": "ສາລະວັນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "slvn", "target": "ສາລະວັນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zalavan", "target": "ສາລະວັນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "slvn", "target": "ສາລະວັນ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "xaignabouli", "target": "ໄຊຍະບູລີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xgnbl", "target": "ໄຊຍະບູລີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaignabuli", "target": "ໄຊຍະບູລີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xgnbl", "target": "ໄຊຍະບູລີ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "xaisomboun", "target": "ໄຊສົມບູນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaisombun", "target": "ໄຊສົມບູນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xsmbn", "target": "ໄຊສົມບູນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaizomboun", "target": "ໄຊສົມບູນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaixomboun", "target": "ໄຊສົມບູນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaisombun", "target": "ໄຊສົມບູນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xsmbn", "target": "ໄຊສົມບູນ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "xekong", "target": "ເຊກອງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xkng", "target": "ເຊກອງ"}
 {"direction": "karaoke_to_lao", "style": "place", "input": "xiangkhouang", "target": "ຊຽງຂວາງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xiangkhuang", "target": "ຊຽງຂວາງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xngkhng", "target": "ຊຽງຂວາງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xiangkhuang", "target": "ຊຽງຂວາງ"}
 {"direction": "karaoke_to_lao", "style": "particle", "input": "dae", "target": "ແດ່"}
 {"direction": "karaoke_to_lao", "style": "particle", "input": "nor", "target": "ເນາະ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "nr", "target": "ເນາະ"}
@@ -635,9 +635,9 @@
 {"direction": "karaoke_to_lao", "style": "chat", "input": "kafae", "target": "ກາເຟ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kf", "target": "ກາເຟ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "tholasap", "target": "ໂທລະສັບ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tholazap", "target": "ໂທລະສັບ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tholaxap", "target": "ໂທລະສັບ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "thlsp", "target": "ໂທລະສັບ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tholaxap", "target": "ໂທລະສັບ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tholazap", "target": "ໂທລະສັບ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "paithiao", "target": "ໄປທ່ຽວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pth", "target": "ໄປທ່ຽວ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "kapban", "target": "ກັບບ້ານ"}
@@ -645,52 +645,52 @@
 {"direction": "karaoke_to_lao", "style": "chat", "input": "nonlap", "target": "ນອນຫຼັບ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "nnlp", "target": "ນອນຫຼັບ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "saep nor", "target": "ແຊບເນາະ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sn", "target": "ແຊບເນາະ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zaep nor", "target": "ແຊບເນາະ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "saepnor", "target": "ແຊບເນາະ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaep nor", "target": "ແຊບເນາະ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s n", "target": "ແຊບເນາະ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "saepnor", "target": "ແຊບເນາະ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zaep nor", "target": "ແຊບເນາະ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sn", "target": "ແຊບເນາະ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaep nor", "target": "ແຊບເນາະ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sp nr", "target": "ແຊບເນາະ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "pai der", "target": "ໄປເດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai dayr", "target": "ໄປເດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pd", "target": "ໄປເດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p dr", "target": "ໄປເດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai day", "target": "ໄປເດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai dr", "target": "ໄປເດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "paider", "target": "ໄປເດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p d", "target": "ໄປເດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai dr", "target": "ໄປເດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai day", "target": "ໄປເດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p dr", "target": "ໄປເດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pd", "target": "ໄປເດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pai dayr", "target": "ໄປເດີ"}
 {"direction": "karaoke_to_lao", "style": "tone-context", "input": "si khao", "target": "ສີຂາວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s k", "target": "ສີຂາວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zi khao", "target": "ສີຂາວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xi khao", "target": "ສີຂາວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sk", "target": "ສີຂາວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "si kh", "target": "ສີຂາວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zi khao", "target": "ສີຂາວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sk", "target": "ສີຂາວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "sikhao", "target": "ສີຂາວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "s k", "target": "ສີຂາວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xi khao", "target": "ສີຂາວ"}
 {"direction": "karaoke_to_lao", "style": "tone-context", "input": "an khao", "target": "ອ່ານຂ່າວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ak", "target": "ອ່ານຂ່າວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "an kh", "target": "ອ່ານຂ່າວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "a k", "target": "ອ່ານຂ່າວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ak", "target": "ອ່ານຂ່າວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ankhao", "target": "ອ່ານຂ່າວ"}
 {"direction": "karaoke_to_lao", "style": "tone-context", "input": "kin khao", "target": "ກິນເຂົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kk", "target": "ກິນເຂົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn kh", "target": "ກິນເຂົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k", "target": "ກິນເຂົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn kh", "target": "ກິນເຂົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kk", "target": "ກິນເຂົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhao", "target": "ກິນເຂົ້າ"}
 {"direction": "karaoke_to_lao", "style": "tone-context", "input": "pi mai", "target": "ປີໃໝ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pimai", "target": "ປີໃໝ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pi m", "target": "ປີໃໝ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pm", "target": "ປີໃໝ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "p m", "target": "ປີໃໝ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pm", "target": "ປີໃໝ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pi m", "target": "ປີໃໝ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "pimai", "target": "ປີໃໝ່"}
 {"direction": "karaoke_to_lao", "style": "tone-context", "input": "huean mai", "target": "ເຮືອນໃໝ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hm", "target": "ເຮືອນໃໝ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h m", "target": "ເຮືອນໃໝ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hueanmai", "target": "ເຮືອນໃໝ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hn m", "target": "ເຮືອນໃໝ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hm", "target": "ເຮືອນໃໝ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h m", "target": "ເຮືອນໃໝ່"}
 {"direction": "karaoke_to_lao", "style": "tone-context", "input": "ton mai", "target": "ຕົ້ນໄມ້"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tonmai", "target": "ຕົ້ນໄມ້"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "t m", "target": "ຕົ້ນໄມ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tm", "target": "ຕົ້ນໄມ້"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tn m", "target": "ຕົ້ນໄມ້"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "t m", "target": "ຕົ້ນໄມ້"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "tonmai", "target": "ຕົ້ນໄມ້"}
 {"direction": "karaoke_to_lao", "style": "tone-context", "input": "khi ma", "target": "ຂີ່ມ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kh ma", "target": "ຂີ່ມ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k m", "target": "ຂີ່ມ້າ"}
@@ -704,51 +704,51 @@
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hn", "target": "ເຮັດນາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ht na", "target": "ເຮັດນາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hetna", "target": "ເຮັດນາ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hed na", "target": "ເຮັດນາ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "h n", "target": "ເຮັດນາ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "hed na", "target": "ເຮັດນາ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "me", "target": "ມີ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "b me", "target": "ບໍ່ມີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bme", "target": "ບໍ່ມີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "b m", "target": "ບໍ່ມີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bm", "target": "ບໍ່ມີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "bme", "target": "ບໍ່ມີ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "me ngern b", "target": "ມີເງິນບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mnb", "target": "ມີເງິນບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mengernb", "target": "ມີເງິນບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "me ngrn b", "target": "ມີເງິນບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "m n b", "target": "ມີເງິນບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "me ngrn b", "target": "ມີເງິນບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "phua", "target": "ຜົວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ph", "target": "ຜົວ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "mia", "target": "ເມຍ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "yark me phua", "target": "ຢາກມີຜົວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ymp", "target": "ຢາກມີຜົວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yarkmephua", "target": "ຢາກມີຜົວ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yrk me ph", "target": "ຢາກມີຜົວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yak me phua", "target": "ຢາກມີຜົວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yarkmephua", "target": "ຢາກມີຜົວ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y m p", "target": "ຢາກມີຜົວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ymp", "target": "ຢາກມີຜົວ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yrk me ph", "target": "ຢາກມີຜົວ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "faen", "target": "ແຟນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fn", "target": "ແຟນ"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "yark me fan", "target": "ຢາກມີແຟນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yak me fan", "target": "ຢາກມີແຟນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yrk me fn", "target": "ຢາກມີແຟນ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y m f", "target": "ຢາກມີແຟນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yarkmefan", "target": "ຢາກມີແຟນ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ymf", "target": "ຢາກມີແຟນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "y m f", "target": "ຢາກມີແຟນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yak me fan", "target": "ຢາກມີແຟນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "yrk me fn", "target": "ຢາກມີແຟນ"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "fan dee", "target": "ຝັນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fan dy", "target": "ຝັນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "f d", "target": "ຝັນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fan daye", "target": "ຝັນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fan dii", "target": "ຝັນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fan di", "target": "ຝັນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fandee", "target": "ຝັນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fd", "target": "ຝັນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fn d", "target": "ຝັນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "f d", "target": "ຝັນດີ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fan dy", "target": "ຝັນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fandee", "target": "ຝັນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fan di", "target": "ຝັນດີ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "fd", "target": "ຝັນດີ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "kub", "target": "ກັບ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kb", "target": "ກັບ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "kup", "target": "ກັບ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kp", "target": "ກັບ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "kin khao kub yh", "target": "ກິນເຂົ້າກັບຫຍັງ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhaokubyh", "target": "ກິນເຂົ້າກັບຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kkky", "target": "ກິນເຂົ້າກັບຫຍັງ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kinkhaokubyh", "target": "ກິນເຂົ້າກັບຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "k k k y", "target": "ກິນເຂົ້າກັບຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kn kh kb yh", "target": "ກິນເຂົ້າກັບຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "kin khao kup yh", "target": "ກິນເຂົ້າກັບຫຍັງ"}
@@ -757,37 +757,37 @@
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "luv", "target": "ຮັກ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lv", "target": "ຮັກ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "luv u", "target": "ຮັກເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "luvu", "target": "ຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "l u", "target": "ຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lu", "target": "ຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "lv u", "target": "ຮັກເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "luvu", "target": "ຮັກເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "miss u", "target": "ຄິດຮອດເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mizz u", "target": "ຄິດຮອດເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "missu", "target": "ຄິດຮອດເຈົ້າ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mixx u", "target": "ຄິດຮອດເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mizz u", "target": "ຄິດຮອດເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mss u", "target": "ຄິດຮອດເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mu", "target": "ຄິດຮອດເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "m u", "target": "ຄິດຮອດເຈົ້າ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mixx u", "target": "ຄິດຮອດເຈົ້າ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "thx", "target": "ຂອບໃຈ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "sry", "target": "ຂໍໂທດ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xry", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zry", "target": "ຂໍໂທດ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xry", "target": "ຂໍໂທດ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "gn", "target": "ຝັນດີ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "gm", "target": "ສະບາຍດີຕອນເຊົ້າ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "hbd", "target": "ສຸກສັນວັນເກີດ"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "jao ok br", "target": "ເຈົ້າໂອເຄບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao ok br", "target": "ເຈົ້າໂອເຄບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j o b", "target": "ເຈົ້າໂອເຄບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j ok br", "target": "ເຈົ້າໂອເຄບໍ່"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "job", "target": "ເຈົ້າໂອເຄບໍ່"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "jaookbr", "target": "ເຈົ້າໂອເຄບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "j ok br", "target": "ເຈົ້າໂອເຄບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "chao ok br", "target": "ເຈົ້າໂອເຄບໍ່"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "job", "target": "ເຈົ້າໂອເຄບໍ່"}
 {"direction": "karaoke_to_lao", "style": "context", "input": "ork pai sh", "target": "ອອກໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "o p s", "target": "ອອກໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "orkpaish", "target": "ອອກໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ops", "target": "ອອກໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ork pai xh", "target": "ອອກໄປໃສ"}
-{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ork pai zh", "target": "ອອກໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ork p sh", "target": "ອອກໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ops", "target": "ອອກໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ork pai zh", "target": "ອອກໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "orkpaish", "target": "ອອກໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "o p s", "target": "ອອກໄປໃສ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ork pai xh", "target": "ອອກໄປໃສ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "np", "target": "ບໍ່ເປັນຫຍັງ"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "idk", "target": "ຂ້ອຍບໍ່ຮູ້"}
 {"direction": "karaoke_to_lao", "style": "en-mix", "input": "brb", "target": "ດຽວມາ"}
@@ -802,6 +802,32 @@
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "idkvahneodh", "target": "ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat-aug", "input": "i v h n d", "target": "ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ"}
 {"direction": "karaoke_to_lao", "style": "chat", "input": "neo", "target": "ແນວ"}
+{"direction": "lao_to_karaoke", "style": "chat", "input": "ຄວາມ", "target": "khwam"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khwam", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khwm", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "chat", "input": "khuam", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khm", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "moh", "input": "khvam", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "khvm", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "slang", "input": "kwam", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "kwm", "target": "ຄວາມ"}
+{"direction": "karaoke_to_lao", "style": "slang", "input": "lai2", "target": "ຫຼາຍໆ"}
+{"direction": "karaoke_to_lao", "style": "slang", "input": "dee2", "target": "ດີໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dii2", "target": "ດີໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "dy2", "target": "ດີໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "daye2", "target": "ດີໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "di2", "target": "ດີໆ"}
+{"direction": "karaoke_to_lao", "style": "slang", "input": "saep2", "target": "ແຊບໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "xaep2", "target": "ແຊບໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "zaep2", "target": "ແຊບໆ"}
+{"direction": "karaoke_to_lao", "style": "slang", "input": "ngam2", "target": "ງາມໆ"}
+{"direction": "karaoke_to_lao", "style": "chat", "input": "man", "target": "ແມ່ນ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mn", "target": "ແມ່ນ"}
+{"direction": "karaoke_to_lao", "style": "chat", "input": "man la2", "target": "ແມ່ນລະໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "m l", "target": "ແມ່ນລະໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "ml", "target": "ແມ່ນລະໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "manla2", "target": "ແມ່ນລະໆ"}
+{"direction": "karaoke_to_lao", "style": "chat-aug", "input": "mn la2", "target": "ແມ່ນລະໆ"}
 {"direction": "karaoke_to_lao", "style": "rhyme-aug", "input": "kok", "target": "ກອກ"}
 {"direction": "karaoke_to_lao", "style": "rhyme-aug", "input": "kork", "target": "ກອກ"}
 {"direction": "karaoke_to_lao", "style": "rhyme-aug", "input": "kawk", "target": "ກອກ"}

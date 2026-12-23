@@ -44,3 +44,13 @@
 {"direction":"karaoke_to_lao","input":"idk","expected":"ຂ້ອຍບໍ່ຮູ້"}
 {"direction":"karaoke_to_lao","input":"brb","expected":"ດຽວມາ"}
 {"direction":"karaoke_to_lao","input":"idk va h neo dh","expected":"ຂ້ອຍບໍ່ຮູ້ ວ່າ ເຮັດ ແນວໃດ"}
+{"direction":"karaoke_to_lao","input":"khwam","expected":"ຄວາມ"}
+{"direction":"karaoke_to_lao","input":"khuam","expected":"ຄວາມ"}
+{"direction":"karaoke_to_lao","input":"khvam","expected":"ຄວາມ"}
+{"direction":"karaoke_to_lao","input":"khwm","expected":"ຄວາມ"}
+{"direction":"karaoke_to_lao","input":"laiy2","expected":"ຫຼາຍໆ"}
+{"direction":"karaoke_to_lao","input":"lai2","expected":"ຫຼາຍໆ"}
+{"direction":"karaoke_to_lao","input":"dee2","expected":"ດີໆ"}
+{"direction":"karaoke_to_lao","input":"saep2","expected":"ແຊບໆ"}
+{"direction":"karaoke_to_lao","input":"man","expected":"ແມ່ນ"}
+{"direction":"karaoke_to_lao","input":"man la2","expected":"ແມ່ນ ລະໆ"}
