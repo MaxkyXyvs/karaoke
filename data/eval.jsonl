@@ -1,0 +1,46 @@
+{"direction":"karaoke_to_lao","input":"sbd","expected":"ສະບາຍດີ"}
+{"direction":"karaoke_to_lao","input":"khj","expected":"ຂອບໃຈ"}
+{"direction":"karaoke_to_lao","input":"bpn","expected":"ບໍ່ເປັນຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"h yh u","expected":"ເຮັດຫຍັງຢູ່"}
+{"direction":"karaoke_to_lao","input":"drk fah","expected":"ດອກຟ້າ"}
+{"direction":"karaoke_to_lao","input":"sofa","expected":"ໂຊຟາ"}
+{"direction":"karaoke_to_lao","input":"brk","expected":"ບອກ"}
+{"direction":"karaoke_to_lao","input":"nrn","expected":"ນອນ"}
+{"direction":"karaoke_to_lao","input":"day","expected":"ເດ"}
+{"direction":"karaoke_to_lao","input":"ph","expected":"ເພິ່ນ"}
+{"direction":"karaoke_to_lao","input":"ph ma","expected":"ໃຜ ມາ"}
+{"direction":"karaoke_to_lao","input":"ph pai laew","expected":"ເພິ່ນ ໄປ ແລ້ວ"}
+{"direction":"karaoke_to_lao","input":"pai h jao","expected":"ໄປ ຫາ ເຈົ້າ"}
+{"direction":"karaoke_to_lao","input":"dee j","expected":"ດີ ໃຈ"}
+{"direction":"karaoke_to_lao","input":"j pai sh","expected":"ເຈົ້າ ໄປ ໃສ"}
+{"direction":"karaoke_to_lao","input":"luang prabang","expected":"ຫຼວງພະບາງ"}
+{"direction":"karaoke_to_lao","input":"savannakhet","expected":"ສະຫວັນນະເຂດ"}
+{"direction":"karaoke_to_lao","input":"pakse","expected":"ປາກເຊ"}
+{"direction":"karaoke_to_lao","input":"kafae","expected":"ກາເຟ"}
+{"direction":"karaoke_to_lao","input":"mueai","expected":"ເມື່ອຍ"}
+{"direction":"karaoke_to_lao","input":"nor","expected":"ເນາະ"}
+{"direction":"karaoke_to_lao","input":"dae","expected":"ແດ່"}
+{"direction":"lao_to_karaoke","input":"ສະບາຍດີ","expected":"sabaidee"}
+{"direction":"lao_to_karaoke","input":"ຂອບໃຈ","expected":"khopjai"}
+{"direction":"lao_to_karaoke","input":"ບໍ່ເປັນຫຍັງ","expected":"bor pen nyang"}
+{"direction":"karaoke_to_lao","input":"si khao","expected":"ສີ ຂາວ"}
+{"direction":"karaoke_to_lao","input":"an khao","expected":"ອ່ານ ຂ່າວ"}
+{"direction":"karaoke_to_lao","input":"ton mai","expected":"ຕົ້ນ ໄມ້"}
+{"direction":"karaoke_to_lao","input":"huean mai","expected":"ເຮືອນ ໃໝ່"}
+{"direction":"karaoke_to_lao","input":"khi ma","expected":"ຂີ່ ມ້າ"}
+{"direction":"karaoke_to_lao","input":"het na","expected":"ເຮັດ ນາ"}
+{"direction":"karaoke_to_lao","input":"me","expected":"ມີ"}
+{"direction":"karaoke_to_lao","input":"b me","expected":"ບໍ່ມີ"}
+{"direction":"karaoke_to_lao","input":"yark me phua","expected":"ຢາກ ມີ ຜົວ"}
+{"direction":"karaoke_to_lao","input":"mia","expected":"ເມຍ"}
+{"direction":"karaoke_to_lao","input":"kin khao kub yh","expected":"ກິນເຂົ້າ ກັບ ຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"kin khao kup yh","expected":"ກິນເຂົ້າ ກັບ ຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"luv","expected":"ຮັກ"}
+{"direction":"karaoke_to_lao","input":"luv u","expected":"ຮັກເຈົ້າ"}
+{"direction":"karaoke_to_lao","input":"miss u","expected":"ຄິດຮອດເຈົ້າ"}
+{"direction":"karaoke_to_lao","input":"thx","expected":"ຂອບໃຈ"}
+{"direction":"karaoke_to_lao","input":"jao ok br","expected":"ເຈົ້າ ໂອເຄ ບໍ່"}
+{"direction":"karaoke_to_lao","input":"ork pai sh","expected":"ອອກ ໄປ ໃສ"}
+{"direction":"karaoke_to_lao","input":"idk","expected":"ຂ້ອຍບໍ່ຮູ້"}
+{"direction":"karaoke_to_lao","input":"brb","expected":"ດຽວມາ"}
+{"direction":"karaoke_to_lao","input":"idk va h neo dh","expected":"ຂ້ອຍບໍ່ຮູ້ ວ່າ ເຮັດ ແນວໃດ"}

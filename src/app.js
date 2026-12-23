@@ -1,0 +1,418 @@
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=3';
+import {
+  COMMON_PHRASES,
+  STYLE_EXAMPLES,
+  CONSONANTS_TABLE,
+  VOWELS_TABLE,
+  GAME_PROMPTS,
+} from './data.js';
+
+let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
+let currentStyle = 'chat';
+
+const STORAGE_KEY = 'kalaoke_custom_pairs_v1';
+let customPairs = [];
+try {
+  customPairs = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+  if (!Array.isArray(customPairs)) customPairs = [];
+} catch {
+  customPairs = [];
+}
+
+function getCustomDicts() {
+  const l2k = {};
+  const k2l = {};
+  for (const p of customPairs) {
+    if (p.lao && p.karaoke) {
+      l2k[p.lao] = p.karaoke;
+      k2l[p.karaoke.toLowerCase()] = p.lao;
+    }
+  }
+  return { l2k, k2l };
+}
+
+function saveCustomPairs() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(customPairs));
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
+const inputEl = document.getElementById('input-text');
+const outputEl = document.getElementById('output-text');
+const leftLangEl = document.getElementById('left-lang');
+const rightLangEl = document.getElementById('right-lang');
+const charCountEl = document.getElementById('char-count');
+const copyStatusEl = document.getElementById('copy-status');
+const styleDescEl = document.getElementById('style-desc');
+const breakdownCard = document.getElementById('breakdown-card');
+const breakdownChips = document.getElementById('breakdown-chips');
+const alternativesCard = document.getElementById('alternatives-card');
+const alternativesList = document.getElementById('alternatives-list');
+
+function updateStyleDesc() {
+  styleDescEl.textContent = STYLES[currentStyle]?.description || '';
+}
+
+function convert() {
+  const val = inputEl.value;
+  charCountEl.textContent = `${val.length} ຕົວອັກສອນ`;
+
+  if (!val.trim()) {
+    outputEl.textContent =
+      direction === 'lao-to-karaoke'
+        ? 'ຂໍ້ຄວາມຄາລາໂອເກະຈະປາກົດຢູ່ນີ້'
+        : 'ຂໍ້ຄວາມພາສາລາວຈະປາກົດຢູ່ນີ້';
+    outputEl.classList.add('empty');
+    breakdownCard.classList.add('hidden');
+    breakdownChips.innerHTML = '';
+    alternativesCard.classList.add('hidden');
+    alternativesList.innerHTML = '';
+    return;
+  }
+
+  const { l2k, k2l } = getCustomDicts();
+  const result =
+    direction === 'lao-to-karaoke'
+      ? laoToKaraoke(val, currentStyle, l2k)
+      : karaokeToLao(val, k2l);
+
+  outputEl.textContent = result.text;
+  outputEl.classList.remove('empty');
+
+  const wordTokens = result.tokens.filter((t) => t.isLao && t.raw.trim() && t.roman.trim());
+  if (wordTokens.length > 0) {
+    breakdownCard.classList.remove('hidden');
+    breakdownChips.innerHTML = wordTokens
+      .map(
+        (t) => `
+        <div class="chip">
+          <span class="chip-raw">${escapeHtml(t.raw)}</span>
+          <span class="chip-rom">${escapeHtml(t.roman)}</span>
+        </div>`
+      )
+      .join('');
+  } else {
+    breakdownCard.classList.add('hidden');
+  }
+
+  // Show alternative spellings in both directions (ambiguous shortcuts like ph -> ເພິ່ນ / ໃຜ)
+  const alts =
+    direction === 'lao-to-karaoke'
+      ? laoToKaraokeAlternatives(val, currentStyle, l2k)
+      : karaokeToLaoAlternatives(val, k2l);
+
+  if (alts.length > 0) {
+    alternativesCard.classList.remove('hidden');
+    alternativesList.innerHTML = alts
+      .map(
+        (a) => `
+        <button class="alt-pill" data-copy="${escapeHtml(a.text)}">
+          <span>${escapeHtml(a.text)}</span>
+          <span class="alt-tag">${escapeHtml(a.label)}</span>
+        </button>`
+      )
+      .join('');
+  } else {
+    alternativesCard.classList.add('hidden');
+  }
+}
+
+function escapeHtml(str) {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+// Click alternative pill to copy
+alternativesList.addEventListener('click', async (e) => {
+  const pill = e.target.closest('.alt-pill');
+  if (!pill) return;
+  try {
+    await navigator.clipboard.writeText(pill.dataset.copy);
+    copyStatusEl.textContent = `ສຳເນົາ "${pill.dataset.copy}" ແລ້ວ ✓`;
+    setTimeout(() => {
+      copyStatusEl.textContent = '';
+    }, 2000);
+  } catch {
+    // ignore clipboard error
+  }
+});
+
+// Tab switching
+document.querySelectorAll('.nav-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const target = btn.dataset.tab;
+    document.querySelectorAll('.nav-btn').forEach((b) => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(`tab-${target}`).classList.add('active');
+  });
+});
+
+// Style pills
+document.querySelectorAll('.style-pill').forEach((pill) => {
+  pill.addEventListener('click', () => {
+    currentStyle = pill.dataset.style;
+    document.querySelectorAll('.style-pill').forEach((p) => p.classList.remove('active'));
+    pill.classList.add('active');
+    updateStyleDesc();
+    convert();
+  });
+});
+
+// Swap direction
+document.getElementById('swap-btn').addEventListener('click', () => {
+  const prevOut = outputEl.classList.contains('empty') ? '' : outputEl.textContent;
+  direction = direction === 'lao-to-karaoke' ? 'karaoke-to-lao' : 'lao-to-karaoke';
+
+  if (direction === 'lao-to-karaoke') {
+    leftLangEl.textContent = 'ລາວ';
+    rightLangEl.textContent = 'Karaoke';
+    inputEl.placeholder = 'ພິມ ຫຼື ວາງຂໍ້ຄວາມພາສາລາວທີ່ນີ້...';
+  } else {
+    leftLangEl.textContent = 'Karaoke';
+    rightLangEl.textContent = 'ລາວ';
+    inputEl.placeholder = 'ພິມຄາລາໂອເກະທີ່ນີ້ (ເຊັ່ນ: sabaidee)...';
+  }
+
+  if (prevOut) {
+    inputEl.value = prevOut;
+  }
+  convert();
+});
+
+// Input & Actions
+inputEl.addEventListener('input', convert);
+
+document.getElementById('clear-btn').addEventListener('click', () => {
+  inputEl.value = '';
+  convert();
+  inputEl.focus();
+});
+
+document.getElementById('paste-btn').addEventListener('click', async () => {
+  try {
+    const text = await navigator.clipboard.readText();
+    inputEl.value = text;
+    convert();
+  } catch {
+    inputEl.focus();
+  }
+});
+
+document.getElementById('copy-btn').addEventListener('click', async () => {
+  if (outputEl.classList.contains('empty')) return;
+  try {
+    await navigator.clipboard.writeText(outputEl.textContent);
+    copyStatusEl.textContent = 'ສຳເນົາແລ້ວ ✓';
+    setTimeout(() => {
+      copyStatusEl.textContent = '';
+    }, 2000);
+  } catch {
+    copyStatusEl.textContent = 'ບໍ່ສາມາດສຳເນົາໄດ້';
+  }
+});
+
+// Render Common Phrases
+const phrasesGrid = document.getElementById('phrases-grid');
+phrasesGrid.innerHTML = COMMON_PHRASES.map(
+  (p) => `
+  <button class="phrase-card" data-lao="${escapeHtml(p.lao)}">
+    <div class="phrase-lao">${escapeHtml(p.lao)}</div>
+    <div class="phrase-kar">${escapeHtml(p.karaoke)}</div>
+    <div class="phrase-meaning">${escapeHtml(p.meaning)}</div>
+  </button>`
+).join('');
+
+phrasesGrid.addEventListener('click', (e) => {
+  const card = e.target.closest('.phrase-card');
+  if (!card) return;
+  if (direction !== 'lao-to-karaoke') {
+    document.getElementById('swap-btn').click();
+  }
+  inputEl.value = card.dataset.lao;
+  convert();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Render Reference Tables
+document.getElementById('style-examples-body').innerHTML = STYLE_EXAMPLES.map(
+  (r) => `
+  <tr>
+    <td><strong>${escapeHtml(r.lao)}</strong></td>
+    <td><code>${escapeHtml(r.chat)}</code></td>
+    <td><code>${escapeHtml(r.moh)}</code></td>
+    <td><code>${escapeHtml(r.bgn)}</code></td>
+  </tr>`
+).join('');
+
+document.getElementById('consonants-body').innerHTML = CONSONANTS_TABLE.map(
+  (r) => `
+  <tr>
+    <td><strong>${escapeHtml(r.lao)}</strong></td>
+    <td><code>${escapeHtml(r.chat)}</code></td>
+    <td><code>${escapeHtml(r.moh)}</code></td>
+    <td><code>${escapeHtml(r.bgn)}</code></td>
+    <td>${escapeHtml(r.example)}</td>
+  </tr>`
+).join('');
+
+document.getElementById('vowels-body').innerHTML = VOWELS_TABLE.map(
+  (r) => `
+  <tr>
+    <td><strong>${escapeHtml(r.lao)}</strong></td>
+    <td><code>${escapeHtml(r.chat)}</code></td>
+    <td><code>${escapeHtml(r.moh)}</code></td>
+    <td>${escapeHtml(r.example)}</td>
+  </tr>`
+).join('');
+
+// Typing Game
+let gameIdx = 0;
+let gameScore = 0;
+let gameStreak = 0;
+const gameWordEl = document.getElementById('game-word');
+const gameInputEl = document.getElementById('game-input');
+const gameScoreEl = document.getElementById('game-score');
+const gameStreakEl = document.getElementById('game-streak');
+const gameFeedbackEl = document.getElementById('game-feedback');
+
+function loadGamePrompt() {
+  gameWordEl.textContent = GAME_PROMPTS[gameIdx].lao;
+  gameInputEl.value = '';
+  gameFeedbackEl.textContent = '';
+  gameFeedbackEl.className = 'game-feedback';
+}
+
+gameInputEl.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter') return;
+  const guess = gameInputEl.value.trim().toLowerCase();
+  if (!guess) return;
+  const prompt = GAME_PROMPTS[gameIdx];
+  if (prompt.answers.includes(guess)) {
+    gameScore += 10;
+    gameStreak += 1;
+    gameScoreEl.textContent = gameScore;
+    gameStreakEl.textContent = gameStreak;
+    gameFeedbackEl.textContent = `ຖືກຕ້ອງ! (${prompt.answers[0]}) ✓`;
+    gameFeedbackEl.className = 'game-feedback ok';
+    gameIdx = (gameIdx + 1) % GAME_PROMPTS.length;
+    setTimeout(loadGamePrompt, 700);
+  } else {
+    gameStreak = 0;
+    gameStreakEl.textContent = gameStreak;
+    gameFeedbackEl.textContent = `ລອງໃໝ່! ຄຳຕອບທີ່ນິຍົມ: ${prompt.answers[0]}`;
+    gameFeedbackEl.className = 'game-feedback err';
+  }
+});
+
+document.getElementById('game-skip').addEventListener('click', () => {
+  gameStreak = 0;
+  gameStreakEl.textContent = gameStreak;
+  gameIdx = (gameIdx + 1) % GAME_PROMPTS.length;
+  loadGamePrompt();
+});
+
+// Custom dictionary / teach new word
+const teachLaoEl = document.getElementById('teach-lao');
+const teachKarEl = document.getElementById('teach-kar');
+const teachStatusEl = document.getElementById('teach-status');
+const customCountEl = document.getElementById('custom-count');
+const customListEl = document.getElementById('custom-list');
+
+function renderCustomList() {
+  customCountEl.textContent = String(customPairs.length);
+  customListEl.innerHTML = customPairs
+    .map(
+      (p, idx) => `
+      <span class="custom-pill">
+        <span><strong>${escapeHtml(p.lao)}</strong> ⇄ <code>${escapeHtml(p.karaoke)}</code></span>
+        <button class="custom-del" data-idx="${idx}" title="ລຶບ">✕</button>
+      </span>`
+    )
+    .join('');
+}
+
+document.getElementById('teach-save-btn').addEventListener('click', () => {
+  const lao = teachLaoEl.value.trim();
+  const karaoke = teachKarEl.value.trim();
+  if (!lao || !karaoke) {
+    teachStatusEl.textContent = 'ກະລຸນາໃສ່ທັງພາສາລາວ ແລະ ຄາລາໂອເກະ';
+    return;
+  }
+  customPairs.unshift({ lao, karaoke, style: currentStyle });
+  saveCustomPairs();
+  renderCustomList();
+  teachLaoEl.value = '';
+  teachKarEl.value = '';
+  teachStatusEl.textContent = `ບັນທຶກ "${lao}" ⇄ "${karaoke}" ແລ້ວ ✓`;
+  setTimeout(() => {
+    teachStatusEl.textContent = '';
+  }, 2500);
+  convert();
+});
+
+customListEl.addEventListener('click', (e) => {
+  const btn = e.target.closest('.custom-del');
+  if (!btn) return;
+  const idx = Number(btn.dataset.idx);
+  customPairs.splice(idx, 1);
+  saveCustomPairs();
+  renderCustomList();
+  convert();
+});
+
+document.getElementById('export-jsonl-btn').addEventListener('click', () => {
+  if (customPairs.length === 0) {
+    teachStatusEl.textContent = 'ຍັງບໍ່ມີຄຳທີ່ສອນໄວ້';
+    return;
+  }
+  const lines = [];
+  for (const p of customPairs) {
+    lines.push(JSON.stringify({ direction: 'lao_to_karaoke', style: p.style || 'chat', input: p.lao, target: p.karaoke }));
+    lines.push(JSON.stringify({ direction: 'karaoke_to_lao', style: p.style || 'chat', input: p.karaoke, target: p.lao }));
+  }
+  const blob = new Blob([lines.join('\n') + '\n'], { type: 'application/jsonl' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'custom_lao_karaoke.jsonl';
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+// Load full abbreviations dataset into Learn tab
+async function loadAbbreviationsTable() {
+  const tbody = document.getElementById('abbr-table-body');
+  const countEl = document.getElementById('abbr-count');
+  if (!tbody) return;
+  try {
+    const res = await fetch('./data/abbreviations.json?v=2');
+    const data = await res.json();
+    const list = data.abbreviations || [];
+    if (countEl) countEl.textContent = String(list.length);
+    tbody.innerHTML = list
+      .map(
+        (item) => `
+        <tr>
+          <td><code>${escapeHtml(item.abbr)}</code></td>
+          <td><strong>${escapeHtml(item.lao)}</strong></td>
+          <td>${escapeHtml((item.variants || []).join(', '))}</td>
+          <td>${escapeHtml(item.meaning || '')}</td>
+        </tr>`
+      )
+      .join('');
+  } catch {
+    tbody.innerHTML = '<tr><td colspan="4">ບໍ່ສາມາດໂຫຼດຄັງຄຳຫຍໍ້ໄດ້</td></tr>';
+  }
+}
+
+// Init
+updateStyleDesc();
+renderCustomList();
+convert();
+loadGamePrompt();
+loadAbbreviationsTable();

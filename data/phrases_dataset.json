@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "description": "Parallel Lao <-> Lao Karaoke phrases collected from public phrasebooks, chat guides, and transliteration references.",
+    "updated": "2026-12-23"
+  },
+  "phrases": [
+    { "lao": "ສະບາຍດີ", "chat": ["sabaidee", "sabaidi", "sabaidy", "sabai dee", "sbd"], "moh": "sabaidy", "bgn": "sabaidi", "meaning": "Hello / สวัสดี" },
+    { "lao": "ສະບາຍດີບໍ່?", "chat": ["sabaidee bor?", "sabaidee baw?", "sbd b?"], "moh": "sabaidy bo?", "bgn": "sabaidi bo?", "meaning": "How are you? / สบายดีไหม" },
+    { "lao": "ຂ້ອຍສະບາຍດີ", "chat": ["khoy sabaidee", "khoi sabaidi"], "moh": "khoi sabaidy", "bgn": "khoi sabaidi", "meaning": "I am fine / ฉันสบายดี" },
+    { "lao": "ຂອບໃຈ", "chat": ["khopjai", "khobchai", "khawp jai", "khj", "kbj"], "moh": "khobchai", "bgn": "khopchai", "meaning": "Thank you / ขอบคุณ" },
+    { "lao": "ຂອບໃຈຫຼາຍໆ", "chat": ["khopjai lai lai", "khop-jai lai-lai", "khj lai lai"], "moh": "khobchai lai lai", "bgn": "khopchai lai lai", "meaning": "Thank you very much / ขอบคุณมาก" },
+    { "lao": "ບໍ່ເປັນຫຍັງ", "chat": ["bor pen nyang", "baw pen nyang", "bo pen nyang", "bpen yang", "bpn"], "moh": "bo pen nyang", "bgn": "bo pen gnang", "meaning": "You're welcome / ไม่เป็นไร" },
+    { "lao": "ຂໍໂທດ", "chat": ["khothot", "khaw thot", "khorthot"], "moh": "khothot", "bgn": "khothot", "meaning": "Sorry / Excuse me / ขอโทษ" },
+    { "lao": "ລາກ່ອນ", "chat": ["la korn", "lah gawn"], "moh": "la kon", "bgn": "la kon", "meaning": "Goodbye / ลาก่อน" },
+    { "lao": "ເຈົ້າເຮັດຫຍັງຢູ່?", "chat": ["jao het nyang yu?", "j h y", "jhy"], "moh": "chao het nyang you?", "bgn": "chao het gnang you?", "meaning": "What are you doing? / ทำอะไรอยู่" },
+    { "lao": "ຂ້ອຍຮັກເຈົ້າ", "chat": ["khoy hak jao", "khoi huk jao"], "moh": "khoi hak chao", "bgn": "khoi hak chao", "meaning": "I love you / ฉันรักคุณ" },
+    { "lao": "ຂ້ອຍບໍ່ເຂົ້າໃຈ", "chat": ["khoy bor khaojai", "khoy baw khao-jai"], "moh": "khoi bo khaochai", "bgn": "khoi bo khaochai", "meaning": "I don't understand / ฉันไม่เข้าใจ" },
+    { "lao": "ຫ້ອງນ້ຳຢູ່ໃສ?", "chat": ["hongnam yusai?", "hong-nam yoo sai?"], "moh": "hongnam yousai?", "bgn": "hongnam yousai?", "meaning": "Where is the bathroom? / ห้องน้ำอยู่ไหน" },
+    { "lao": "ລາຄາເທົ່າໃດ?", "chat": ["lakha thaodai?", "lah-kha thao-dai?"], "moh": "lakha thaodai?", "bgn": "lakha thaodai?", "meaning": "How much is it? / ราคาเท่าไหร่" },
+    { "lao": "ເອົາອັນນີ້", "chat": ["ao an nee", "ao an-nee"], "moh": "ao an ni", "bgn": "ao an ni", "meaning": "I'll take this one / เอาอันนี้" },
+    { "lao": "ແຊບຫຼາຍ!", "chat": ["saep lai!", "sep lai!"], "moh": "saep lai!", "bgn": "sèp lai!", "meaning": "Delicious! / อร่อยมาก" },
+    { "lao": "ແມ່ນ / ໂດຍ", "chat": ["maen / doy", "doi"], "moh": "maen / doy", "bgn": "mèn / doi", "meaning": "Yes / ใช่ / ครับ/ค่ะ" },
+    { "lao": "ບໍ່", "chat": ["bor", "bo", "baw", "b"], "moh": "bo", "bgn": "bo", "meaning": "No / Not / ไม่" },
+    { "lao": "ໄດ້", "chat": ["dai"], "moh": "dai", "bgn": "dai", "meaning": "Can / Okay / ได้" },
+    { "lao": "ບໍ່ໄດ້", "chat": ["bor dai", "baw dai", "b dai"], "moh": "bo dai", "bgn": "bo dai", "meaning": "Cannot / ไม่ได้" },
+    { "lao": "ກິນເຂົ້າແລ້ວບໍ່?", "chat": ["kin khao laew bor?", "kin khao leo b?"], "moh": "kin khao laeo bo?", "bgn": "kin khao lèo bo?", "meaning": "Have you eaten yet? / กินข้าวหรือยัง" },
+    { "lao": "ເຈົ້າຊື່ຫຍັງ?", "chat": ["jao seu nyang?", "chao su nyang?"], "moh": "chao xu nyang?", "bgn": "chao xu gnang?", "meaning": "What is your name? / คุณชื่ออะไร" },
+    { "lao": "ຄິດຮອດເດີ", "chat": ["khithot der", "khit hot deu"], "moh": "khithot deu", "bgn": "khithot deu", "meaning": "Miss you / คิดถึงนะ" },
+    { "lao": "ຝັນດີເດີ", "chat": ["fandee der", "fandi deu"], "moh": "fandy deu", "bgn": "fandi deu", "meaning": "Sweet dreams / ฝันดีนะ" },
+    { "lao": "ກະຊວງສາທາລະນະສຸກ", "chat": ["kasuang sathanasuk"], "moh": "kasouang sathanasouk", "bgn": "kasouang sathanasouk", "meaning": "Ministry of Health / กระทรวงสาธารณสุข" }
+  ]
+}
