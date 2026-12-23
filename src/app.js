@@ -1,11 +1,11 @@
-import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=11';
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=18';
 import {
   COMMON_PHRASES,
   STYLE_EXAMPLES,
   CONSONANTS_TABLE,
   VOWELS_TABLE,
   GAME_PROMPTS,
-} from './data.js';
+} from './data.js?v=18';
 
 let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
 let currentStyle = 'chat';
@@ -384,30 +384,60 @@ document.getElementById('export-jsonl-btn').addEventListener('click', () => {
   URL.revokeObjectURL(url);
 });
 
-// Load full abbreviations dataset into Learn tab
-async function loadAbbreviationsTable() {
+// Load full abbreviations dataset into Learn tab with live search filter
+let allAbbreviations = [];
+function renderAbbreviations(list) {
   const tbody = document.getElementById('abbr-table-body');
   const countEl = document.getElementById('abbr-count');
   if (!tbody) return;
+  if (countEl) countEl.textContent = String(list.length);
+  if (list.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="4">ບໍ່ພົບຄຳທີ່ຄົ້ນຫາ</td></tr>';
+    return;
+  }
+  tbody.innerHTML = list
+    .map(
+      (item) => `
+      <tr>
+        <td><code>${escapeHtml(item.abbr)}</code></td>
+        <td><strong>${escapeHtml(item.lao)}</strong></td>
+        <td>${escapeHtml((item.variants || []).join(', '))}</td>
+        <td>${escapeHtml(item.meaning || '')}</td>
+      </tr>`
+    )
+    .join('');
+}
+
+async function loadAbbreviationsTable() {
+  const tbody = document.getElementById('abbr-table-body');
+  if (!tbody) return;
   try {
-    const res = await fetch('./data/abbreviations.json?v=2');
+    const res = await fetch('./data/abbreviations.json?v=18');
     const data = await res.json();
-    const list = data.abbreviations || [];
-    if (countEl) countEl.textContent = String(list.length);
-    tbody.innerHTML = list
-      .map(
-        (item) => `
-        <tr>
-          <td><code>${escapeHtml(item.abbr)}</code></td>
-          <td><strong>${escapeHtml(item.lao)}</strong></td>
-          <td>${escapeHtml((item.variants || []).join(', '))}</td>
-          <td>${escapeHtml(item.meaning || '')}</td>
-        </tr>`
-      )
-      .join('');
+    allAbbreviations = data.abbreviations || [];
+    renderAbbreviations(allAbbreviations);
   } catch {
     tbody.innerHTML = '<tr><td colspan="4">ບໍ່ສາມາດໂຫຼດຄັງຄຳຫຍໍ້ໄດ້</td></tr>';
   }
+}
+
+const abbrSearchEl = document.getElementById('abbr-search');
+if (abbrSearchEl) {
+  abbrSearchEl.addEventListener('input', () => {
+    const q = abbrSearchEl.value.trim().toLowerCase();
+    if (!q) {
+      renderAbbreviations(allAbbreviations);
+      return;
+    }
+    const filtered = allAbbreviations.filter(
+      (item) =>
+        (item.abbr || '').toLowerCase().includes(q) ||
+        (item.lao || '').toLowerCase().includes(q) ||
+        (item.meaning || '').toLowerCase().includes(q) ||
+        (item.variants || []).some((v) => v.toLowerCase().includes(q))
+    );
+    renderAbbreviations(filtered);
+  });
 }
 
 // Theme toggle (Light / Dark)

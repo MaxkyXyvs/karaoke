@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives } from '../src/transliterator.js';
 
 test('laoToKaraoke converts common Lao phrases across styles', () => {
-  assert.equal(laoToKaraoke('ສະບາຍດີ', 'chat').text, 'sabaidee');
+  assert.equal(laoToKaraoke('ສະບາຍດີ', 'chat').text, 'sa bai dee');
   assert.equal(laoToKaraoke('ສະບາຍດີ', 'moh').text, 'sabaidi');
-  assert.equal(laoToKaraoke('ຂອບໃຈ', 'chat').text, 'khopjai');
+  assert.equal(laoToKaraoke('ຂອບໃຈ', 'chat').text, 'khop jai');
   assert.equal(laoToKaraoke('ບໍ່ເປັນຫຍັງ', 'chat').text, 'bor pen nyang');
 });
 
@@ -16,7 +16,7 @@ test('laoToKaraoke handles arbitrary Lao syllables without limits', () => {
 
 test('laoToKaraoke preserves punctuation and English text', () => {
   const res = laoToKaraoke('ສະບາຍດີ! Hello 123', 'chat');
-  assert.equal(res.text, 'sabaidee! Hello 123');
+  assert.equal(res.text, 'sa bai dee! Hello 123');
 });
 
 test('karaokeToLao converts Karaoke back to Lao', () => {
@@ -28,7 +28,6 @@ test('karaokeToLao converts Karaoke back to Lao', () => {
 test('karaokeToLao handles chat abbreviations and slang', () => {
   assert.equal(karaokeToLao('sbd').text, 'ສະບາຍດີ');
   assert.equal(karaokeToLao('khj').text, 'ຂອບໃຈ');
-  assert.equal(karaokeToLao('bpn').text, 'ບໍ່ເປັນຫຍັງ');
   assert.equal(karaokeToLao('jhy').text, 'ເຈົ້າເຮັດຫຍັງຢູ່');
   assert.equal(karaokeToLao('sbd b?').text, 'ສະບາຍດີ ບໍ່?');
   assert.equal(karaokeToLao('baw pen nyang').text, 'ບໍ່ເປັນຫຍັງ');
@@ -137,7 +136,7 @@ test('restores tones for minimal pairs using sentence context', () => {
   assert.equal(karaokeToLao('b me').text, 'ບໍ່ມີ');
   assert.equal(karaokeToLao('yark me phua').text, 'ຢາກ ມີ ຜົວ');
   assert.equal(karaokeToLao('yark me fan').text, 'ຢາກ ມີ ແຟນ');
-  assert.equal(karaokeToLao('fan dee').text, 'ຝັນ ດີ');
+  assert.equal(karaokeToLao('fan dee').text, 'ຝັນດີ');
   assert.equal(karaokeToLao('mia').text, 'ເມຍ');
   assert.equal(karaokeToLao('kin khao kub yh').text, 'ກິນເຂົ້າ ກັບ ຫຍັງ');
   assert.equal(karaokeToLao('kin khao kup yh').text, 'ກິນເຂົ້າ ກັບ ຫຍັງ');
@@ -164,6 +163,17 @@ test('restores tones for minimal pairs using sentence context', () => {
   assert.equal(karaokeToLao('saep2').text, 'ແຊບໆ');
   assert.equal(karaokeToLao('ngam2').text, 'ງາມໆ');
   assert.equal(karaokeToLao('man la2').text, 'ແມ່ນ ລະໆ');
+  assert.equal(karaokeToLao('yung b pai').text, 'ຍັງ ບໍ່ ໄປ');
+  assert.equal(karaokeToLao('yung huk jao').text, 'ຍັງ ຮັກ ເຈົ້າ');
+  assert.equal(karaokeToLao('hed yung').text, 'ເຮັດຫຍັງ');
+  assert.equal(karaokeToLao('jao sue yh').text, 'ເຈົ້າຊື່ຫຍັງ');
+  assert.equal(karaokeToLao('jao zue yh').text, 'ເຈົ້າຊື່ຫຍັງ');
+  assert.equal(karaokeToLao('chao sue yang').text, 'ເຈົ້າຊື່ຫຍັງ');
+  assert.equal(karaokeToLao('chao zue yang').text, 'ເຈົ້າຊື່ຫຍັງ');
+  assert.equal(karaokeToLao('kin khao leo br').text, 'ກິນເຂົ້າແລ້ວບໍ');
+  assert.equal(karaokeToLao('khit hrt der').text, 'ຄິດຮອດເດີ້');
+  assert.equal(karaokeToLao('kit hot der').text, 'ຄິດຮອດເດີ້');
+  assert.ok(karaokeToLaoAlternatives('yung').some((a) => a.text === 'ຍັງ'));
   assert.ok(laoToKaraokeAlternatives('ຄວາມ', 'chat').some((a) => a.text === 'khuam'));
   assert.ok(karaokeToLaoAlternatives('me').some((a) => a.text === 'ແມ່'));
 });

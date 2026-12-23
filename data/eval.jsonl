@@ -1,6 +1,5 @@
 {"direction":"karaoke_to_lao","input":"sbd","expected":"ສະບາຍດີ"}
 {"direction":"karaoke_to_lao","input":"khj","expected":"ຂອບໃຈ"}
-{"direction":"karaoke_to_lao","input":"bpn","expected":"ບໍ່ເປັນຫຍັງ"}
 {"direction":"karaoke_to_lao","input":"h yh u","expected":"ເຮັດຫຍັງຢູ່"}
 {"direction":"karaoke_to_lao","input":"drk fah","expected":"ດອກຟ້າ"}
 {"direction":"karaoke_to_lao","input":"sofa","expected":"ໂຊຟາ"}
@@ -20,8 +19,8 @@
 {"direction":"karaoke_to_lao","input":"mueai","expected":"ເມື່ອຍ"}
 {"direction":"karaoke_to_lao","input":"nor","expected":"ເນາະ"}
 {"direction":"karaoke_to_lao","input":"dae","expected":"ແດ່"}
-{"direction":"lao_to_karaoke","input":"ສະບາຍດີ","expected":"sabaidee"}
-{"direction":"lao_to_karaoke","input":"ຂອບໃຈ","expected":"khopjai"}
+{"direction":"lao_to_karaoke","input":"ສະບາຍດີ","expected":"sa bai dee"}
+{"direction":"lao_to_karaoke","input":"ຂອບໃຈ","expected":"khop jai"}
 {"direction":"lao_to_karaoke","input":"ບໍ່ເປັນຫຍັງ","expected":"bor pen nyang"}
 {"direction":"karaoke_to_lao","input":"si khao","expected":"ສີ ຂາວ"}
 {"direction":"karaoke_to_lao","input":"an khao","expected":"ອ່ານ ຂ່າວ"}
@@ -54,3 +53,13 @@
 {"direction":"karaoke_to_lao","input":"saep2","expected":"ແຊບໆ"}
 {"direction":"karaoke_to_lao","input":"man","expected":"ແມ່ນ"}
 {"direction":"karaoke_to_lao","input":"man la2","expected":"ແມ່ນ ລະໆ"}
+{"direction":"karaoke_to_lao","input":"yung b pai","expected":"ຍັງ ບໍ່ ໄປ"}
+{"direction":"karaoke_to_lao","input":"yung huk jao","expected":"ຍັງ ຮັກ ເຈົ້າ"}
+{"direction":"karaoke_to_lao","input":"hed yung","expected":"ເຮັດຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"jao sue yh","expected":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"jao zue yh","expected":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"chao sue yang","expected":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"chao zue yang","expected":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"kin khao leo br","expected":"ກິນເຂົ້າແລ້ວບໍ"}
+{"direction":"karaoke_to_lao","input":"khit hrt der","expected":"ຄິດຮອດເດີ້"}
+{"direction":"karaoke_to_lao","input":"kit hot der","expected":"ຄິດຮອດເດີ້"}

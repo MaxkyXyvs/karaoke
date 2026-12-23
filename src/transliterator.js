@@ -26,14 +26,14 @@ export const STYLES = {
 
 // Common Lao words dictionary for high-accuracy word segmentation & natural romanization
 const WORD_DICT = {
-  'ສະບາຍດີ': { chat: 'sabaidee', moh: 'sabaidi', bgn: 'sabaidi' },
-  'ຂອບໃຈ': { chat: 'khopjai', moh: 'khopchai', bgn: 'khopchai' },
+  'ສະບາຍດີ': { chat: 'sa bai dee', moh: 'sabaidi', bgn: 'sabaidi' },
+  'ຂອບໃຈ': { chat: 'khop jai', moh: 'khopchai', bgn: 'khopchai' },
   'ບໍ່ເປັນຫຍັງ': { chat: 'bor pen nyang', moh: 'bo pen nyang', bgn: 'bo pen gnang' },
-  'ຄາລາໂອເກະ': { chat: 'kalaoke', moh: 'kalaoke', bgn: 'kalaoke' },
-  'ວຽງຈັນ': { chat: 'viengchan', moh: 'viangchan', bgn: 'viangchan' },
-  'ຫຼວງພະບາງ': { chat: 'luangphabang', moh: 'louangphabang', bgn: 'louangphabang' },
-  'ປະເທດລາວ': { chat: 'pathet lao', moh: 'pathet lao', bgn: 'pathét lao' },
-  'ພາສາລາວ': { chat: 'phasa lao', moh: 'phasa lao', bgn: 'phasa lao' },
+  'ຄາລາໂອເກະ': { chat: 'ka la o ke', moh: 'kalaoke', bgn: 'kalaoke' },
+  'ວຽງຈັນ': { chat: 'vieng chan', moh: 'viangchan', bgn: 'viangchan' },
+  'ຫຼວງພະບາງ': { chat: 'luang pha bang', moh: 'louangphabang', bgn: 'louangphabang' },
+  'ປະເທດລາວ': { chat: 'pa thet lao', moh: 'pathet lao', bgn: 'pathét lao' },
+  'ພາສາລາວ': { chat: 'pha sa lao', moh: 'phasa lao', bgn: 'phasa lao' },
   'ຂ້ອຍ': { chat: 'khoy', moh: 'khoi', bgn: 'khoi' },
   'ເຈົ້າ': { chat: 'jao', moh: 'chao', bgn: 'chao' },
   'ໂດຍ': { chat: 'doy', moh: 'doi', bgn: 'doi' },
@@ -41,12 +41,12 @@ const WORD_DICT = {
   'ແມ່ນ': { chat: 'maen', moh: 'maen', bgn: 'mèn' },
   'ເປັນ': { chat: 'pen', moh: 'pen', bgn: 'pen' },
   'ຫຍັງ': { chat: 'nyang', moh: 'nyang', bgn: 'gnang' },
-  'ຢູ່ໃສ': { chat: 'yusai', moh: 'yousai', bgn: 'yousai' },
+  'ຢູ່ໃສ': { chat: 'yu sai', moh: 'yousai', bgn: 'yousai' },
   'ເຮັດຫຍັງ': { chat: 'het nyang', moh: 'het nyang', bgn: 'het gnang' },
   'ກິນເຂົ້າ': { chat: 'kin khao', moh: 'kin khao', bgn: 'kin khao' },
   'ແຊບ': { chat: 'saep', moh: 'saep', bgn: 'sèp' },
   'ຮັກ': { chat: 'hak', moh: 'hak', bgn: 'hak' },
-  'ຄິດຮອດ': { chat: 'khithot', moh: 'khithot', bgn: 'khithot' },
+  'ຄິດຮອດ': { chat: 'khit hot', moh: 'khithot', bgn: 'khithot' },
   'ມື້ນີ້': { chat: 'meu nee', moh: 'mu ni', bgn: 'mu ni' },
   'ມື້ອື່ນ': { chat: 'meu eun', moh: 'mu un', bgn: 'mu un' },
   'ມື້ວານ': { chat: 'meu van', moh: 'mu van', bgn: 'mu van' },
@@ -54,7 +54,7 @@ const WORD_DICT = {
   'ຕອນແລງ': { chat: 'torn laeng', moh: 'ton laeng', bgn: 'ton lèng' },
   'ກາງຄືນ': { chat: 'kang kheun', moh: 'kang khun', bgn: 'kang khun' },
   'ເທົ່າໃດ': { chat: 'thao dai', moh: 'thao dai', bgn: 'thao dai' },
-  'ລາຄາ': { chat: 'lakha', moh: 'lakha', bgn: 'lakha' },
+  'ລາຄາ': { chat: 'la kha', moh: 'lakha', bgn: 'lakha' },
   'ຫຼາຍ': { chat: 'lai', moh: 'lai', bgn: 'lai' },
   'ໜ້ອຍ': { chat: 'noy', moh: 'noi', bgn: 'noi' },
   'ງາມ': { chat: 'ngam', moh: 'ngam', bgn: 'ngam' },
@@ -65,13 +65,13 @@ const WORD_DICT = {
   'ກັບ': { chat: 'kap', moh: 'kap', bgn: 'kap' },
   'ແລ້ວ': { chat: 'laew', moh: 'laeo', bgn: 'lèo' },
   'ຍັງ': { chat: 'nyang', moh: 'nyang', bgn: 'gnang' },
-  'ກຳລັງ': { chat: 'kamlang', moh: 'kamlang', bgn: 'kamlang' },
-  'ຕ້ອງການ': { chat: 'tongkan', moh: 'tongkan', bgn: 'tongkan' },
+  'ກຳລັງ': { chat: 'kam lang', moh: 'kamlang', bgn: 'kamlang' },
+  'ຕ້ອງການ': { chat: 'tong kan', moh: 'tongkan', bgn: 'tongkan' },
   'ຊ່ວຍ': { chat: 'suay', moh: 'souai', bgn: 'souai' },
-  'ຂໍໂທດ': { chat: 'khothot', moh: 'khothot', bgn: 'khothot' },
-  'ຍິນດີ': { chat: 'nyindee', moh: 'nyindi', bgn: 'gnindi' },
-  'ໂຊກດີ': { chat: 'sokdee', moh: 'sokdi', bgn: 'sokdi' },
-  'ຝັນດີ': { chat: 'fandee', moh: 'fandi', bgn: 'fandi' },
+  'ຂໍໂທດ': { chat: 'khor thot', moh: 'khothot', bgn: 'khothot' },
+  'ຍິນດີ': { chat: 'nyin dee', moh: 'nyindi', bgn: 'gnindi' },
+  'ໂຊກດີ': { chat: 'sok dee', moh: 'sokdi', bgn: 'sokdi' },
+  'ຝັນດີ': { chat: 'fan dee', moh: 'fandi', bgn: 'fandi' },
   'ນ້ຳ': { chat: 'nam', moh: 'nam', bgn: 'nam' },
   'ເຂົ້າ': { chat: 'khao', moh: 'khao', bgn: 'khao' },
   'ຄົນ': { chat: 'khon', moh: 'khon', bgn: 'khon' },
@@ -79,9 +79,9 @@ const WORD_DICT = {
   'ໝູ່': { chat: 'mu', moh: 'mou', bgn: 'mou' },
   'ເຮືອນ': { chat: 'heuan', moh: 'huan', bgn: 'huan' },
   'ວຽກ': { chat: 'viak', moh: 'viak', bgn: 'viak' },
-  'ໂຮງຮຽນ': { chat: 'honghian', moh: 'honghian', bgn: 'honghian' },
-  'ຮ້ານອາຫານ': { chat: 'han ahan', moh: 'han ahan', bgn: 'han ahan' },
-  'ສະໜາມບິນ': { chat: 'sanambin', moh: 'sanambin', bgn: 'sanambin' },
+  'ໂຮງຮຽນ': { chat: 'hong hian', moh: 'honghian', bgn: 'honghian' },
+  'ຮ້ານອາຫານ': { chat: 'han a han', moh: 'han ahan', bgn: 'han ahan' },
+  'ສະໜາມບິນ': { chat: 'sa nam bin', moh: 'sanambin', bgn: 'sanambin' },
 };
 
 const LAO_DIGITS = {
@@ -515,8 +515,12 @@ for (const [lao, forms] of Object.entries(WORD_DICT)) {
 }
 // Extra common chat variants
 Object.assign(REVERSE_DICT, {
+  'sabaidee': 'ສະບາຍດີ',
+  'sa bai dee': 'ສະບາຍດີ',
   'sabai dee': 'ສະບາຍດີ',
   'sabaidi': 'ສະບາຍດີ',
+  'khopjai': 'ຂອບໃຈ',
+  'khop jai': 'ຂອບໃຈ',
   'khobchai': 'ຂອບໃຈ',
   'khob jai': 'ຂອບໃຈ',
   'khop jai': 'ຂອບໃຈ',
@@ -559,7 +563,6 @@ Object.assign(REVERSE_DICT, {
   'sabaidy': 'ສະບາຍດີ',
   'khj': 'ຂອບໃຈ',
   'kbj': 'ຂອບໃຈ',
-  'bpn': 'ບໍ່ເປັນຫຍັງ',
   'bpen yang': 'ບໍ່ເປັນຫຍັງ',
   'baw pen nyang': 'ບໍ່ເປັນຫຍັງ',
   'jhy': 'ເຈົ້າເຮັດຫຍັງຢູ່',
@@ -590,6 +593,14 @@ Object.assign(REVERSE_DICT, {
   'man': 'ແມ່ນ',
   'maen': 'ແມ່ນ',
   'men': 'ແມ່ນ',
+  'sue': 'ຊື່',
+  'zue': 'ຊື່',
+  'seu': 'ຊື່',
+  'xeu': 'ຊື່',
+  'jao sue yh': 'ເຈົ້າຊື່ຫຍັງ',
+  'jao zue yh': 'ເຈົ້າຊື່ຫຍັງ',
+  'chao sue yang': 'ເຈົ້າຊື່ຫຍັງ',
+  'chao zue yang': 'ເຈົ້າຊື່ຫຍັງ',
   'u sai': 'ຢູ່ໃສ',
   'you sai': 'ຢູ່ໃສ',
   'kum lung': 'ກຳລັງ',
@@ -658,6 +669,14 @@ Object.assign(REVERSE_DICT, {
   'khit hot day': 'ຄິດຮອດເດ',
   'kit hrt day': 'ຄິດຮອດເດ',
   'kit hot day': 'ຄິດຮອດເດ',
+  'khit hrt der': 'ຄິດຮອດເດີ້',
+  'kit hot der': 'ຄິດຮອດເດີ້',
+  'khit hot der': 'ຄິດຮອດເດີ້',
+  'kit hrt der': 'ຄິດຮອດເດີ້',
+  'kin khao leo br': 'ກິນເຂົ້າແລ້ວບໍ',
+  'kin khao laew br': 'ກິນເຂົ້າແລ້ວບໍ',
+  'kin khao lw br': 'ກິນເຂົ້າແລ້ວບໍ',
+  'kin khao leo b': 'ກິນເຂົ້າແລ້ວບໍ',
   'khit hrt': 'ຄິດຮອດ',
   'hrt': 'ຮອດ',
   'khit': 'ຄິດ',
@@ -1065,7 +1084,13 @@ function predictContextToken(lowerWord, prev, next, hasQuestionMark) {
 
     case 'y':
     case 'yh':
+    case 'yung':
       if (PLACE_WORDS.has(next)) return 'ຢູ່';
+      if (lowerWord === 'yung') {
+        if (prev === 'het' || prev === 'hed' || prev === 'h' || prev === 'pen' || prev === 'pn' || prev === 'b' || prev === 'br' || prev === 'bor' || prev === 'me' || prev === 'mee' || prev === 'seu' || prev === 'kin' || prev === 'bpen') return 'ຫຍັງ';
+        if (next === 'b' || next === 'br' || next === 'bor' || next === 'bo' || next === 'baw' || next === 'me' || next === 'mee' || next === 'yu' || next === 'u' || next === 'hak' || next === 'huk' || next === 'khit' || next === 'non' || next === 'dai' || next === 'pai' || next === 'ma') return 'ຍັງ';
+        if (prev === 'khoy' || prev === 'khoi' || prev === 'k' || prev === 'jao' || prev === 'j' || prev === 'ph') return 'ຍັງ';
+      }
       if (prev === 'h' || prev === 'hed' || prev === 'het' || prev === 'pen' || prev === 'pn' || prev === 'b' || prev === 'br' || prev === 'bor' || prev === 'me' || prev === 'mee') return 'ຫຍັງ';
       if (next === 'u' || next === 'yu' || next === 'you') return 'ຫຍັງ';
       return 'ຫຍັງ';
@@ -1307,6 +1332,7 @@ const AMBIGUOUS_KARAOKE = {
   k: ['ຂ້ອຍ', 'ຂອບໃຈ'],
   h: ['ເຮັດ', 'ຫາ'],
   y: ['ຫຍັງ', 'ຢູ່'],
+  yung: ['ຫຍັງ', 'ຍັງ'],
   u: ['ຢູ່', 'ອູ່'],
   b: ['ບໍ່', 'ບອກ'],
   d: ['ດີ', 'ໄດ້'],

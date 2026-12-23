@@ -57,7 +57,7 @@ SWAP_RULES = [
 KNOWN_SHORTCUTS = {
     "ສະບາຍດີ": ["sbd", "sah baiy dee", "sabaidy"],
     "ຂອບໃຈ": ["khj", "kbj", "khob jai", "khopchai"],
-    "ບໍ່ເປັນຫຍັງ": ["bpn", "bpen yang", "bor pen yung", "bo pen nyang"],
+    "ບໍ່ເປັນຫຍັງ": ["bpen yang", "bor pen yung", "bo pen nyang"],
     "ເຈົ້າເຮັດຫຍັງຢູ່": ["jhy", "j h y", "jao h y u", "jao hed yung you"],
     "ຂອບໃຈຫຼາຍໆ": ["khj lai lai", "khob jai laiy2", "khopjai lai2"],
 }

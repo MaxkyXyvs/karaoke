@@ -7,7 +7,6 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"kbj","target":"ຂອບໃຈ"}
 {"direction":"karaoke_to_lao","style":"moh","input":"khobchai","target":"ຂອບໃຈ"}
 {"direction":"lao_to_karaoke","style":"chat","input":"ບໍ່ເປັນຫຍັງ","target":"bor pen nyang"}
-{"direction":"karaoke_to_lao","style":"slang","input":"bpn","target":"ບໍ່ເປັນຫຍັງ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"baw pen nyang","target":"ບໍ່ເປັນຫຍັງ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"bpen yang","target":"ບໍ່ເປັນຫຍັງ"}
 {"direction":"lao_to_karaoke","style":"chat","input":"ເຈົ້າເຮັດຫຍັງຢູ່?","target":"jao het nyang yu?"}
@@ -228,3 +227,14 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"ngam2","target":"ງາມໆ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"man","target":"ແມ່ນ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"man la2","target":"ແມ່ນລະໆ"}
+{"direction":"karaoke_to_lao","style":"context","input":"yung b pai","target":"ຍັງບໍ່ໄປ"}
+{"direction":"karaoke_to_lao","style":"context","input":"yung huk jao","target":"ຍັງຮັກເຈົ້າ"}
+{"direction":"karaoke_to_lao","style":"context","input":"hed yung","target":"ເຮັດຫຍັງ"}
+{"direction":"karaoke_to_lao","style":"context","input":"khoy yung yu","target":"ຂ້ອຍຍັງຢູ່"}
+{"direction":"karaoke_to_lao","style":"chat","input":"jao sue yh","target":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"jao zue yh","target":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"chao sue yang","target":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"chao zue yang","target":"ເຈົ້າຊື່ຫຍັງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"kin khao leo br","target":"ກິນເຂົ້າແລ້ວບໍ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"khit hrt der","target":"ຄິດຮອດເດີ້"}
+{"direction":"karaoke_to_lao","style":"chat","input":"kit hot der","target":"ຄິດຮອດເດີ້"}

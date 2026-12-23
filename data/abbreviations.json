@@ -14,7 +14,6 @@
     { "abbr": "sbd", "lao": "ສະບາຍດີ", "variants": ["sabaidee", "sabaidi", "sabaidy", "sabai dee"], "meaning": "สวัสดี / Hello" },
     { "abbr": "khj", "lao": "ຂອບໃຈ", "variants": ["khopjai", "khobchai", "khawp jai", "khop chai"], "meaning": "ขอบคุณ / Thank you" },
     { "abbr": "kbj", "lao": "ຂອບໃຈ", "variants": ["khopjai", "khobchai"], "meaning": "ขอบคุณ / Thank you" },
-    { "abbr": "bpn", "lao": "ບໍ່ເປັນຫຍັງ", "variants": ["bor pen nyang", "bo pen nyang", "baw pen nyang", "bpen yang"], "meaning": "ไม่เป็นไร / No problem" },
     { "abbr": "jhy", "lao": "ເຈົ້າເຮັດຫຍັງຢູ່", "variants": ["j h y", "jao het nyang yu", "het nyang yu"], "meaning": "คุณทำอะไรอยู่ / What are you doing?" },
     { "abbr": "hyu", "lao": "ຢູ່ໃສ / ເຮັດຫຍັງຢູ່", "variants": ["yu sai", "yuu sai", "het nyang yu"], "meaning": "อยู่ที่ไหน / ทำอะไรอยู่" },
     { "abbr": "b", "lao": "ບໍ່", "variants": ["bo", "bor", "baw", "bhor"], "meaning": "ไม่ / No / Not" },
