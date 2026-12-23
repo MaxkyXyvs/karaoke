@@ -1,11 +1,11 @@
-import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=18';
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=19';
 import {
   COMMON_PHRASES,
   STYLE_EXAMPLES,
   CONSONANTS_TABLE,
   VOWELS_TABLE,
   GAME_PROMPTS,
-} from './data.js?v=18';
+} from './data.js?v=19';
 
 let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
 let currentStyle = 'chat';
@@ -223,7 +223,7 @@ phrasesGrid.innerHTML = COMMON_PHRASES.map(
   <button class="phrase-card" data-lao="${escapeHtml(p.lao)}">
     <div class="phrase-lao">${escapeHtml(p.lao)}</div>
     <div class="phrase-kar">${escapeHtml(p.karaoke)}</div>
-    <div class="phrase-meaning">${escapeHtml(p.meaning)}</div>
+    ${p.meaning ? `<div class="phrase-meaning">${escapeHtml(p.meaning)}</div>` : ''}
   </button>`
 ).join('');
 

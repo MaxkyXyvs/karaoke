@@ -1,7 +1,7 @@
 export const COMMON_PHRASES = [
   { lao: 'ສະບາຍດີ', karaoke: 'sa bai dee · sah baiy dee · sbd', meaning: 'ທັກທາຍ / ຖາມສະບາຍດີ' },
   { lao: 'ຂອບໃຈຫຼາຍໆ', karaoke: 'khob jai laiy2 · khj', meaning: 'ສະແດງຄວາມຂອບໃຈ' },
-  { lao: 'ບໍ່ເປັນຫຍັງ', karaoke: 'bor pen yung · bor pen nyang', meaning: 'ຕອບຮັບຄຳຂອບໃຈ / ຂໍໂທດ' },
+  { lao: 'ບໍ່ເປັນຫຍັງ', karaoke: 'bor pen yung · bor pen nyang', meaning: '' },
   { lao: 'ເຈົ້າຊື່ຫຍັງ', karaoke: 'jao sue yh · jao zue yh', meaning: 'ຖາມຊື່' },
   { lao: 'ກິນເຂົ້າແລ້ວບໍ', karaoke: 'kin khao leo br', meaning: 'ຖາມວ່າກິນເຂົ້າແລ້ວຫຼືຍັງ' },
   { lao: 'ຄິດຮອດເດີ້', karaoke: 'khit hrt der · kit hot der', meaning: 'ບອກຄວາມຄິດຮອດ' },
