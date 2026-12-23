@@ -173,6 +173,8 @@ test('restores tones for minimal pairs using sentence context', () => {
   assert.equal(karaokeToLao('kin khao leo br').text, 'ກິນເຂົ້າແລ້ວບໍ');
   assert.equal(karaokeToLao('khit hrt der').text, 'ຄິດຮອດເດີ້');
   assert.equal(karaokeToLao('kit hot der').text, 'ຄິດຮອດເດີ້');
+  assert.equal(karaokeToLao('khrop jai lai2').text, 'ຂອບໃຈຫຼາຍໆ');
+  assert.equal(karaokeToLao('khrop jai').text, 'ຂອບໃຈ');
   assert.ok(karaokeToLaoAlternatives('yung').some((a) => a.text === 'ຍັງ'));
   assert.ok(laoToKaraokeAlternatives('ຄວາມ', 'chat').some((a) => a.text === 'khuam'));
   assert.ok(karaokeToLaoAlternatives('me').some((a) => a.text === 'ແມ່'));

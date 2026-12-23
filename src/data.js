@@ -15,28 +15,64 @@ export const COMMON_PHRASES = [
 
 export const STYLE_EXAMPLES = [
   {
-    lao: 'ສະບາຍດີ ເຈົ້າຢູ່ໃສ?',
-    chat: 'sa bai dee jao yu sai?',
-    moh: 'sabaidi chao yousai?',
-    bgn: 'sabaidi chao yousai?',
+    lao: 'ສະບາຍດີ',
+    chat: 'sa bai dee · sah baiy dee · sbd',
+    moh: 'sabaidi',
+    bgn: 'sabaidi',
   },
   {
-    lao: 'ຂ້ອຍຮັກປະເທດລາວ',
-    chat: 'khoy hak pa thet lao',
-    moh: 'khoi hak pathet lao',
-    bgn: 'khoi hak pathét lao',
+    lao: 'ຂອບໃຈຫຼາຍໆ',
+    chat: 'khob jai laiy2 · khj',
+    moh: 'khopchai lai lai',
+    bgn: 'khopchai lai lai',
   },
   {
-    lao: 'ຂອບໃຈ ບໍ່ເປັນຫຍັງ',
-    chat: 'khop jai bor pen nyang',
-    moh: 'khopchai bo pen nyang',
-    bgn: 'khopchai bo pen gnang',
+    lao: 'ເຈົ້າຊື່ຫຍັງ',
+    chat: 'jao sue yh · jao zue yh',
+    moh: 'chao xu nyang',
+    bgn: 'chao xu gnang',
+  },
+  {
+    lao: 'ເຮັດຫຍັງຢູ່',
+    chat: 'h yh u · jao h y u',
+    moh: 'het nyang you',
+    bgn: 'het gnang you',
+  },
+  {
+    lao: 'ກິນເຂົ້າແລ້ວບໍ',
+    chat: 'kin khao leo br',
+    moh: 'kin khao laeo bo',
+    bgn: 'kin khao lèo bo',
   },
   {
     lao: 'ຄິດຮອດເດີ້',
     chat: 'khit hrt der · kit hot der',
     moh: 'khithot deu',
     bgn: 'khithot deu',
+  },
+  {
+    lao: 'ອອກໄປໃສ',
+    chat: 'ork pai sh',
+    moh: 'ok pai sai',
+    bgn: 'ok pai sai',
+  },
+  {
+    lao: 'ຄວາມ',
+    chat: 'khwam · khuam · khwm',
+    moh: 'khvam',
+    bgn: 'khvam',
+  },
+  {
+    lao: 'ຮັກ',
+    chat: 'huk · hak',
+    moh: 'hak',
+    bgn: 'hak',
+  },
+  {
+    lao: 'ຂ້ອຍຮັກປະເທດລາວ',
+    chat: 'khoy hak pa thet lao',
+    moh: 'khoi hak pathet lao',
+    bgn: 'khoi hak pathét lao',
   },
 ];
 
@@ -96,7 +132,7 @@ export const VOWELS_TABLE = [
 
 export const GAME_PROMPTS = [
   { lao: 'ສະບາຍດີ', answers: ['sa bai dee', 'sabaidee', 'sabaidi', 'sah baiy dee', 'sbd'] },
-  { lao: 'ຂອບໃຈຫຼາຍໆ', answers: ['khob jai laiy2', 'khop jai lai lai', 'khopjai lai lai', 'khj lai2', 'lai2'] },
+  { lao: 'ຂອບໃຈຫຼາຍໆ', answers: ['khob jai laiy2', 'khrop jai lai2', 'khrop jai laiy2', 'khop jai lai lai', 'khopjai lai lai', 'khj lai2', 'khj lai lai'] },
   { lao: 'ບໍ່ເປັນຫຍັງ', answers: ['bor pen yung', 'bor pen nyang', 'bo pen nyang', 'bo pen gnang'] },
   { lao: 'ເຈົ້າຊື່ຫຍັງ', answers: ['jao sue yh', 'jao zue yh', 'chao sue yang', 'chao zue yang', 'jao seu nyang'] },
   { lao: 'ກິນເຂົ້າແລ້ວບໍ', answers: ['kin khao leo br', 'kin khao laew bor', 'kin khao leo b', 'kin khao laew br'] },

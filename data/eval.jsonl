@@ -63,3 +63,5 @@
 {"direction":"karaoke_to_lao","input":"kin khao leo br","expected":"ກິນເຂົ້າແລ້ວບໍ"}
 {"direction":"karaoke_to_lao","input":"khit hrt der","expected":"ຄິດຮອດເດີ້"}
 {"direction":"karaoke_to_lao","input":"kit hot der","expected":"ຄິດຮອດເດີ້"}
+{"direction":"karaoke_to_lao","input":"khrop jai lai2","expected":"ຂອບໃຈຫຼາຍໆ"}
+{"direction":"karaoke_to_lao","input":"khrop jai","expected":"ຂອບໃຈ"}

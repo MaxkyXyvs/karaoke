@@ -1,11 +1,11 @@
-import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=20';
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=23';
 import {
   COMMON_PHRASES,
   STYLE_EXAMPLES,
   CONSONANTS_TABLE,
   VOWELS_TABLE,
   GAME_PROMPTS,
-} from './data.js?v=20';
+} from './data.js?v=23';
 
 let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
 let currentStyle = 'chat';
@@ -287,24 +287,69 @@ function loadGamePrompt() {
   gameFeedbackEl.className = 'game-feedback';
 }
 
+function normalizeText(str) {
+  return (str || '').trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+function stripSpaces(str) {
+  return (str || '').replace(/\s+/g, '').replace(/[?.,!]/g, '');
+}
+
+function isGameAnswerCorrect(guess, prompt) {
+  const normGuess = normalizeText(guess);
+  const compactGuess = normGuess.replace(/\s+/g, '');
+  const { l2k, k2l } = getCustomDicts();
+
+  // 1. Direct match against curated accepted answers (ignoring extra spaces)
+  for (const ans of prompt.answers) {
+    const normAns = normalizeText(ans);
+    if (normGuess === normAns || compactGuess === normAns.replace(/\s+/g, '')) {
+      return true;
+    }
+  }
+
+  // 2. Match against engine's generated Karaoke forms (chat, moh, bgn, alternatives)
+  const targetLaoCompact = stripSpaces(prompt.lao);
+  const generated = [
+    laoToKaraoke(prompt.lao, 'chat', l2k).text,
+    laoToKaraoke(prompt.lao, 'moh', l2k).text,
+    laoToKaraoke(prompt.lao, 'bgn', l2k).text,
+    ...laoToKaraokeAlternatives(prompt.lao, 'chat', l2k).map((a) => a.text),
+  ];
+  for (const g of generated) {
+    const normG = normalizeText(g);
+    if (normGuess === normG || compactGuess === normG.replace(/\s+/g, '')) {
+      return true;
+    }
+  }
+
+  // 3. Round-trip match: if converting the player's Karaoke back to Lao equals the prompt
+  const backToLao = karaokeToLao(guess, k2l).text;
+  if (stripSpaces(backToLao) === targetLaoCompact) {
+    return true;
+  }
+
+  return false;
+}
+
 gameInputEl.addEventListener('keydown', (e) => {
   if (e.key !== 'Enter') return;
-  const guess = gameInputEl.value.trim().toLowerCase();
+  const guess = gameInputEl.value.trim();
   if (!guess) return;
   const prompt = GAME_PROMPTS[gameIdx];
-  if (prompt.answers.includes(guess)) {
+  if (isGameAnswerCorrect(guess, prompt)) {
     gameScore += 10;
     gameStreak += 1;
     gameScoreEl.textContent = gameScore;
     gameStreakEl.textContent = gameStreak;
-    gameFeedbackEl.textContent = `ຖືກຕ້ອງ! (${prompt.answers[0]}) ✓`;
+    gameFeedbackEl.textContent = `ຖືກຕ້ອງ! "${guess}" ✓`;
     gameFeedbackEl.className = 'game-feedback ok';
     gameIdx = (gameIdx + 1) % GAME_PROMPTS.length;
     setTimeout(loadGamePrompt, 700);
   } else {
     gameStreak = 0;
     gameStreakEl.textContent = gameStreak;
-    gameFeedbackEl.textContent = `ລອງໃໝ່! ຄຳຕອບທີ່ນິຍົມ: ${prompt.answers[0]}`;
+    gameFeedbackEl.textContent = `ລອງໃໝ່! ຕົວຢ່າງຄຳຕອບ: ${prompt.answers.slice(0, 3).join(' · ')}`;
     gameFeedbackEl.className = 'game-feedback err';
   }
 });
