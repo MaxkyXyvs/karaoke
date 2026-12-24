@@ -181,6 +181,9 @@ test('restores tones for minimal pairs using sentence context', () => {
   assert.equal(karaokeToLao('hu').text, 'ຮູ້');
   assert.equal(karaokeToLao('br pen yh').text, 'ບໍ່ເປັນຫຍັງ');
   assert.equal(karaokeToLao('b pen yh').text, 'ບໍ່ເປັນຫຍັງ');
+  // Repeated horizontal spaces should still match phrases
+  assert.equal(karaokeToLao('sa  bai  dee').text, 'ສະບາຍດີ');
+  assert.equal(karaokeToLao('khrop   jai   laiy2').text, 'ຂອບໃຈຫຼາຍໆ');
   assert.ok(karaokeToLaoAlternatives('yung').some((a) => a.text === 'ຍັງ'));
   assert.ok(laoToKaraokeAlternatives('ຄວາມ', 'chat').some((a) => a.text === 'khuam'));
   assert.ok(karaokeToLaoAlternatives('me').some((a) => a.text === 'ແມ່'));

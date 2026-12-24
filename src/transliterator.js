@@ -1169,6 +1169,9 @@ function predictContextToken(lowerWord, prev, next, hasQuestionMark) {
 export function karaokeToLao(input, customDict = {}) {
   if (!input) return { text: '', tokens: [] };
 
+  // Normalize repeated horizontal spaces so "sa  bai  dee" matches "sa bai dee" (preserve newlines)
+  input = input.replace(/[ \t]+/g, ' ');
+
   // Merge custom user dictionary (highest priority) with built-in REVERSE_DICT
   const mergedDict = { ...REVERSE_DICT };
   for (const [k, v] of Object.entries(customDict || {})) {

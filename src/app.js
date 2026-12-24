@@ -1,11 +1,11 @@
-import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=29';
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=30';
 import {
   COMMON_PHRASES,
   STYLE_EXAMPLES,
   CONSONANTS_TABLE,
   VOWELS_TABLE,
   GAME_PROMPTS,
-} from './data.js?v=29';
+} from './data.js?v=30';
 
 let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
 let currentStyle = 'chat';
@@ -22,13 +22,26 @@ try {
 function getCustomDicts() {
   const l2k = {};
   const k2l = {};
-  for (const p of customPairs) {
+  // Iterate oldest-to-newest so index 0 (newest correction) always wins
+  for (let idx = customPairs.length - 1; idx >= 0; idx--) {
+    const p = customPairs[idx];
     if (p.lao && p.karaoke) {
       l2k[p.lao] = p.karaoke;
       k2l[p.karaoke.toLowerCase()] = p.lao;
     }
   }
   return { l2k, k2l };
+}
+
+function countVisibleChars(str) {
+  if (!str) return 0;
+  if (typeof Intl !== 'undefined' && Intl.Segmenter) {
+    const seg = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
+    let count = 0;
+    for (const _ of seg.segment(str)) count++;
+    return count;
+  }
+  return Array.from(str).length;
 }
 
 function saveCustomPairs() {
@@ -57,7 +70,7 @@ function updateStyleDesc() {
 
 function convert() {
   const val = inputEl.value;
-  charCountEl.textContent = `${val.length} ຕົວອັກສອນ`;
+  charCountEl.textContent = `${countVisibleChars(val)} ຕົວອັກສອນ`;
 
   if (!val.trim()) {
     outputEl.textContent =
@@ -383,17 +396,33 @@ function renderCustomList() {
 
 document.getElementById('teach-save-btn').addEventListener('click', () => {
   const lao = teachLaoEl.value.trim();
-  const karaoke = teachKarEl.value.trim();
+  const karaoke = teachKarEl.value.trim().replace(/[ \t]+/g, ' ');
   if (!lao || !karaoke) {
     teachStatusEl.textContent = 'ກະລຸນາໃສ່ທັງພາສາລາວ ແລະ ຄາລາໂອເກະ';
     return;
+  }
+  if (!/[\u0E80-\u0EFF]/.test(lao)) {
+    teachStatusEl.textContent = 'ຊ່ອງພາສາລາວຕ້ອງມີຕົວອັກສອນລາວຢ່າງໜ້ອຍ 1 ໂຕ';
+    return;
+  }
+  if (!/[a-zA-Z]/.test(karaoke)) {
+    teachStatusEl.textContent = 'ຊ່ອງຄາລາໂອເກະຕ້ອງມີຕົວອັກສອນພາສາອັງກິດຢ່າງໜ້ອຍ 1 ໂຕ';
+    return;
+  }
+  // Replace existing entry for the same Lao text so newer corrections take effect cleanly
+  const existingIdx = customPairs.findIndex((p) => p.lao === lao);
+  const isUpdate = existingIdx !== -1;
+  if (isUpdate) {
+    customPairs.splice(existingIdx, 1);
   }
   customPairs.unshift({ lao, karaoke, style: currentStyle });
   saveCustomPairs();
   renderCustomList();
   teachLaoEl.value = '';
   teachKarEl.value = '';
-  teachStatusEl.textContent = `ບັນທຶກ "${lao}" ⇄ "${karaoke}" ແລ້ວ ✓`;
+  teachStatusEl.textContent = isUpdate
+    ? `ອັບເດດ "${lao}" ⇄ "${karaoke}" ແລ້ວ ✓`
+    : `ບັນທຶກ "${lao}" ⇄ "${karaoke}" ແລ້ວ ✓`;
   setTimeout(() => {
     teachStatusEl.textContent = '';
   }, 2500);
@@ -457,7 +486,7 @@ async function loadAbbreviationsTable() {
   const tbody = document.getElementById('abbr-table-body');
   if (!tbody) return;
   try {
-    const res = await fetch('./data/abbreviations.json?v=29');
+    const res = await fetch('./data/abbreviations.json?v=30');
     const data = await res.json();
     allAbbreviations = data.abbreviations || [];
     renderAbbreviations(allAbbreviations);
