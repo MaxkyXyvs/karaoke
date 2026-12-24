@@ -27,9 +27,9 @@ SWAP_RULES = [
     ("bor", "baw"),
     ("bor", "br"),
     ("hak", "huk"),
-    ("nyang", "yung"),
-    ("nyang", "yang"),
-    ("nyang", "gnang"),
+    ("yung", "yang"),
+    ("yung", "yh"),
+    ("yung", "gnang"),
     ("laew", "leo"),
     ("laew", "laeo"),
     ("laew", "lw"),
@@ -57,7 +57,7 @@ SWAP_RULES = [
 KNOWN_SHORTCUTS = {
     "ສະບາຍດີ": ["sbd", "sah baiy dee", "sabaidy"],
     "ຂອບໃຈ": ["khrop jai", "khob jai", "khop jai", "khopchai"],
-    "ບໍ່ເປັນຫຍັງ": ["bpen yang", "bor pen yung", "bo pen nyang"],
+    "ບໍ່ເປັນຫຍັງ": ["bpen yang", "bor pen yung", "bor pen yang", "br pen yh"],
     "ເຈົ້າເຮັດຫຍັງຢູ່": ["jhy", "j h y", "jao h y u", "jao hed yung you"],
     "ຂອບໃຈຫຼາຍໆ": ["khrop jai laiy2", "khob jai laiy2", "khop jai lai2"],
 }
@@ -101,7 +101,7 @@ def generate_lao_variants(karaoke: str) -> set[str]:
         if s_form != base and len(s_form) >= 2:
             variants.add(s_form)
 
-    # 4. Initials shortcut for 2+ word phrases (e.g. "bor pen nyang" -> "bpn")
+    # 4. Initials shortcut for 2+ word phrases (e.g. "jao het yung" -> "jhy")
     if len(words) >= 2 and all(w and w[0].isalpha() for w in words):
         initials = "".join(w[0] for w in words)
         if len(initials) >= 2:

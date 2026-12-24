@@ -6,7 +6,7 @@ test('laoToKaraoke converts common Lao phrases across styles', () => {
   assert.equal(laoToKaraoke('ສະບາຍດີ', 'chat').text, 'sa bai dee');
   assert.equal(laoToKaraoke('ສະບາຍດີ', 'moh').text, 'sabaidi');
   assert.equal(laoToKaraoke('ຂອບໃຈ', 'chat').text, 'khop jai');
-  assert.equal(laoToKaraoke('ບໍ່ເປັນຫຍັງ', 'chat').text, 'bor pen nyang');
+  assert.equal(laoToKaraoke('ບໍ່ເປັນຫຍັງ', 'chat').text, 'bor pen yung');
 });
 
 test('laoToKaraoke handles arbitrary Lao syllables without limits', () => {
@@ -22,14 +22,14 @@ test('laoToKaraoke preserves punctuation and English text', () => {
 test('karaokeToLao converts Karaoke back to Lao', () => {
   assert.equal(karaokeToLao('sabaidee').text, 'ສະບາຍດີ');
   assert.equal(karaokeToLao('khopjai').text, 'ຂອບໃຈ');
-  assert.equal(karaokeToLao('bor pen nyang').text, 'ບໍ່ເປັນຫຍັງ');
+  assert.equal(karaokeToLao('bor pen yung').text, 'ບໍ່ເປັນຫຍັງ');
 });
 
 test('karaokeToLao handles chat abbreviations and slang', () => {
   assert.equal(karaokeToLao('sbd').text, 'ສະບາຍດີ');
   assert.equal(karaokeToLao('jhy').text, 'ເຈົ້າເຮັດຫຍັງຢູ່');
   assert.equal(karaokeToLao('sbd b?').text, 'ສະບາຍດີ ບໍ່?');
-  assert.equal(karaokeToLao('baw pen nyang').text, 'ບໍ່ເປັນຫຍັງ');
+  assert.equal(karaokeToLao('baw pen yung').text, 'ບໍ່ເປັນຫຍັງ');
   assert.equal(karaokeToLao('jao h y u').text, 'ເຈົ້າເຮັດຫຍັງຢູ່');
   assert.equal(karaokeToLao('khob jai laiy2').text, 'ຂອບໃຈຫຼາຍໆ');
   assert.equal(karaokeToLao('sah baiy dee').text, 'ສະບາຍດີ');

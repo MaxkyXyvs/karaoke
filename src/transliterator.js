@@ -28,7 +28,7 @@ export const STYLES = {
 const WORD_DICT = {
   'ສະບາຍດີ': { chat: 'sa bai dee', moh: 'sabaidi', bgn: 'sabaidi' },
   'ຂອບໃຈ': { chat: 'khop jai', moh: 'khopchai', bgn: 'khopchai' },
-  'ບໍ່ເປັນຫຍັງ': { chat: 'bor pen nyang', moh: 'bo pen nyang', bgn: 'bo pen gnang' },
+  'ບໍ່ເປັນຫຍັງ': { chat: 'bor pen yung', moh: 'bo pen nyang', bgn: 'bo pen gnang' },
   'ຄາລາໂອເກະ': { chat: 'ka la o ke', moh: 'kalaoke', bgn: 'kalaoke' },
   'ວຽງຈັນ': { chat: 'vieng chan', moh: 'viangchan', bgn: 'viangchan' },
   'ຫຼວງພະບາງ': { chat: 'luang pha bang', moh: 'louangphabang', bgn: 'louangphabang' },
@@ -40,9 +40,9 @@ const WORD_DICT = {
   'ບໍ່': { chat: 'bor', moh: 'bo', bgn: 'bo' },
   'ແມ່ນ': { chat: 'maen', moh: 'maen', bgn: 'mèn' },
   'ເປັນ': { chat: 'pen', moh: 'pen', bgn: 'pen' },
-  'ຫຍັງ': { chat: 'nyang', moh: 'nyang', bgn: 'gnang' },
+  'ຫຍັງ': { chat: 'yung', moh: 'nyang', bgn: 'gnang' },
   'ຢູ່ໃສ': { chat: 'yu sai', moh: 'yousai', bgn: 'yousai' },
-  'ເຮັດຫຍັງ': { chat: 'het nyang', moh: 'het nyang', bgn: 'het gnang' },
+  'ເຮັດຫຍັງ': { chat: 'het yung', moh: 'het nyang', bgn: 'het gnang' },
   'ກິນເຂົ້າ': { chat: 'kin khao', moh: 'kin khao', bgn: 'kin khao' },
   'ແຊບ': { chat: 'saep', moh: 'saep', bgn: 'sèp' },
   'ຮັກ': { chat: 'hak', moh: 'hak', bgn: 'hak' },
@@ -64,7 +64,7 @@ const WORD_DICT = {
   'ມາ': { chat: 'ma', moh: 'ma', bgn: 'ma' },
   'ກັບ': { chat: 'kap', moh: 'kap', bgn: 'kap' },
   'ແລ້ວ': { chat: 'laew', moh: 'laeo', bgn: 'lèo' },
-  'ຍັງ': { chat: 'nyang', moh: 'nyang', bgn: 'gnang' },
+  'ຍັງ': { chat: 'yung', moh: 'nyang', bgn: 'gnang' },
   'ກຳລັງ': { chat: 'kam lang', moh: 'kamlang', bgn: 'kamlang' },
   'ຕ້ອງການ': { chat: 'tong kan', moh: 'tongkan', bgn: 'tongkan' },
   'ຊ່ວຍ': { chat: 'suay', moh: 'souai', bgn: 'souai' },
@@ -533,7 +533,7 @@ Object.assign(REVERSE_DICT, {
   'doy': 'ໂດຍ',
   'khoi': 'ຂ້ອຍ',
   'khoy': 'ຂ້ອຍ',
-  'nyang': 'ຫຍັງ',
+  'yang': 'ຫຍັງ',
   'yang': 'ຫຍັງ',
   'gnang': 'ຫຍັງ',
   'der': 'ເດີ',
@@ -562,7 +562,7 @@ Object.assign(REVERSE_DICT, {
   'sbd': 'ສະບາຍດີ',
   'sabaidy': 'ສະບາຍດີ',
   'bpen yang': 'ບໍ່ເປັນຫຍັງ',
-  'baw pen nyang': 'ບໍ່ເປັນຫຍັງ',
+  'baw pen yung': 'ບໍ່ເປັນຫຍັງ',
   'jhy': 'ເຈົ້າເຮັດຫຍັງຢູ່',
   'j h y': 'ເຈົ້າເຮັດຫຍັງຢູ່',
   'b': 'ບໍ່',
@@ -1058,7 +1058,7 @@ const VERB_STARTS = new Set([
   'muk', 'yark', 'khit', 'hak', 'huk', 'pen', 'pn', 'mee', 'me', 'b', 'br',
   'bor', 'bo', 'baw', 'non', 'nrn', 'brk', 'bok', 'arn', 'hien', 'suay', 'zuay',
 ]);
-const QUESTION_OR_PARTICLE = new Set(['y', 'yh', 'nyang', 'yung', 'sh', 'sai', 'dh', 'dai', '?']);
+const QUESTION_OR_PARTICLE = new Set(['y', 'yh', 'yang', 'yung', 'sh', 'sai', 'dh', 'dai', '?']);
 const PEOPLE_WORDS = new Set(['ph', 'jao', 'j', 'khoy', 'khoi', 'k', 'mu', 'pheuan', 'phuean', 'khon', 'khn']);
 const EMOTION_PREFIXES = new Set(['d', 'dee', 'di', 'sia', 'khao', 'khop', 'khob', 'khrop', 'sai', 'yin', 'yindee']);
 const PREPOSITIONS_WITH_WHO = new Set(['kup', 'kap', 'nam', 'h', 'ha', 'khong', 'thang']);
@@ -1277,7 +1277,7 @@ const ALT_SPELLING_RULES = [
   ['dee', ['di', 'dy']],
   ['bor', ['bo', 'baw', 'br']],
   ['hak', ['huk']],
-  ['nyang', ['yung', 'yang', 'y']],
+  ['yung', ['yang', 'yh', 'y']],
   ['jao', ['chao']],
   ['der', ['de', 'day', 'dr']],
   ['de', ['day']],

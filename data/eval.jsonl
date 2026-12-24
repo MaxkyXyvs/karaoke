@@ -20,7 +20,7 @@
 {"direction":"karaoke_to_lao","input":"dae","expected":"ແດ່"}
 {"direction":"lao_to_karaoke","input":"ສະບາຍດີ","expected":"sa bai dee"}
 {"direction":"lao_to_karaoke","input":"ຂອບໃຈ","expected":"khop jai"}
-{"direction":"lao_to_karaoke","input":"ບໍ່ເປັນຫຍັງ","expected":"bor pen nyang"}
+{"direction":"lao_to_karaoke","input":"ບໍ່ເປັນຫຍັງ","expected":"bor pen yung"}
 {"direction":"karaoke_to_lao","input":"si khao","expected":"ສີ ຂາວ"}
 {"direction":"karaoke_to_lao","input":"an khao","expected":"ອ່ານ ຂ່າວ"}
 {"direction":"karaoke_to_lao","input":"ton mai","expected":"ຕົ້ນ ໄມ້"}

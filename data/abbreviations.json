@@ -6,7 +6,7 @@
   "abbreviations": [
     { "abbr": "sbd", "lao": "ສະບາຍດີ", "variants": ["sa bai dee", "sabaidee", "sabaidi", "sah baiy dee"], "meaning": "ຄຳທັກທາຍ" },
     { "abbr": "khrop jai", "lao": "ຂອບໃຈ", "variants": ["khop jai", "khob jai", "khob chai"], "meaning": "ສະແດງຄວາມຂອບໃຈ" },
-    { "abbr": "jhy", "lao": "ເຈົ້າເຮັດຫຍັງຢູ່", "variants": ["j h y", "jao h y u", "het nyang yu"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງຢູ່" },
+    { "abbr": "jhy", "lao": "ເຈົ້າເຮັດຫຍັງຢູ່", "variants": ["j h y", "jao h y u", "het yung yu"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງຢູ່" },
     { "abbr": "hyu", "lao": "ເຮັດຫຍັງຢູ່", "variants": ["h y u", "h yh u", "hed yung you"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງຢູ່" },
     { "abbr": "b", "lao": "ບໍ່", "variants": ["bo", "bor", "baw", "bhor"], "meaning": "ຄຳປະຕິເສດ ຫຼື ຄຳຖາມ" },
     { "abbr": "d", "lao": "ດີ", "variants": ["dee", "di", "dii"], "meaning": "ດີ / ໂອເຄ" },
@@ -21,12 +21,12 @@
     { "abbr": "hy", "lao": "ໃຫ້", "variants": ["hai"], "meaning": "ມອບໃຫ້ / ອະນຸຍາດ" },
     { "abbr": "pn", "lao": "ເປັນ", "variants": ["pen"], "meaning": "ເປັນ / ຢູ່ໃນສະພາບ" },
     { "abbr": "dr", "lao": "ເດີ", "variants": ["der", "deu"], "meaning": "ຄຳລົງທ້າຍເພີ່ມຄວາມອ່ອນໂຍນ" },
-    { "abbr": "hed y", "lao": "ເຮັດຫຍັງ", "variants": ["hed yung", "het nyang", "h yh"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງ" },
+    { "abbr": "hed y", "lao": "ເຮັດຫຍັງ", "variants": ["hed yung", "het yang", "h yh"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງ" },
     { "abbr": "drk", "lao": "ດອກ", "variants": ["dork", "dok"], "meaning": "ດອກໄມ້ / ຄຳລົງທ້າຍ (ບໍ່...ດອກ)" },
     { "abbr": "sh", "lao": "ໃສ", "variants": ["sai"], "meaning": "ຖາມສະຖານທີ່ (ຢູ່ໃສ / ໄປໃສ)" },
     { "abbr": "dh", "lao": "ໃດ", "variants": ["dai"], "meaning": "ຖາມທາງເລືອກ (ອັນໃດ / ແນວໃດ)" },
     { "abbr": "ph", "lao": "ເພິ່ນ / ໃຜ", "variants": ["pheun", "phern", "phai"], "meaning": "ຂຶ້ນຢູ່ກັບບໍລິບົດປະໂຫຍກ" },
-    { "abbr": "yh", "lao": "ຫຍັງ", "variants": ["y", "nyang", "yung"], "meaning": "ຖາມສິ່ງຂອງ ຫຼື ເຫດການ" },
+    { "abbr": "yh", "lao": "ຫຍັງ", "variants": ["y", "yang", "yung"], "meaning": "ຖາມສິ່ງຂອງ ຫຼື ເຫດການ" },
     { "abbr": "h yh u", "lao": "ເຮັດຫຍັງຢູ່", "variants": ["h y u", "hyu", "jhy"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງຢູ່" }
   ]
 }

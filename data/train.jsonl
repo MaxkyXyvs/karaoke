@@ -4,10 +4,10 @@
 {"direction":"karaoke_to_lao","style":"moh","input":"sabaidy","target":"ສະບາຍດີ"}
 {"direction":"lao_to_karaoke","style":"chat","input":"ຂອບໃຈ","target":"khop jai"}
 {"direction":"karaoke_to_lao","style":"moh","input":"khobchai","target":"ຂອບໃຈ"}
-{"direction":"lao_to_karaoke","style":"chat","input":"ບໍ່ເປັນຫຍັງ","target":"bor pen nyang"}
-{"direction":"karaoke_to_lao","style":"chat","input":"baw pen nyang","target":"ບໍ່ເປັນຫຍັງ"}
+{"direction":"lao_to_karaoke","style":"chat","input":"ບໍ່ເປັນຫຍັງ","target":"bor pen yung"}
+{"direction":"karaoke_to_lao","style":"chat","input":"baw pen yung","target":"ບໍ່ເປັນຫຍັງ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"bpen yang","target":"ບໍ່ເປັນຫຍັງ"}
-{"direction":"lao_to_karaoke","style":"chat","input":"ເຈົ້າເຮັດຫຍັງຢູ່?","target":"jao het nyang yu?"}
+{"direction":"lao_to_karaoke","style":"chat","input":"ເຈົ້າເຮັດຫຍັງຢູ່?","target":"jao het yung yu?"}
 {"direction":"karaoke_to_lao","style":"slang","input":"jhy","target":"ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction":"karaoke_to_lao","style":"slang","input":"j h y","target":"ເຈົ້າເຮັດຫຍັງຢູ່"}
 {"direction":"karaoke_to_lao","style":"slang","input":"b","target":"ບໍ່"}
