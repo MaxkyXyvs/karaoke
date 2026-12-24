@@ -71,3 +71,6 @@
 {"direction":"karaoke_to_lao","input":"hu","expected":"ຮູ້"}
 {"direction":"karaoke_to_lao","input":"br pen yh","expected":"ບໍ່ເປັນຫຍັງ"}
 {"direction":"karaoke_to_lao","input":"b pen yh","expected":"ບໍ່ເປັນຫຍັງ"}
+{"direction":"karaoke_to_lao","input":"yu sh","expected":"ຢູ່ໃສ"}
+{"direction":"karaoke_to_lao","input":"u sh","expected":"ຢູ່ໃສ"}
+{"direction":"karaoke_to_lao","input":"yu","expected":"ຢູ່"}

@@ -244,3 +244,6 @@
 {"direction":"karaoke_to_lao","style":"chat","input":"hu","target":"ຮູ້"}
 {"direction":"karaoke_to_lao","style":"slang","input":"br pen yh","target":"ບໍ່ເປັນຫຍັງ"}
 {"direction":"karaoke_to_lao","style":"slang","input":"b pen yh","target":"ບໍ່ເປັນຫຍັງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"yu sh","target":"ຢູ່ໃສ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"u sh","target":"ຢູ່ໃສ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"yu","target":"ຢູ່"}

@@ -1,11 +1,11 @@
-import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=33';
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=34';
 import {
   COMMON_PHRASES,
   STYLE_EXAMPLES,
   CONSONANTS_TABLE,
   VOWELS_TABLE,
   GAME_PROMPTS,
-} from './data.js?v=33';
+} from './data.js?v=34';
 
 let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
 let currentStyle = 'chat';
@@ -486,7 +486,7 @@ async function loadAbbreviationsTable() {
   const tbody = document.getElementById('abbr-table-body');
   if (!tbody) return;
   try {
-    const res = await fetch('./data/abbreviations.json?v=33');
+    const res = await fetch('./data/abbreviations.json?v=34');
     const data = await res.json();
     allAbbreviations = data.abbreviations || [];
     renderAbbreviations(allAbbreviations);
