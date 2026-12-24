@@ -247,3 +247,8 @@
 {"direction":"karaoke_to_lao","style":"chat","input":"yu sh","target":"ຢູ່ໃສ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"u sh","target":"ຢູ່ໃສ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"yu","target":"ຢູ່"}
+{"direction":"karaoke_to_lao","style":"chat","input":"sue duang hun va","target":"ຊື່ດວງຫັ້ນຫວາ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"duang","target":"ດວງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"hun","target":"ຫັ້ນ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"suan","target":"ສວນ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"buak","target":"ບວກ"}

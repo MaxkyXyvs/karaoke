@@ -796,6 +796,7 @@ Object.assign(REVERSE_DICT, {
   'kun': 'ກັນ',
   'vun': 'ວັນ',
   'un': 'ອັນ',
+  'hun': 'ຫັ້ນ',
   // Common English slang mixed in Lao chat
   'luv': 'ຮັກ',
   'luv u': 'ຮັກເຈົ້າ',
@@ -980,6 +981,11 @@ function romanSyllableToLao(word) {
   }
   if (pre === 'ໂ' && finalLao) {
     // โ- with final consonant is common (e.g. khon -> ໂຄນ or ຄົນ)
+  }
+
+  // Lao orthography: ົວ with a final consonant reduces to ວ (e.g. duang -> ດວງ, suan -> ສວນ, buak -> ບວກ)
+  if (post === 'ົວ' && finalLao) {
+    post = 'ວ';
   }
 
   return `${pre}${initLao}${post}${finalLao}`;
@@ -1370,6 +1376,7 @@ const AMBIGUOUS_KARAOKE = {
   fan: ['ແຟນ', 'ຝັນ'],
   ok: ['ໂອເຄ', 'ອອກ'],
   va: ['ວ່າ', 'ຫວາ'],
+  sue: ['ຊື່', 'ຊື້'],
 };
 
 /**
