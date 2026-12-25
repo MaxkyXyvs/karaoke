@@ -252,3 +252,7 @@
 {"direction":"karaoke_to_lao","style":"chat","input":"hun","target":"ຫັ້ນ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"suan","target":"ສວນ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"buak","target":"ບວກ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"aw hn phonsavan sbc","target":"ອ່າວ ຮຽນ ພອນສະຫວັນ ສະບໍ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"hn","target":"ຮຽນ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"sbc","target":"ສະບໍ"}
+{"direction":"karaoke_to_lao","style":"place","input":"phonsavan","target":"ພອນສະຫວັນ"}

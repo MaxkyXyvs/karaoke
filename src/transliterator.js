@@ -797,6 +797,10 @@ Object.assign(REVERSE_DICT, {
   'vun': 'ວັນ',
   'un': 'ອັນ',
   'hun': 'ຫັ້ນ',
+  'hn': 'ຮຽນ',
+  'phonsavan': 'ພອນສະຫວັນ',
+  'sbc': 'ສະບໍ',
+  'aw hn phonsavan sbc': 'ອ່າວ ຮຽນ ພອນສະຫວັນ ສະບໍ',
   // Common English slang mixed in Lao chat
   'luv': 'ຮັກ',
   'luv u': 'ຮັກເຈົ້າ',
@@ -1377,6 +1381,9 @@ const AMBIGUOUS_KARAOKE = {
   ok: ['ໂອເຄ', 'ອອກ'],
   va: ['ວ່າ', 'ຫວາ'],
   sue: ['ຊື່', 'ຊື້'],
+  aw: ['ເອົາ', 'ອ່າວ'],
+  hn: ['ຮຽນ', 'ຫັ້ນ', 'ຮ້ານ'],
+  sbc: ['ສະບໍ', 'ສະເບາະ'],
 };
 
 /**

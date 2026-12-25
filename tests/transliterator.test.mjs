@@ -192,6 +192,8 @@ test('restores tones for minimal pairs using sentence context', () => {
   assert.equal(karaokeToLao('suan').text, 'ສວນ');
   assert.equal(karaokeToLao('buak').text, 'ບວກ');
   assert.equal(karaokeToLao('hun').text, 'ຫັ້ນ');
+  assert.equal(karaokeToLao('Aw hn phonsavan sbc').text, 'ອ່າວ ຮຽນ ພອນສະຫວັນ ສະບໍ');
+  assert.ok(karaokeToLaoAlternatives('sbc').some((a) => a.text === 'ສະເບາະ'));
   assert.ok(karaokeToLaoAlternatives('sue').some((a) => a.text === 'ຊື້'));
   assert.ok(karaokeToLaoAlternatives('yung').some((a) => a.text === 'ຍັງ'));
   assert.ok(laoToKaraokeAlternatives('ຄວາມ', 'chat').some((a) => a.text === 'khuam'));
