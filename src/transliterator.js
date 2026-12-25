@@ -932,6 +932,8 @@ const REV_VOWELS = [
   ['i', { pre: '', post: 'ິ' }],
   ['o', { pre: 'ໂ', post: '' }],
   ['u', { pre: '', post: 'ຸ' }],
+  // Lao chat vowel shortcut: C + c -> ເCາະ (e.g. bc->ເບາະ, nc->ເນາະ, pc->ເປາະ, lc->ເລາະ, phc->ເພາະ)
+  ['c', { pre: 'ເ', post: 'າະ' }],
 ];
 
 const REV_FINALS = [
@@ -1384,6 +1386,7 @@ const AMBIGUOUS_KARAOKE = {
   aw: ['ເອົາ', 'ອ່າວ'],
   hn: ['ຮຽນ', 'ຫັ້ນ', 'ຮ້ານ'],
   sbc: ['ສະບໍ', 'ສະເບາະ'],
+  tc: ['ດູແລໂຕເອງເດີ', 'ເຕາະ'],
 };
 
 /**

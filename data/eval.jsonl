@@ -81,3 +81,8 @@
 {"direction":"karaoke_to_lao","input":"buak","expected":"ບວກ"}
 {"direction":"karaoke_to_lao","input":"Aw hn phonsavan sbc","expected":"ອ່າວ ຮຽນ ພອນສະຫວັນ ສະບໍ"}
 {"direction":"karaoke_to_lao","input":"sbc","expected":"ສະບໍ"}
+{"direction":"karaoke_to_lao","input":"bc","expected":"ເບາະ"}
+{"direction":"karaoke_to_lao","input":"nc","expected":"ເນາະ"}
+{"direction":"karaoke_to_lao","input":"pc","expected":"ເປາະ"}
+{"direction":"karaoke_to_lao","input":"lc","expected":"ເລາະ"}
+{"direction":"karaoke_to_lao","input":"phc","expected":"ເພາະ"}

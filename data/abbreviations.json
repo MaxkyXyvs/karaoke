@@ -29,6 +29,7 @@
     { "abbr": "yh", "lao": "ຫຍັງ", "variants": ["y", "yang", "yung"], "meaning": "ຖາມສິ່ງຂອງ ຫຼື ເຫດການ" },
     { "abbr": "h yh u", "lao": "ເຮັດຫຍັງຢູ່", "variants": ["h y u", "hyu", "jhy"], "meaning": "ຖາມວ່າກຳລັງເຮັດຫຍັງຢູ່" },
     { "abbr": "hn", "lao": "ຮຽນ / ຫັ້ນ / ຮ້ານ", "variants": ["hien", "hun", "han"], "meaning": "ຂຶ້ນຢູ່ກັບບໍລິບົດປະໂຫຍກ" },
-    { "abbr": "sbc", "lao": "ສະບໍ / ສະເບາະ", "variants": ["sabor", "saboh"], "meaning": "ຄຳລົງທ້າຍຄຳຖາມ" }
+    { "abbr": "sbc", "lao": "ສະບໍ / ສະເບາະ", "variants": ["sabor", "saboh"], "meaning": "ຄຳລົງທ້າຍຄຳຖາມ" },
+    { "abbr": "-c", "lao": "ສະຫຼະ ເ-າະ", "variants": ["bc (ເບາະ)", "nc (ເນາະ)", "pc (ເປາະ)", "lc (ເລາະ)"], "meaning": "ຕົວ c ທ້າຍພະຍັນຊະນະ = ສະຫຼະ ເ-າະ" }
   ]
 }
