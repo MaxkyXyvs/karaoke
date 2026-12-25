@@ -86,3 +86,5 @@
 {"direction":"karaoke_to_lao","input":"pc","expected":"ເປາະ"}
 {"direction":"karaoke_to_lao","input":"lc","expected":"ເລາະ"}
 {"direction":"karaoke_to_lao","input":"phc","expected":"ເພາະ"}
+{"direction":"karaoke_to_lao","input":"sa baiy dee","expected":"ສະບາຍດີ"}
+{"direction":"karaoke_to_lao","input":"sah bai dee","expected":"ສະບາຍດີ"}

@@ -261,3 +261,5 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"pc","target":"ເປາະ"}
 {"direction":"karaoke_to_lao","style":"slang","input":"lc","target":"ເລາະ"}
 {"direction":"karaoke_to_lao","style":"slang","input":"phc","target":"ເພາະ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"sa baiy dee","target":"ສະບາຍດີ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"sah bai dee","target":"ສະບາຍດີ"}

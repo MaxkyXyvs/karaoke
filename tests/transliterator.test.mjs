@@ -33,6 +33,8 @@ test('karaokeToLao handles chat abbreviations and slang', () => {
   assert.equal(karaokeToLao('jao h y u').text, 'ເຈົ້າເຮັດຫຍັງຢູ່');
   assert.equal(karaokeToLao('khob jai laiy2').text, 'ຂອບໃຈຫຼາຍໆ');
   assert.equal(karaokeToLao('sah baiy dee').text, 'ສະບາຍດີ');
+  assert.equal(karaokeToLao('sa baiy dee').text, 'ສະບາຍດີ');
+  assert.equal(karaokeToLao('sah bai dee').text, 'ສະບາຍດີ');
   assert.equal(laoToKaraoke('ຄື', 'moh').text, 'khue');
   assert.equal(karaokeToLao('br').text, 'ບໍ່');
   assert.equal(karaokeToLao('khn').text, 'ຄົນ');
@@ -59,9 +61,9 @@ test('supports multi-variant alternatives like ຄິດຮອດເດ', () => 
   assert.equal(karaokeToLao('khit hot day').text, 'ຄິດຮອດເດ');
   assert.equal(karaokeToLao('kit hrt day').text, 'ຄິດຮອດເດ');
   const alts = laoToKaraokeAlternatives('ຄິດຮອດເດ', 'chat').map((a) => a.text);
-  assert.ok(alts.includes('khit hrt day'));
+  assert.ok(alts.includes('khit hrt der'));
   assert.ok(alts.includes('khit hot day'));
-  assert.ok(alts.includes('kit hrt day'));
+  assert.ok(alts.includes('kit hot der'));
 });
 
 test('supports user-taught shortcuts drk, sh, dh', () => {

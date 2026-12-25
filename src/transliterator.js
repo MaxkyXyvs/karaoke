@@ -36,6 +36,12 @@ const WORD_DICT = {
   'ພາສາລາວ': { chat: 'pha sa lao', moh: 'phasa lao', bgn: 'phasa lao' },
   'ຂ້ອຍ': { chat: 'khoy', moh: 'khoi', bgn: 'khoi' },
   'ເຈົ້າ': { chat: 'jao', moh: 'chao', bgn: 'chao' },
+  'ຊື່': { chat: 'sue', moh: 'xu', bgn: 'xu' },
+  'ເດີ້': { chat: 'der', moh: 'deu', bgn: 'deu' },
+  'ເດີ': { chat: 'der', moh: 'deu', bgn: 'deu' },
+  'ແນວ': { chat: 'neo', moh: 'naeo', bgn: 'nèo' },
+  'ຢູ່': { chat: 'yu', moh: 'you', bgn: 'you' },
+  'ດອກຟ້າ': { chat: 'drk fah', moh: 'dok fa', bgn: 'dok fa' },
   'ໂດຍ': { chat: 'doy', moh: 'doi', bgn: 'doi' },
   'ບໍ່': { chat: 'bor', moh: 'bo', bgn: 'bo' },
   'ແມ່ນ': { chat: 'maen', moh: 'maen', bgn: 'mèn' },
@@ -322,6 +328,15 @@ function parseLaoSyllable(text, start, style) {
       post += 'ະ';
       i++;
     }
+  } else if (i < len && text[i] === 'ວ' && !diacritics && !post) {
+    // Handle ວ acting as vowel -ua- before a final consonant (e.g. ສວນ -> suan, ດວງ -> duang, ບວກ -> buak)
+    const afterV = text[i + 1];
+    const afterFinal = text[i + 2];
+    const afterFinalIsVowel = afterFinal && (DIACRITIC_VOWELS.has(afterFinal) || POST_VOWELS.has(afterFinal) || TONE_MARKS.has(afterFinal));
+    if (afterV && (afterV in FINALS) && !afterFinalIsVowel) {
+      post = 'ົວ';
+      i++;
+    }
   }
 
   // Check if there is a final consonant
@@ -517,6 +532,12 @@ for (const [lao, forms] of Object.entries(WORD_DICT)) {
 Object.assign(REVERSE_DICT, {
   'sabaidee': 'ສະບາຍດີ',
   'sa bai dee': 'ສະບາຍດີ',
+  'sa baiy dee': 'ສະບາຍດີ',
+  'sa baiy di': 'ສະບາຍດີ',
+  'sa baiy dy': 'ສະບາຍດີ',
+  'sabaiy dee': 'ສະບາຍດີ',
+  'sah bai dee': 'ສະບາຍດີ',
+  'sah baiy di': 'ສະບາຍດີ',
   'sabai dee': 'ສະບາຍດີ',
   'sabaidi': 'ສະບາຍດີ',
   'khopjai': 'ຂອບໃຈ',
@@ -1328,10 +1349,24 @@ export function laoToKaraokeAlternatives(input, primaryStyle = 'chat', customDic
 
   // Specific full-phrase overrides for super natural Lao chat variants
   const trimmed = input.trim();
-  if (trimmed === 'ຄິດຮອດເດ' || trimmed === 'ຄິດຮອດເດີ') {
+  if (trimmed === 'ຄິດຮອດເດ' || trimmed === 'ຄິດຮອດເດີ' || trimmed === 'ຄິດຮອດເດີ້') {
     add('Chat', 'khit hot day');
-    add('Chat ย่อ', 'khit hrt day');
-    add('Chat สั้น', 'kit hrt day');
+    add('Chat ຫຍໍ້', 'khit hrt der');
+    add('Chat ສັ້ນ', 'kit hot der');
+  } else if (trimmed === 'ຂອບໃຈຫຼາຍໆ') {
+    add('Chat', 'khrop jai laiy2');
+    add('Chat', 'khob jai laiy2');
+  } else if (trimmed === 'ເຮັດຫຍັງຢູ່') {
+    add('Chat ຫຍໍ້', 'h y u');
+    add('Chat ຫຍໍ້', 'hyu');
+    add('Chat ຫຍໍ້', 'h yh u');
+  } else if (trimmed === 'ແມ່ນລະໆ') {
+    add('Chat', 'man la2');
+  } else if (trimmed === 'ເຈົ້າຊື່ຫຍັງ') {
+    add('Chat', 'jao sue yh');
+    add('Chat', 'jao zue yh');
+  } else if (trimmed === 'ກິນເຂົ້າແລ້ວບໍ') {
+    add('Chat', 'kin khao leo br');
   }
 
   // Cross-style outputs
