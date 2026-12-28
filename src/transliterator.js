@@ -1076,7 +1076,7 @@ function romanSyllableToLao(word) {
     // Keep າ as default long vowel, or leave as າ
   }
   if (pre === 'ໂ' && finalLao) {
-    // โ- with final consonant is common (e.g. khon -> ໂຄນ or ຄົນ)
+    // ໂ- with final consonant is common (e.g. khon -> ໂຄນ or ຄົນ)
   }
 
   // Lao orthography: ົວ with a final consonant reduces to ວ (e.g. duang -> ດວງ, suan -> ສວນ, buak -> ບວກ)
@@ -1471,7 +1471,7 @@ export function laoToKaraokeAlternatives(input, primaryStyle = 'chat', customDic
     const regex = new RegExp(`\\b${src}\\b`, 'g');
     if (regex.test(baseLower)) {
       for (const alt of alts) {
-        add('ทางเลือก', baseLower.replace(regex, alt));
+        add('ທາງເລືອກ', baseLower.replace(regex, alt));
         if (results.length >= 6) break;
       }
     }
