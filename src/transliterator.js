@@ -769,10 +769,22 @@ Object.assign(REVERSE_DICT, {
   // Sentence-ending particles & everyday chat words
   'dae': 'ແດ່',
   'nor': 'ເນາະ',
+  'nr': 'ເນາະ',
+  'oiy': 'ໂອ້ຍ',
+  'oiyy': 'ໂອ້ຍ',
+  'oiyyy': 'ໂອ້ຍ',
+  'oiyyyy': 'ໂອ້ຍ',
+  'thr': 'ທໍ່',
+  'thor': 'ທໍ່',
+  'sum': 'ຊ່ຳ',
+  'nueng': 'ໜຶ່ງ',
+  'neung': 'ໜຶ່ງ',
+  'su': 'ສູ',
   'naw': 'ເນາະ',
   'nae': 'ແໜ່',
   'va': 'ຫວາ',
   'wa': 'ຫວາ',
+  'wah': 'ຫວາ',
   'hwa': 'ຫວາ',
   'ka': 'ກະ',
   'ti': 'ຕິ',
@@ -822,6 +834,11 @@ Object.assign(REVERSE_DICT, {
   'un': 'ອັນ',
   'hun': 'ຫັ້ນ',
   'hn': 'ຮຽນ',
+  'hean': 'ຮຽນ',
+  'pheua': 'ເພື່ອ',
+  'phuea': 'ເພື່ອ',
+  'pheua yh ni': 'ເພື່ອ ຫຍັງ ນິ',
+  'sure': 'ແນ່ໃຈ',
   'phonsavan': 'ພອນສະຫວັນ',
   'sbc': 'ສະບໍ',
   'aw hn phonsavan sbc': 'ອ່າວ ຮຽນ ພອນສະຫວັນ ສະບໍ',
@@ -872,6 +889,9 @@ Object.assign(REVERSE_DICT, {
   'naew': 'ແນວ',
   'neo dh': 'ແນວໃດ',
   'hu': 'ຮູ້',
+  'tae': 'ແຕ່',
+  'hai': 'ໃຫ້',
+  'daiy': 'ໄດ້',
   'khoi br hu va h neo dh': 'ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ',
   'khoy br hu va h neo dh': 'ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ',
   'khoi b hu va h neo dh': 'ຂ້ອຍບໍ່ຮູ້ວ່າເຮັດແນວໃດ',
@@ -912,6 +932,7 @@ const REV_VOWELS = [
   ['uea', { pre: 'ເ', post: 'ືອ' }],
   ['ue', { pre: '', post: 'ື' }],
   ['ie', { pre: '', post: 'ຽ' }],
+  ['ea', { pre: '', post: 'ຽ' }],
   ['ar', { pre: '', post: 'າ' }],
   ['ah', { pre: '', post: 'າ' }],
   ['ai', { pre: 'ໄ', post: '' }],
@@ -1147,6 +1168,7 @@ function predictContextToken(lowerWord, prev, next, hasQuestionMark) {
     case 'y':
     case 'yh':
     case 'yung':
+      if (prev === 'pheua' || prev === 'phuea' || prev === 'puea') return 'ຫຍັງ';
       if (PLACE_WORDS.has(next)) return 'ຢູ່';
       if (lowerWord === 'yung') {
         if (prev === 'het' || prev === 'hed' || prev === 'h' || prev === 'pen' || prev === 'pn' || prev === 'b' || prev === 'br' || prev === 'bor' || prev === 'me' || prev === 'mee' || prev === 'seu' || prev === 'kin' || prev === 'bpen') return 'ຫຍັງ';
@@ -1202,8 +1224,13 @@ function predictContextToken(lowerWord, prev, next, hasQuestionMark) {
       return 'ໂອເຄ';
 
     case 'va':
-      if (prev === 'idk' || prev === 'khit' || prev === 'bork' || prev === 'brk' || prev === 'bok' || prev === 'lao' || prev === 'ph' || prev === 'jao' || prev === 'khoy' || next === 'h' || next === 'het' || next === 'hed' || next === 'j' || next === 'jao' || next === 'ph' || next === 'b' || next === 'br' || next === 'bor' || next === 'si') return 'ວ່າ';
+      if (prev === 'idk' || prev === 'khit' || prev === 'bork' || prev === 'brk' || prev === 'bok' || prev === 'lao' || prev === 'ph' || prev === 'jao' || prev === 'khoy' || prev === 'sure' || prev === 'khue' || prev === 'kheu' || next === 'h' || next === 'het' || next === 'hed' || next === 'j' || next === 'jao' || next === 'ph' || next === 'b' || next === 'br' || next === 'bor' || next === 'si') return 'ວ່າ';
       return 'ຫວາ';
+
+    case 'si':
+      if (next === 'khao' || next === 'dam' || next === 'daeng' || next === 'khiao' || next === 'fa' || next === 'lueang') return 'ສີ';
+      if (prev === 'va' || prev === 'khoi' || prev === 'khoy' || prev === 'k' || prev === 'jao' || prev === 'j' || prev === 'ph' || prev === 'yung' || next === 'pai' || next === 'ma' || next === 'het' || next === 'hed' || next === 'h' || next === 'kin' || next === 'neo' || next === 'dai' || next === 'ao') return 'ຊິ';
+      return 'ສີ';
 
     default:
       return null;
@@ -1430,6 +1457,12 @@ const AMBIGUOUS_KARAOKE = {
   hn: ['ຮຽນ', 'ຫັ້ນ', 'ຮ້ານ'],
   sbc: ['ສະບໍ', 'ສະເບາະ'],
   tc: ['ດູແລໂຕເອງເດີ', 'ເຕາະ'],
+  sure: ['ແນ່ໃຈ', 'ຊົວ'],
+  si: ['ຊິ', 'ສີ'],
+  nr: ['ເນາະ', 'ນໍ'],
+  thr: ['ທໍ່', 'ທໍ້'],
+  thor: ['ທໍ່', 'ທໍ້'],
+  su: ['ສູ', 'ສຸ'],
 };
 
 /**

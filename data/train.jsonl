@@ -269,3 +269,25 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"dw ny","target":"ດຽວນີ້"}
 {"direction":"karaoke_to_lao","style":"slang","input":"dw","target":"ດຽວ"}
 {"direction":"karaoke_to_lao","style":"slang","input":"ny","target":"ນີ້"}
+{"direction":"karaoke_to_lao","style":"chat","input":"ph hean yu sh","target":"ເພິ່ນ ຮຽນ ຢູ່ໃສ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"hean","target":"ຮຽນ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"pheua yh ni","target":"ເພື່ອ ຫຍັງ ນິ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"pheua","target":"ເພື່ອ"}
+{"direction":"karaoke_to_lao","style":"en-mix","input":"khoi yung br sure va si neo dh","target":"ຂ້ອຍ ຍັງ ບໍ່ ແນ່ໃຈ ວ່າ ຊິ ແນວໃດ"}
+{"direction":"karaoke_to_lao","style":"en-mix","input":"sure","target":"ແນ່ໃຈ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"chao pai kin khao la wah","target":"ເຈົ້າ ໄປ ກິນເຂົ້າ ລະ ຫວາ"}
+{"direction":"karaoke_to_lao","style":"particle","input":"wah","target":"ຫວາ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"pheang tae brk kun hai hu nae neo dh ka daiy","target":"ພຽງ ແຕ່ ບອກ ກັນ ໃຫ້ ຮູ້ ແໜ່ ແນວໃດ ກະ ໄດ້"}
+{"direction":"karaoke_to_lao","style":"chat","input":"tae","target":"ແຕ່"}
+{"direction":"karaoke_to_lao","style":"chat","input":"hai","target":"ໃຫ້"}
+{"direction":"karaoke_to_lao","style":"chat","input":"daiy","target":"ໄດ້"}
+{"direction":"karaoke_to_lao","style":"chat","input":"neo ny ka pen nr khn hao","target":"ແນວ ນີ້ ກະ ເປັນ ເນາະ ຄົນ ເຮົາ"}
+{"direction":"karaoke_to_lao","style":"particle","input":"nr","target":"ເນາະ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"oiyyy thr day","target":"ໂອ້ຍ ທໍ່ ເດ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"oiyyy thor day","target":"ໂອ້ຍ ທໍ່ ເດ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"oiy thr day","target":"ໂອ້ຍ ທໍ່ ເດ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"sum ny nueng ka","target":"ຊ່ຳ ນີ້ ໜຶ່ງ ກະ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"thr","target":"ທໍ້"}
+{"direction":"karaoke_to_lao","style":"context","input":"khue va day","target":"ຄື ວ່າ ເດ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"su h yh u ni","target":"ສູ ເຮັດຫຍັງຢູ່ ນິ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"su","target":"ສູ"}

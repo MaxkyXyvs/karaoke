@@ -92,3 +92,17 @@
 {"direction":"karaoke_to_lao","input":"naow","expected":"ໜາວ"}
 {"direction":"karaoke_to_lao","input":"ma hn dw ny","expected":"ມາ ຮຽນ ດຽວນີ້"}
 {"direction":"karaoke_to_lao","input":"dw ny","expected":"ດຽວນີ້"}
+{"direction":"karaoke_to_lao","input":"ph hean yu sh","expected":"ເພິ່ນ ຮຽນ ຢູ່ໃສ"}
+{"direction":"karaoke_to_lao","input":"hean","expected":"ຮຽນ"}
+{"direction":"karaoke_to_lao","input":"pheua yh ni","expected":"ເພື່ອ ຫຍັງ ນິ"}
+{"direction":"karaoke_to_lao","input":"pheua","expected":"ເພື່ອ"}
+{"direction":"karaoke_to_lao","input":"khoi yung br sure va si neo dh","expected":"ຂ້ອຍ ຍັງ ບໍ່ ແນ່ໃຈ ວ່າ ຊິ ແນວໃດ"}
+{"direction":"karaoke_to_lao","input":"chao pai kin khao la wah","expected":"ເຈົ້າ ໄປ ກິນເຂົ້າ ລະ ຫວາ"}
+{"direction":"karaoke_to_lao","input":"pheang tae brk kun hai hu nae neo dh ka daiy","expected":"ພຽງ ແຕ່ ບອກ ກັນ ໃຫ້ ຮູ້ ແໜ່ ແນວໃດ ກະ ໄດ້"}
+{"direction":"karaoke_to_lao","input":"neo ny ka pen nr khn hao","expected":"ແນວ ນີ້ ກະ ເປັນ ເນາະ ຄົນ ເຮົາ"}
+{"direction":"karaoke_to_lao","input":"oiyyy thr day","expected":"ໂອ້ຍ ທໍ່ ເດ"}
+{"direction":"karaoke_to_lao","input":"oiyyy thor day","expected":"ໂອ້ຍ ທໍ່ ເດ"}
+{"direction":"karaoke_to_lao","input":"oiy thr day","expected":"ໂອ້ຍ ທໍ່ ເດ"}
+{"direction":"karaoke_to_lao","input":"sum ny nueng ka","expected":"ຊ່ຳ ນີ້ ໜຶ່ງ ກະ"}
+{"direction":"karaoke_to_lao","input":"khue va day","expected":"ຄື ວ່າ ເດ"}
+{"direction":"karaoke_to_lao","input":"su h yh u ni","expected":"ສູ ເຮັດຫຍັງຢູ່ ນິ"}
