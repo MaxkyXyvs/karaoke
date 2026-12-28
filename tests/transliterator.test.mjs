@@ -53,6 +53,9 @@ test('karaokeToLao handles chat abbreviations and slang', () => {
   assert.equal(karaokeToLao('sum ny nueng ka').text, 'ຊ່ຳ ນີ້ ໜຶ່ງ ກະ');
   assert.equal(karaokeToLao('khue va day').text, 'ຄື ວ່າ ເດ');
   assert.equal(karaokeToLao('su h yh u ni').text, 'ສູ ເຮັດຫຍັງຢູ່ ນິ');
+  assert.equal(karaokeToLao('pen dh muan u wah').text, 'ເປັນ ໃດ ມ່ວນ ຢູ່ ຫວາ');
+  assert.equal(karaokeToLao('pen dh meuy br').text, 'ເປັນ ໃດ ເມື່ອຍ ບໍ່');
+  assert.equal(karaokeToLao('meuy').text, 'ເມື່ອຍ');
   assert.ok(karaokeToLaoAlternatives('thr').some((a) => a.text === 'ທໍ້'));
   assert.equal(laoToKaraoke('ຄື', 'moh').text, 'khue');
   assert.equal(karaokeToLao('br').text, 'ບໍ່');
