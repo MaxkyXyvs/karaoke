@@ -25,7 +25,7 @@ export const STYLES = {
 };
 
 // Common Lao words dictionary for high-accuracy word segmentation & natural romanization
-const WORD_DICT = {
+export const WORD_DICT = {
   'ສະບາຍດີ': { chat: 'sa bai dee', moh: 'sabaidi', bgn: 'sabaidi' },
   'ຂອບໃຈ': { chat: 'khop jai', moh: 'khopchai', bgn: 'khopchai' },
   'ບໍ່ເປັນຫຍັງ': { chat: 'bor pen yung', moh: 'bo pen nyang', bgn: 'bo pen gnang' },
@@ -48,6 +48,8 @@ const WORD_DICT = {
   'ເປັນ': { chat: 'pen', moh: 'pen', bgn: 'pen' },
   'ຫຍັງ': { chat: 'yung', moh: 'nyang', bgn: 'gnang' },
   'ຢູ່ໃສ': { chat: 'yu sai', moh: 'yousai', bgn: 'yousai' },
+  'ເຮັດ': { chat: 'het', moh: 'het', bgn: 'het' },
+  'ເຮັດວຽກ': { chat: 'het viak', moh: 'het viak', bgn: 'het viak' },
   'ເຮັດຫຍັງ': { chat: 'het yung', moh: 'het nyang', bgn: 'het gnang' },
   'ກິນເຂົ້າ': { chat: 'kin khao', moh: 'kin khao', bgn: 'kin khao' },
   'ແຊບ': { chat: 'saep', moh: 'saep', bgn: 'sèp' },
@@ -542,7 +544,7 @@ export function laoToKaraoke(input, style = 'chat', customDict = {}) {
 }
 
 // Build reverse dictionary for Karaoke -> Lao
-const REVERSE_DICT = {};
+export const REVERSE_DICT = {};
 for (const [lao, forms] of Object.entries(WORD_DICT)) {
   for (const form of Object.values(forms)) {
     const key = form.toLowerCase();
@@ -1414,6 +1416,7 @@ const ALT_SPELLING_RULES = [
   ['yu', ['you', 'u']],
   ['sabaidee', ['sah baiy dee', 'sabaidi', 'sbd']],
   ['khwam', ['khuam', 'khvam', 'kwam', 'khwm']],
+  ['viak', ['viek', 'vk']],
 ];
 
 /**
