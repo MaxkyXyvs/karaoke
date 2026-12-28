@@ -88,3 +88,7 @@
 {"direction":"karaoke_to_lao","input":"phc","expected":"ເພາະ"}
 {"direction":"karaoke_to_lao","input":"sa baiy dee","expected":"ສະບາຍດີ"}
 {"direction":"karaoke_to_lao","input":"sah bai dee","expected":"ສະບາຍດີ"}
+{"direction":"karaoke_to_lao","input":"naow haeng","expected":"ໜາວແຮງ"}
+{"direction":"karaoke_to_lao","input":"naow","expected":"ໜາວ"}
+{"direction":"karaoke_to_lao","input":"ma hn dw ny","expected":"ມາ ຮຽນ ດຽວນີ້"}
+{"direction":"karaoke_to_lao","input":"dw ny","expected":"ດຽວນີ້"}

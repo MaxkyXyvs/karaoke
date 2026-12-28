@@ -35,6 +35,10 @@ test('karaokeToLao handles chat abbreviations and slang', () => {
   assert.equal(karaokeToLao('sah baiy dee').text, 'ສະບາຍດີ');
   assert.equal(karaokeToLao('sa baiy dee').text, 'ສະບາຍດີ');
   assert.equal(karaokeToLao('sah bai dee').text, 'ສະບາຍດີ');
+  assert.equal(karaokeToLao('naow haeng').text, 'ໜາວແຮງ');
+  assert.equal(karaokeToLao('naow').text, 'ໜາວ');
+  assert.equal(karaokeToLao('ma hn dw ny').text, 'ມາ ຮຽນ ດຽວນີ້');
+  assert.equal(karaokeToLao('dw ny').text, 'ດຽວນີ້');
   assert.equal(laoToKaraoke('ຄື', 'moh').text, 'khue');
   assert.equal(karaokeToLao('br').text, 'ບໍ່');
   assert.equal(karaokeToLao('khn').text, 'ຄົນ');

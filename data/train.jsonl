@@ -263,3 +263,9 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"phc","target":"ເພາະ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"sa baiy dee","target":"ສະບາຍດີ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"sah bai dee","target":"ສະບາຍດີ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"naow haeng","target":"ໜາວແຮງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"naow","target":"ໜາວ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"ma hn dw ny","target":"ມາ ຮຽນ ດຽວນີ້"}
+{"direction":"karaoke_to_lao","style":"slang","input":"dw ny","target":"ດຽວນີ້"}
+{"direction":"karaoke_to_lao","style":"slang","input":"dw","target":"ດຽວ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"ny","target":"ນີ້"}
