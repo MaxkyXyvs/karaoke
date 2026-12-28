@@ -297,5 +297,8 @@
 {"direction":"karaoke_to_lao","style":"slang","input":"sum lup","target":"ສຳລັບ"}
 {"direction":"karaoke_to_lao","style":"slang","input":"vk","target":"ວຽກ"}
 {"direction":"karaoke_to_lao","style":"slang","input":"trng","target":"ຕ້ອງ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"sum niang mart ta than","target":"ສຳນຽງມາດຕະຖານ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"la bop","target":"ລະບົບ"}
+{"direction":"karaoke_to_lao","style":"chat","input":"la bob","target":"ລະບອບ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"pen dh meuy br","target":"ເປັນ ໃດ ເມື່ອຍ ບໍ່"}
 {"direction":"karaoke_to_lao","style":"chat","input":"meuy","target":"ເມື່ອຍ"}
