@@ -12,6 +12,11 @@ test('laoToKaraoke converts common Lao phrases across styles', () => {
 test('laoToKaraoke handles arbitrary Lao syllables without limits', () => {
   const res = laoToKaraoke('ກາ ນາ ມາ ໄປ ກິນ ນອນ', 'chat');
   assert.equal(res.text, 'ka na ma pai kin norn');
+  assert.equal(laoToKaraoke('ສົ່ງ', 'chat').text, 'song');
+  assert.equal(laoToKaraoke('ຈົດໝາຍ', 'chat').text, 'jot mai');
+  assert.equal(laoToKaraoke('ບົດລາຍງານ', 'chat').text, 'bot lai ngan');
+  assert.equal(laoToKaraoke('ໄຟລ໌', 'chat').text, 'fai');
+  assert.equal(laoToKaraoke('ສາມາດ', 'chat').text, 'sa mat');
 });
 
 test('laoToKaraoke preserves punctuation and English text', () => {

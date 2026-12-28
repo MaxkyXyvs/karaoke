@@ -69,6 +69,7 @@ const WORD_DICT = {
   'ໄປ': { chat: 'pai', moh: 'pai', bgn: 'pai' },
   'ມາ': { chat: 'ma', moh: 'ma', bgn: 'ma' },
   'ກັບ': { chat: 'kap', moh: 'kap', bgn: 'kap' },
+  'ສາມາດ': { chat: 'sa mat', moh: 'samat', bgn: 'samat' },
   'ແລ້ວ': { chat: 'laew', moh: 'laeo', bgn: 'lèo' },
   'ຍັງ': { chat: 'yung', moh: 'nyang', bgn: 'gnang' },
   'ກຳລັງ': { chat: 'kam lang', moh: 'kamlang', bgn: 'kamlang' },
@@ -181,6 +182,8 @@ function getVowelRoman(pattern, hasFinal, style) {
     'ຸ': { chat: 'u', moh: 'ou', bgn: 'ou' },
     'ູ': { chat: 'u', moh: 'ou', bgn: 'ou' },
     'ົ': { chat: 'o', moh: 'o', bgn: 'o' },
+    '-ົ': { chat: 'o', moh: 'o', bgn: 'ô' },
+    '-ັ': { chat: 'a', moh: 'a', bgn: 'a' },
     'ໍ': { chat: 'or', moh: 'o', bgn: 'o' },
     'ອ': { chat: 'or', moh: 'o', bgn: 'o' },
     'ເ-ະ': { chat: 'e', moh: 'e', bgn: 'é' },
@@ -274,6 +277,7 @@ function parseLaoSyllable(text, start, style) {
     CLUSTER_FIRSTS.has(initial) &&
     i < len &&
     CLUSTER_SECONDS.has(text[i]) &&
+    text[i + 1] !== '໌' &&
     // Ensure the second consonant is not acting as a vowel/final with no following vowel
     (i + 1 < len && (DIACRITIC_VOWELS.has(text[i + 1]) || POST_VOWELS.has(text[i + 1]) || TONE_MARKS.has(text[i + 1]) || isConsonant(text[i + 1])))
   ) {
@@ -344,14 +348,16 @@ function parseLaoSyllable(text, start, style) {
   if (i < len && (text[i] in FINALS) && !post.includes('ະ') && !post.includes('ຳ')) {
     const cand = text[i];
     const next = text[i + 1];
-    // Candidate is a final consonant ONLY if it is NOT followed by a vowel or tone mark
-    // (if it IS followed by a vowel/tone, it's the initial of the next syllable!)
-    const nextStartsVowel = next && (DIACRITIC_VOWELS.has(next) || POST_VOWELS.has(next) || TONE_MARKS.has(next));
-    // Also, if we already have no vowel and no leading vowel, and `cand` is `ວ` followed by consonant, `ວ` could be vowel `ua`
-    if (!nextStartsVowel) {
-      // Special: ຍ after ເ-ີ or າ/ອ/ຸ/ໂ
-      finalCons = cand;
-      i++;
+    // Skip silent consonant marked with thanthakhat (໌) e.g. ໄຟລ໌ -> fai
+    if (next === '໌') {
+      i += 2;
+    } else {
+      // Candidate is a final consonant ONLY if it is NOT followed by a vowel or tone mark
+      const nextStartsVowel = next && (DIACRITIC_VOWELS.has(next) || POST_VOWELS.has(next) || TONE_MARKS.has(next));
+      if (!nextStartsVowel) {
+        finalCons = cand;
+        i++;
+      }
     }
   }
 
