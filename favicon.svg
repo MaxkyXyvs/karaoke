@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
   <rect width="40" height="40" rx="10" fill="#0F172A"/>
-  <!-- Stylized speech/sound wave + bidirectional exchange (OkeLao mark) -->
-  <circle cx="14.5" cy="20" r="6" stroke="#FFFFFF" stroke-width="2.6"/>
-  <path d="M23.5 13V27H30.5" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="29.5" cy="14" r="2.2" fill="#10B981"/>
+  <circle cx="13.5" cy="20" r="5.6" stroke="#FFFFFF" stroke-width="3.6"/>
+  <path d="M23.5 12.6V26.4H31.2" stroke="#10B981" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="29.6" cy="18.2" r="2.2" fill="#10B981"/>
 </svg>

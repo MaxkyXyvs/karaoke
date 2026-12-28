@@ -1,11 +1,11 @@
-import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=61';
+import { laoToKaraoke, laoToKaraokeAlternatives, karaokeToLao, karaokeToLaoAlternatives, STYLES } from './transliterator.js?v=70';
 import {
   COMMON_PHRASES,
   STYLE_EXAMPLES,
   CONSONANTS_TABLE,
   VOWELS_TABLE,
   GAME_PROMPTS,
-} from './data.js?v=61';
+} from './data.js?v=70';
 
 let direction = 'lao-to-karaoke'; // or 'karaoke-to-lao'
 let currentStyle = 'chat';
@@ -154,16 +154,90 @@ alternativesList.addEventListener('click', async (e) => {
   }
 });
 
-// Tab switching
+// View & Tab switching (with Poster Landing Page)
+const landingSection = document.getElementById('tab-home');
+function showView(target) {
+  const isHome = target === 'home';
+  document.body.classList.toggle('view-home', isHome);
+
+  if (landingSection) {
+    landingSection.classList.toggle('active', isHome);
+  }
+
+  document.querySelectorAll('.nav-btn').forEach((b) => {
+    b.classList.toggle('active', !isHome && b.dataset.tab === target);
+  });
+  document.querySelectorAll('.tab-panel').forEach((p) => {
+    p.classList.toggle('active', !isHome && p.id === `tab-${target}`);
+  });
+
+  if (target === 'converter') {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
 document.querySelectorAll('.nav-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
     const target = btn.dataset.tab;
-    document.querySelectorAll('.nav-btn').forEach((b) => b.classList.remove('active'));
-    document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
-    btn.classList.add('active');
-    document.getElementById(`tab-${target}`).classList.add('active');
+    showView(target);
+    history.replaceState(null, '', `#${target}`);
   });
 });
+
+const brandHomeLink = document.getElementById('brand-home-link');
+if (brandHomeLink) {
+  brandHomeLink.addEventListener('click', (e) => {
+    e.preventDefault();
+    showView('home');
+    history.replaceState(null, '', '#home');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+const startBtn = document.getElementById('start-btn');
+if (startBtn) {
+  startBtn.addEventListener('click', () => {
+    showView('converter');
+    history.replaceState(null, '', '#converter');
+    setTimeout(() => inputEl.focus(), 120);
+  });
+}
+
+// Interactive swap on landing preview cards
+let previewReversed = false;
+const landingSwapBtn = document.getElementById('landing-swap-btn');
+if (landingSwapBtn) {
+  landingSwapBtn.addEventListener('click', () => {
+    previewReversed = !previewReversed;
+    const leftLabel = document.getElementById('preview-left-label');
+    const rightLabel = document.getElementById('preview-right-label');
+    const leftText = document.getElementById('preview-left-text');
+    const rightText = document.getElementById('preview-right-text');
+    if (previewReversed) {
+      leftLabel.textContent = 'KARAOKE';
+      leftText.innerHTML = 'sa bai dee<br />khrop jai laiy2';
+      leftText.classList.add('is-karaoke');
+      rightLabel.textContent = 'LAO';
+      rightText.innerHTML = 'ສະບາຍດີ<br />ຂອບໃຈຫຼາຍໆ';
+      rightText.classList.remove('is-karaoke');
+    } else {
+      leftLabel.textContent = 'LAO';
+      leftText.innerHTML = 'ສະບາຍດີ<br />ຂອບໃຈຫຼາຍໆ';
+      leftText.classList.remove('is-karaoke');
+      rightLabel.textContent = 'KARAOKE';
+      rightText.innerHTML = 'sa bai dee<br />khrop jai laiy2';
+      rightText.classList.add('is-karaoke');
+    }
+  });
+}
+
+// Restore view from URL hash on initial load (default: 'home' poster page)
+const initialHash = location.hash.replace('#', '');
+if (['converter', 'learn', 'game'].includes(initialHash)) {
+  showView(initialHash);
+} else {
+  showView('home');
+}
 
 // Style pills
 document.querySelectorAll('.style-pill').forEach((pill) => {
@@ -486,7 +560,7 @@ async function loadAbbreviationsTable() {
   const tbody = document.getElementById('abbr-table-body');
   if (!tbody) return;
   try {
-    const res = await fetch('./data/abbreviations.json?v=61');
+    const res = await fetch('./data/abbreviations.json?v=70');
     const data = await res.json();
     allAbbreviations = data.abbreviations || [];
     renderAbbreviations(allAbbreviations);
