@@ -31,6 +31,7 @@
     { "abbr": "hn", "lao": "ຮຽນ / ຫັ້ນ / ຮ້ານ", "variants": ["hien", "hun", "han"], "meaning": "ຂຶ້ນຢູ່ກັບບໍລິບົດປະໂຫຍກ" },
     { "abbr": "sbc", "lao": "ສະບໍ / ສະເບາະ", "variants": ["sabor", "saboh"], "meaning": "ຄຳລົງທ້າຍຄຳຖາມ" },
     { "abbr": "-c", "lao": "ສະຫຼະ ເ-າະ", "variants": ["bc (ເບາະ)", "nc (ເນາະ)", "pc (ເປາະ)", "lc (ເລາະ)"], "meaning": "ຕົວ c ທ້າຍພະຍັນຊະນະ = ສະຫຼະ ເ-າະ" },
-    { "abbr": "dw ny", "lao": "ດຽວນີ້", "variants": ["dw (ດຽວ)", "ny (ນີ້)", "diao ni"], "meaning": "ຕອນນີ້ / ທັນທີ" }
+    { "abbr": "dw ny", "lao": "ດຽວນີ້", "variants": ["dw (ດຽວ)", "ny (ນີ້)", "diao ni"], "meaning": "ຕອນນີ້ / ທັນທີ" },
+    { "abbr": "vk / trng", "lao": "ວຽກ / ຕ້ອງ", "variants": ["vk (ວຽກ)", "trng (ຕ້ອງ)", "t (ທີ່)", "sum lub (ສຳລັບ)"], "meaning": "ຄຳຫຍໍ້ວຽກງານໃນແຊັດ" }
   ]
 }

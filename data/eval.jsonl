@@ -105,6 +105,8 @@
 {"direction":"karaoke_to_lao","input":"oiy thr day","expected":"ໂອ້ຍ ທໍ່ ເດ"}
 {"direction":"karaoke_to_lao","input":"sum ny nueng ka","expected":"ຊ່ຳ ນີ້ ໜຶ່ງ ກະ"}
 {"direction":"karaoke_to_lao","input":"khue va day","expected":"ຄື ວ່າ ເດ"}
+{"direction":"karaoke_to_lao","input":"sum lub vk t trng h","expected":"ສຳລັບ ວຽກ ທີ່ ຕ້ອງ ເຮັດ"}
+{"direction":"karaoke_to_lao","input":"sum lup","expected":"ສຳລັບ"}
 {"direction":"karaoke_to_lao","input":"su h yh u ni","expected":"ສູ ເຮັດຫຍັງຢູ່ ນິ"}
 {"direction":"karaoke_to_lao","input":"pen dh muan u wah","expected":"ເປັນ ໃດ ມ່ວນ ຢູ່ ຫວາ"}
 {"direction":"karaoke_to_lao","input":"pen dh meuy br","expected":"ເປັນ ໃດ ເມື່ອຍ ບໍ່"}

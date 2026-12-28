@@ -293,5 +293,9 @@
 {"direction":"karaoke_to_lao","style":"chat","input":"su","target":"ສູ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"pen dh muan u wah","target":"ເປັນ ໃດ ມ່ວນ ຢູ່ ຫວາ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"muan","target":"ມ່ວນ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"sum lub vk t trng h","target":"ສຳລັບ ວຽກ ທີ່ ຕ້ອງ ເຮັດ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"sum lup","target":"ສຳລັບ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"vk","target":"ວຽກ"}
+{"direction":"karaoke_to_lao","style":"slang","input":"trng","target":"ຕ້ອງ"}
 {"direction":"karaoke_to_lao","style":"chat","input":"pen dh meuy br","target":"ເປັນ ໃດ ເມື່ອຍ ບໍ່"}
 {"direction":"karaoke_to_lao","style":"chat","input":"meuy","target":"ເມື່ອຍ"}

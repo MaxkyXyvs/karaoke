@@ -783,6 +783,11 @@ Object.assign(REVERSE_DICT, {
   'thr': 'ທໍ່',
   'thor': 'ທໍ່',
   'sum': 'ຊ່ຳ',
+  'sum lub': 'ສຳລັບ',
+  'sum lup': 'ສຳລັບ',
+  'vk': 'ວຽກ',
+  't': 'ທີ່',
+  'trng': 'ຕ້ອງ',
   'nueng': 'ໜຶ່ງ',
   'neung': 'ໜຶ່ງ',
   'su': 'ສູ',
@@ -1310,11 +1315,21 @@ export function karaokeToLao(input, customDict = {}) {
       while (j < input.length && /[a-zA-Z]/.test(input[j])) j++;
       const raw = input.slice(i, j);
       const lowerRaw = raw.toLowerCase();
+
+      // Preserve file extensions (.md, .txt, .docx, .pdf) and ALL-CAPS acronyms (PDF, OCR, OT, LNCCI)
+      const isFileExt = i > 0 && input[i - 1] === '.';
+      const isAllCaps = raw.length >= 2 && raw === raw.toUpperCase() && /^[A-Z]+$/.test(raw);
+      if (isFileExt || isAllCaps) {
+        tokens.push({ raw, roman: raw, isLao: false });
+        i = j;
+        continue;
+      }
+
       const wIdx = wordPosToIndex.get(i) ?? -1;
       const prev = wIdx > 0 ? wordList[wIdx - 1] : '';
       const next = wIdx >= 0 && wIdx + 1 < wordList.length ? wordList[wIdx + 1] : '';
 
-      // Priority: 1) user custom dict 2) context prediction for ambiguous shortcuts 3) built-in dict 4) single syllable 5) stuck dict split 6) multi-syllable backtrack
+      // Priority: 1) user custom dict 2) context prediction for ambiguous shortcuts 3) built-in dict 4) single syllable 5) stuck dict split 6) multi-syllable backtrack (skip capitalized English words like Unicode)
       const customMatch = customDict && customDict[lowerRaw];
       let lao = customMatch;
       if (!lao && (prev || next || hasQuestionMark)) {
@@ -1328,7 +1343,8 @@ export function karaokeToLao(input, customDict = {}) {
         if (single !== raw) {
           lao = single;
         } else {
-          lao = splitStuckRoman(raw, mergedDict, allKeysSorted) || parseMultiSyllableLao(raw) || raw;
+          const isCapitalized = /^[A-Z]/.test(raw);
+          lao = splitStuckRoman(raw, mergedDict, allKeysSorted) || (isCapitalized ? null : parseMultiSyllableLao(raw)) || raw;
         }
       }
       tokens.push({ raw, roman: lao, isLao: true });
