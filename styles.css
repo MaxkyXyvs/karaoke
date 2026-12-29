@@ -234,7 +234,7 @@ textarea {
 /* Main */
 .main-content {
   flex: 1;
-  padding-top: 32px;
+  padding-top: 56px;
   padding-bottom: 64px;
 }
 
@@ -250,7 +250,7 @@ textarea {
 .hero {
   text-align: center;
   max-width: 680px;
-  margin: 0 auto 32px;
+  margin: 12px auto 36px;
 }
 
 .hero-pill {
