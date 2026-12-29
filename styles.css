@@ -69,7 +69,13 @@
   padding: 0;
 }
 
-html,
+html {
+  overflow-x: hidden;
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
   overflow-x: hidden;
   -webkit-text-size-adjust: 100%;
@@ -191,9 +197,9 @@ textarea {
   padding: 6px 14px;
   border-radius: 6px;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease;
   white-space: nowrap;
 }
 
@@ -205,7 +211,6 @@ textarea {
 .nav-btn.active {
   background: var(--navy);
   color: #FFFFFF;
-  font-weight: 600;
 }
 
 [data-theme="dark"] .nav-btn.active {
